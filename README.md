@@ -164,13 +164,52 @@ conferidas, uma a uma, contra os arquivos). Status, limites e pacote de saída s
 | `docentes_por_escola` | 14.960 | sem URL no `meta`: não há chamada registrada para refazer; ficam listados em `plano/vazios_docentes_por_escola.csv` |
 | `docentes_por_escola_superior` | 6.760 | sem URL no `meta`: idem, em `plano/vazios_docentes_por_escola_superior.csv` |
 
-**Para rodar:** Actions → **Refazer vazios (ensino superior)** → Run workflow. Padrão: 6 fatias, um job por vez,
-8 threads, 2 req/s. O resultado sai no artefato `superior-consolidado`. Para um teste curto antes, use `limite` = 20.
+### Resultado da rodada 1 (25/11/2026)
 
-> [!WARNING]
-> Em 24/11/2026, a API respondeu `HTTP 500` ("database error") a todas as requisições, inclusive a URLs que
-> funcionaram na coleta. Rode o teste curto antes da execução completa. Se a API continuar falhando, cada fatia para
-> sozinha depois de 25 falhas seguidas, e o que ficou pendente vai para `plano_proxima_rodada.json.gz`.
+Execução de **25/11/2026** (run `45673407510`): 6 fatias, um job por vez, cerca de 25 min por fatia, 2h30 no total.
+Todos os jobs terminaram, mas **só 17.242 das 101.215 chamadas foram feitas**:
+
+| Refeitos | Vieram com dado | Continuam vazios (HTTP 200) | Erros (HTTP 500) | Não executados |
+|---:|---:|---:|---:|---:|
+| **17.242** | **0** | **17.050** | **192** | **83.973** |
+
+- **`cursos/classico` (endpoint `course_count`): concluído.** As 17.050 chamadas voltaram HTTP 200 com `[]`: o vazio
+  é real, e nenhum arquivo foi recuperado.
+- **`cursos/moderno` (endpoint `course_aggregate`): erro na API.** As 192 chamadas tentadas responderam `HTTP 500`
+  (`"Request could not be satisfied due to a database error."`), mesmo depois de até 4 tentativas.
+- **O restante não foi executado.** As fatias seguem a ordem do plano, e todas chegaram ao `course_aggregate` logo
+  depois de `cursos/classico`. Ali, as 25 falhas seguidas acionaram o disjuntor, que parou cada fatia, como previsto.
+  Por isso `docentes`, `instituicoes`, `matriculas` e o resto de `cursos/moderno` ficaram sem registro.
+
+Em 29/11/2026, uma URL gravada de cada endpoint pendente foi chamada de novo. O `course_aggregate` continuava
+respondendo `HTTP 500`; os outros cinco (`university_teacher`, `teachers_federative_entity`, `count`,
+`university_enrollment` e `superior_enrollment_aggregate`) responderam HTTP 200.
+
+Os resultados estão em [`resultados/superior/`](resultados/superior): `continua_vazio_na_api.csv` (as 17.050),
+`erros_http.csv` (as 192), `resumo_por_cruzamento.csv` e `resumo_rodada1.md`. O artefato bruto fica em
+**Actions → Refazer vazios (ensino superior) → run `45673407510` → Artifacts → `superior-consolidado`** e expira em
+25/12/2026.
+
+### Rodada 2: o que ficou pendente
+
+O plano [`plano/plano_vazios_superior_rodada2.json.gz`](plano) tem as **84.165** chamadas que ficaram de fora (as
+83.973 não executadas mais as 192 com erro), com as mesmas URLs gravadas nos arquivos. A única diferença é a ordem: as
+7.182 chamadas do `course_aggregate` ficaram **no fim**, para que o erro nesse endpoint não impeça os outros de rodar.
+
+| Endpoint | Pasta | Pendentes |
+|---|---|---:|
+| `university_teacher` | `docentes/classico` | 29.862 |
+| `university_enrollment` | `matriculas/classico` | 25.760 |
+| `superior_enrollment_aggregate` | `matriculas/moderno` | 9.480 |
+| `count` | `instituicoes` | 8.934 |
+| `teachers_federative_entity` | `docentes/moderno_ente` | 2.947 |
+| `course_aggregate` (por último) | `cursos/moderno` | 7.182 |
+| **Total** | | **84.165** |
+
+**Para rodar:** Actions → **Refazer vazios (ensino superior)** → Run workflow, com o plano
+`plano/plano_vazios_superior_rodada2.json.gz` (o padrão). Padrão: 6 fatias, um job por vez, 8 threads, 2 req/s,
+cerca de 2h por fatia. O resultado sai no artefato `superior-consolidado`. Se o `course_aggregate` continuar com erro,
+cada fatia para quando chegar nele, e só essas chamadas ficam em `plano_proxima_rodada.json.gz`.
 
 Para aplicar os recuperados no dataset local: `python refazer_vazios.py aplicar caminho\recuperados.tar.gz`
 (use `--raiz-superior` se o dataset não estiver ao lado do script).
@@ -228,6 +267,8 @@ segunda etapa). Os 672 vazios ficam listados.
 - `plano/plano_vazios_superior.json.gz` — segunda etapa: os 101.215 vazios, com a URL gravada em cada arquivo
 - `plano/vazios_docentes_por_escola*.csv` — segunda etapa: os vazios dos conjuntos de docentes (sem URL no `meta`)
 - `resultados/superior/levantamento.md` — segunda etapa: o levantamento completo, por categoria e por ano
+- `plano/plano_vazios_superior_rodada2.json.gz` — segunda etapa: as 84.165 chamadas pendentes da rodada 1
+- `resultados/superior/` — segunda etapa: resultado da rodada 1 (vazios confirmados, erros, resumo)
 - `.github/workflows/refazer_vazios_superior.yml` — segunda etapa: o workflow da reexecução
 - `plano/vazios_indicadores_macros_e_micros.csv` — terceira etapa: os 672 vazios dos indicadores (sem `meta`)
 - `resultados/indicadores/levantamento.md` — terceira etapa: o levantamento completo, por indicador e por ano

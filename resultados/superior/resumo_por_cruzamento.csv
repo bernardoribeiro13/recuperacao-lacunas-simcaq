@@ -1,0 +1,16 @@
+﻿base;categoria;fase;cruzamento;vazios_refeitos;recuperados_com_dados;continua_vazio;erros
+dados_educacionais_superior;cursos;classico;academic_level;1550;0;1550;0
+dados_educacionais_superior;cursos;classico;academic_organization;1550;0;1550;0
+dados_educacionais_superior;cursos;classico;cine_detailed;320;0;320;0
+dados_educacionais_superior;cursos;classico;cine_geral;320;0;320;0
+dados_educacionais_superior;cursos;classico;cine_specific;320;0;320;0
+dados_educacionais_superior;cursos;classico;is_free;1550;0;1550;0
+dados_educacionais_superior;cursos;classico;localoffer;1550;0;1550;0
+dados_educacionais_superior;cursos;classico;night_time;1550;0;1550;0
+dados_educacionais_superior;cursos;classico;ocde_detailed;1230;0;1230;0
+dados_educacionais_superior;cursos;classico;ocde_geral;1230;0;1230;0
+dados_educacionais_superior;cursos;classico;ocde_specific;1230;0;1230;0
+dados_educacionais_superior;cursos;classico;university;1550;0;1550;0
+dados_educacionais_superior;cursos;classico;upper_adm_dependency;1550;0;1550;0
+dados_educacionais_superior;cursos;classico;upper_education_mod;1550;0;1550;0
+dados_educacionais_superior;cursos;moderno;academic_level;192;0;0;192

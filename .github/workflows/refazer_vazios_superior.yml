@@ -1,12 +1,20 @@
 name: Refazer vazios (ensino superior)
 
 # Refaz a chamada de cada arquivo vazio ("result": []) de dados_educacionais_superior, usando exatamente a URL
-# gravada no meta do proprio arquivo. Plano: plano/plano_vazios_superior.json.gz.
+# gravada no meta do proprio arquivo. Plano: plano/plano_vazios_superior.json.gz (todos os vazios) ou
+# plano/plano_vazios_superior_rodada2.json.gz (o que ficou pendente da rodada 1, com course_aggregate no fim).
 # Resultado: artefato "superior-consolidado".
 
 on:
   workflow_dispatch:
     inputs:
+      plano:
+        description: "Plano a executar"
+        type: choice
+        options:
+          - plano/plano_vazios_superior_rodada2.json.gz
+          - plano/plano_vazios_superior.json.gz
+        default: plano/plano_vazios_superior_rodada2.json.gz
       shards:
         description: "Em quantas fatias dividir o plano (1 job por fatia)"
         type: number
@@ -66,11 +74,12 @@ jobs:
           WORKERS: ${{ inputs.workers }}
           MAX_POR_SEG: ${{ inputs.max_por_seg }}
           LIMITE: ${{ inputs.limite }}
+          PLANO: ${{ inputs.plano }}
         run: |
           EXTRA=""
           if [ "$LIMITE" != "0" ]; then EXTRA="--limite $LIMITE"; fi
           python3 refazer_vazios.py executar \
-            --plano plano/plano_vazios_superior.json.gz \
+            --plano "$PLANO" \
             --municipios dados/_municipios_piaui.json \
             --nova saida/nova \
             --logs "saida/logs/shard-$SHARD" \
@@ -100,7 +109,9 @@ jobs:
           merge-multiple: true
 
       - name: Consolidar
-        run: python3 refazer_vazios.py consolidar artefatos consolidado --plano plano/plano_vazios_superior.json.gz
+        env:
+          PLANO: ${{ inputs.plano }}
+        run: python3 refazer_vazios.py consolidar artefatos consolidado --plano "$PLANO"
 
       - uses: actions/upload-artifact@v4
         with:
