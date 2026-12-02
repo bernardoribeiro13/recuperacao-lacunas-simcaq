@@ -1,0 +1,2693 @@
+{
+"fonte": "URLs dos scripts extrator_*.py que fizeram a coleta",
+"itens": [
+{
+"arquivo": "dados_anos_estudo_2016_2024/analfabetismo_e_area_localidade/analfabetismo_e_area_localidade_2016.json",
+"url": "https://simcaq.c3sl.ufpr.br/api/v1/years_of_study?dims=illiteracy,location&filter=min_year:%222016%22,max_year:%222016%22,state:%2222%22"
+},
+{
+"arquivo": "dados_anos_estudo_2016_2024/analfabetismo_e_area_localidade/analfabetismo_e_area_localidade_2017.json",
+"url": "https://simcaq.c3sl.ufpr.br/api/v1/years_of_study?dims=illiteracy,location&filter=min_year:%222017%22,max_year:%222017%22,state:%2222%22"
+},
+{
+"arquivo": "dados_anos_estudo_2016_2024/analfabetismo_e_area_localidade/analfabetismo_e_area_localidade_2018.json",
+"url": "https://simcaq.c3sl.ufpr.br/api/v1/years_of_study?dims=illiteracy,location&filter=min_year:%222018%22,max_year:%222018%22,state:%2222%22"
+},
+{
+"arquivo": "dados_anos_estudo_2016_2024/analfabetismo_e_bolsa_familia/analfabetismo_e_bolsa_familia_2016.json",
+"url": "https://simcaq.c3sl.ufpr.br/api/v1/years_of_study?dims=illiteracy,bolsa_familia&filter=min_year:%222016%22,max_year:%222016%22,state:%2222%22"
+},
+{
+"arquivo": "dados_anos_estudo_2016_2024/analfabetismo_e_bolsa_familia/analfabetismo_e_bolsa_familia_2017.json",
+"url": "https://simcaq.c3sl.ufpr.br/api/v1/years_of_study?dims=illiteracy,bolsa_familia&filter=min_year:%222017%22,max_year:%222017%22,state:%2222%22"
+},
+{
+"arquivo": "dados_anos_estudo_2016_2024/analfabetismo_e_bolsa_familia/analfabetismo_e_bolsa_familia_2018.json",
+"url": "https://simcaq.c3sl.ufpr.br/api/v1/years_of_study?dims=illiteracy,bolsa_familia&filter=min_year:%222018%22,max_year:%222018%22,state:%2222%22"
+},
+{
+"arquivo": "dados_anos_estudo_2016_2024/analfabetismo_e_capital/analfabetismo_e_capital_2016.json",
+"url": "https://simcaq.c3sl.ufpr.br/api/v1/years_of_study?dims=illiteracy,cap_code&filter=min_year:%222016%22,max_year:%222016%22,state:%2222%22"
+},
+{
+"arquivo": "dados_anos_estudo_2016_2024/analfabetismo_e_capital/analfabetismo_e_capital_2017.json",
+"url": "https://simcaq.c3sl.ufpr.br/api/v1/years_of_study?dims=illiteracy,cap_code&filter=min_year:%222017%22,max_year:%222017%22,state:%2222%22"
+},
+{
+"arquivo": "dados_anos_estudo_2016_2024/analfabetismo_e_capital/analfabetismo_e_capital_2018.json",
+"url": "https://simcaq.c3sl.ufpr.br/api/v1/years_of_study?dims=illiteracy,cap_code&filter=min_year:%222018%22,max_year:%222018%22,state:%2222%22"
+},
+{
+"arquivo": "dados_anos_estudo_2016_2024/analfabetismo_e_cor_raca/analfabetismo_e_cor_raca_2016.json",
+"url": "https://simcaq.c3sl.ufpr.br/api/v1/years_of_study?dims=illiteracy,new_pnad_ethnic_group&filter=min_year:%222016%22,max_year:%222016%22,state:%2222%22"
+},
+{
+"arquivo": "dados_anos_estudo_2016_2024/analfabetismo_e_cor_raca/analfabetismo_e_cor_raca_2017.json",
+"url": "https://simcaq.c3sl.ufpr.br/api/v1/years_of_study?dims=illiteracy,new_pnad_ethnic_group&filter=min_year:%222017%22,max_year:%222017%22,state:%2222%22"
+},
+{
+"arquivo": "dados_anos_estudo_2016_2024/analfabetismo_e_cor_raca/analfabetismo_e_cor_raca_2018.json",
+"url": "https://simcaq.c3sl.ufpr.br/api/v1/years_of_study?dims=illiteracy,new_pnad_ethnic_group&filter=min_year:%222018%22,max_year:%222018%22,state:%2222%22"
+},
+{
+"arquivo": "dados_anos_estudo_2016_2024/analfabetismo_e_dependencia_administrativa/analfabetismo_e_dependencia_administrativa_2016.json",
+"url": "https://simcaq.c3sl.ufpr.br/api/v1/years_of_study?dims=illiteracy,administrative_dependency&filter=min_year:%222016%22,max_year:%222016%22,state:%2222%22"
+},
+{
+"arquivo": "dados_anos_estudo_2016_2024/analfabetismo_e_dependencia_administrativa/analfabetismo_e_dependencia_administrativa_2017.json",
+"url": "https://simcaq.c3sl.ufpr.br/api/v1/years_of_study?dims=illiteracy,administrative_dependency&filter=min_year:%222017%22,max_year:%222017%22,state:%2222%22"
+},
+{
+"arquivo": "dados_anos_estudo_2016_2024/analfabetismo_e_dependencia_administrativa/analfabetismo_e_dependencia_administrativa_2018.json",
+"url": "https://simcaq.c3sl.ufpr.br/api/v1/years_of_study?dims=illiteracy,administrative_dependency&filter=min_year:%222018%22,max_year:%222018%22,state:%2222%22"
+},
+{
+"arquivo": "dados_anos_estudo_2016_2024/analfabetismo_e_faixa_etaria/analfabetismo_e_faixa_etaria_2016.json",
+"url": "https://simcaq.c3sl.ufpr.br/api/v1/years_of_study?dims=illiteracy,age_range&filter=min_year:%222016%22,max_year:%222016%22,state:%2222%22"
+},
+{
+"arquivo": "dados_anos_estudo_2016_2024/analfabetismo_e_faixa_etaria/analfabetismo_e_faixa_etaria_2017.json",
+"url": "https://simcaq.c3sl.ufpr.br/api/v1/years_of_study?dims=illiteracy,age_range&filter=min_year:%222017%22,max_year:%222017%22,state:%2222%22"
+},
+{
+"arquivo": "dados_anos_estudo_2016_2024/analfabetismo_e_faixa_etaria/analfabetismo_e_faixa_etaria_2018.json",
+"url": "https://simcaq.c3sl.ufpr.br/api/v1/years_of_study?dims=illiteracy,age_range&filter=min_year:%222018%22,max_year:%222018%22,state:%2222%22"
+},
+{
+"arquivo": "dados_anos_estudo_2016_2024/analfabetismo_e_faixa_renda/analfabetismo_e_faixa_renda_2016.json",
+"url": "https://simcaq.c3sl.ufpr.br/api/v1/years_of_study?dims=illiteracy,income_range&filter=min_year:%222016%22,max_year:%222016%22,state:%2222%22"
+},
+{
+"arquivo": "dados_anos_estudo_2016_2024/analfabetismo_e_faixa_renda/analfabetismo_e_faixa_renda_2017.json",
+"url": "https://simcaq.c3sl.ufpr.br/api/v1/years_of_study?dims=illiteracy,income_range&filter=min_year:%222017%22,max_year:%222017%22,state:%2222%22"
+},
+{
+"arquivo": "dados_anos_estudo_2016_2024/analfabetismo_e_faixa_renda/analfabetismo_e_faixa_renda_2018.json",
+"url": "https://simcaq.c3sl.ufpr.br/api/v1/years_of_study?dims=illiteracy,income_range&filter=min_year:%222018%22,max_year:%222018%22,state:%2222%22"
+},
+{
+"arquivo": "dados_anos_estudo_2016_2024/analfabetismo_e_frequenta_escola/analfabetismo_e_frequenta_escola_2016.json",
+"url": "https://simcaq.c3sl.ufpr.br/api/v1/years_of_study?dims=illiteracy,attends_school&filter=min_year:%222016%22,max_year:%222016%22,state:%2222%22"
+},
+{
+"arquivo": "dados_anos_estudo_2016_2024/analfabetismo_e_frequenta_escola/analfabetismo_e_frequenta_escola_2017.json",
+"url": "https://simcaq.c3sl.ufpr.br/api/v1/years_of_study?dims=illiteracy,attends_school&filter=min_year:%222017%22,max_year:%222017%22,state:%2222%22"
+},
+{
+"arquivo": "dados_anos_estudo_2016_2024/analfabetismo_e_frequenta_escola/analfabetismo_e_frequenta_escola_2018.json",
+"url": "https://simcaq.c3sl.ufpr.br/api/v1/years_of_study?dims=illiteracy,attends_school&filter=min_year:%222018%22,max_year:%222018%22,state:%2222%22"
+},
+{
+"arquivo": "dados_anos_estudo_2016_2024/analfabetismo_e_modalidade_ensino/analfabetismo_e_modalidade_ensino_2016.json",
+"url": "https://simcaq.c3sl.ufpr.br/api/v1/years_of_study?dims=illiteracy,modality&filter=min_year:%222016%22,max_year:%222016%22,state:%2222%22"
+},
+{
+"arquivo": "dados_anos_estudo_2016_2024/analfabetismo_e_modalidade_ensino/analfabetismo_e_modalidade_ensino_2017.json",
+"url": "https://simcaq.c3sl.ufpr.br/api/v1/years_of_study?dims=illiteracy,modality&filter=min_year:%222017%22,max_year:%222017%22,state:%2222%22"
+},
+{
+"arquivo": "dados_anos_estudo_2016_2024/analfabetismo_e_modalidade_ensino/analfabetismo_e_modalidade_ensino_2018.json",
+"url": "https://simcaq.c3sl.ufpr.br/api/v1/years_of_study?dims=illiteracy,modality&filter=min_year:%222018%22,max_year:%222018%22,state:%2222%22"
+},
+{
+"arquivo": "dados_anos_estudo_2016_2024/analfabetismo_e_modalidade_frequentada/analfabetismo_e_modalidade_frequentada_2016.json",
+"url": "https://simcaq.c3sl.ufpr.br/api/v1/years_of_study?dims=illiteracy,attended_modality&filter=min_year:%222016%22,max_year:%222016%22,state:%2222%22"
+},
+{
+"arquivo": "dados_anos_estudo_2016_2024/analfabetismo_e_modalidade_frequentada/analfabetismo_e_modalidade_frequentada_2017.json",
+"url": "https://simcaq.c3sl.ufpr.br/api/v1/years_of_study?dims=illiteracy,attended_modality&filter=min_year:%222017%22,max_year:%222017%22,state:%2222%22"
+},
+{
+"arquivo": "dados_anos_estudo_2016_2024/analfabetismo_e_modalidade_frequentada/analfabetismo_e_modalidade_frequentada_2018.json",
+"url": "https://simcaq.c3sl.ufpr.br/api/v1/years_of_study?dims=illiteracy,attended_modality&filter=min_year:%222018%22,max_year:%222018%22,state:%2222%22"
+},
+{
+"arquivo": "dados_anos_estudo_2016_2024/analfabetismo_e_nivel_instrucao/analfabetismo_e_nivel_instrucao_2016.json",
+"url": "https://simcaq.c3sl.ufpr.br/api/v1/years_of_study?dims=illiteracy,instruction_level&filter=min_year:%222016%22,max_year:%222016%22,state:%2222%22"
+},
+{
+"arquivo": "dados_anos_estudo_2016_2024/analfabetismo_e_nivel_instrucao/analfabetismo_e_nivel_instrucao_2017.json",
+"url": "https://simcaq.c3sl.ufpr.br/api/v1/years_of_study?dims=illiteracy,instruction_level&filter=min_year:%222017%22,max_year:%222017%22,state:%2222%22"
+},
+{
+"arquivo": "dados_anos_estudo_2016_2024/analfabetismo_e_nivel_instrucao/analfabetismo_e_nivel_instrucao_2018.json",
+"url": "https://simcaq.c3sl.ufpr.br/api/v1/years_of_study?dims=illiteracy,instruction_level&filter=min_year:%222018%22,max_year:%222018%22,state:%2222%22"
+},
+{
+"arquivo": "dados_anos_estudo_2016_2024/analfabetismo_e_regiao_metropolitana/analfabetismo_e_regiao_metropolitana_2016.json",
+"url": "https://simcaq.c3sl.ufpr.br/api/v1/years_of_study?dims=illiteracy,metro_code&filter=min_year:%222016%22,max_year:%222016%22,state:%2222%22"
+},
+{
+"arquivo": "dados_anos_estudo_2016_2024/analfabetismo_e_regiao_metropolitana/analfabetismo_e_regiao_metropolitana_2017.json",
+"url": "https://simcaq.c3sl.ufpr.br/api/v1/years_of_study?dims=illiteracy,metro_code&filter=min_year:%222017%22,max_year:%222017%22,state:%2222%22"
+},
+{
+"arquivo": "dados_anos_estudo_2016_2024/analfabetismo_e_regiao_metropolitana/analfabetismo_e_regiao_metropolitana_2018.json",
+"url": "https://simcaq.c3sl.ufpr.br/api/v1/years_of_study?dims=illiteracy,metro_code&filter=min_year:%222018%22,max_year:%222018%22,state:%2222%22"
+},
+{
+"arquivo": "dados_anos_estudo_2016_2024/analfabetismo_e_sexo/analfabetismo_e_sexo_2016.json",
+"url": "https://simcaq.c3sl.ufpr.br/api/v1/years_of_study?dims=illiteracy,gender&filter=min_year:%222016%22,max_year:%222016%22,state:%2222%22"
+},
+{
+"arquivo": "dados_anos_estudo_2016_2024/analfabetismo_e_sexo/analfabetismo_e_sexo_2017.json",
+"url": "https://simcaq.c3sl.ufpr.br/api/v1/years_of_study?dims=illiteracy,gender&filter=min_year:%222017%22,max_year:%222017%22,state:%2222%22"
+},
+{
+"arquivo": "dados_anos_estudo_2016_2024/analfabetismo_e_sexo/analfabetismo_e_sexo_2018.json",
+"url": "https://simcaq.c3sl.ufpr.br/api/v1/years_of_study?dims=illiteracy,gender&filter=min_year:%222018%22,max_year:%222018%22,state:%2222%22"
+},
+{
+"arquivo": "dados_anos_estudo_2016_2024/analfabetismo_e_turno_modalidade/analfabetismo_e_turno_modalidade_2016.json",
+"url": "https://simcaq.c3sl.ufpr.br/api/v1/years_of_study?dims=illiteracy,modality_shift&filter=min_year:%222016%22,max_year:%222016%22,state:%2222%22"
+},
+{
+"arquivo": "dados_anos_estudo_2016_2024/analfabetismo_e_turno_modalidade/analfabetismo_e_turno_modalidade_2017.json",
+"url": "https://simcaq.c3sl.ufpr.br/api/v1/years_of_study?dims=illiteracy,modality_shift&filter=min_year:%222017%22,max_year:%222017%22,state:%2222%22"
+},
+{
+"arquivo": "dados_anos_estudo_2016_2024/analfabetismo_e_turno_modalidade/analfabetismo_e_turno_modalidade_2018.json",
+"url": "https://simcaq.c3sl.ufpr.br/api/v1/years_of_study?dims=illiteracy,modality_shift&filter=min_year:%222018%22,max_year:%222018%22,state:%2222%22"
+},
+{
+"arquivo": "dados_anos_estudo_2016_2024/area_localidade_e_bolsa_familia/area_localidade_e_bolsa_familia_2016.json",
+"url": "https://simcaq.c3sl.ufpr.br/api/v1/years_of_study?dims=location,bolsa_familia&filter=min_year:%222016%22,max_year:%222016%22,state:%2222%22"
+},
+{
+"arquivo": "dados_anos_estudo_2016_2024/area_localidade_e_bolsa_familia/area_localidade_e_bolsa_familia_2017.json",
+"url": "https://simcaq.c3sl.ufpr.br/api/v1/years_of_study?dims=location,bolsa_familia&filter=min_year:%222017%22,max_year:%222017%22,state:%2222%22"
+},
+{
+"arquivo": "dados_anos_estudo_2016_2024/area_localidade_e_bolsa_familia/area_localidade_e_bolsa_familia_2018.json",
+"url": "https://simcaq.c3sl.ufpr.br/api/v1/years_of_study?dims=location,bolsa_familia&filter=min_year:%222018%22,max_year:%222018%22,state:%2222%22"
+},
+{
+"arquivo": "dados_anos_estudo_2016_2024/area_localidade_e_capital/area_localidade_e_capital_2016.json",
+"url": "https://simcaq.c3sl.ufpr.br/api/v1/years_of_study?dims=location,cap_code&filter=min_year:%222016%22,max_year:%222016%22,state:%2222%22"
+},
+{
+"arquivo": "dados_anos_estudo_2016_2024/area_localidade_e_capital/area_localidade_e_capital_2017.json",
+"url": "https://simcaq.c3sl.ufpr.br/api/v1/years_of_study?dims=location,cap_code&filter=min_year:%222017%22,max_year:%222017%22,state:%2222%22"
+},
+{
+"arquivo": "dados_anos_estudo_2016_2024/area_localidade_e_capital/area_localidade_e_capital_2018.json",
+"url": "https://simcaq.c3sl.ufpr.br/api/v1/years_of_study?dims=location,cap_code&filter=min_year:%222018%22,max_year:%222018%22,state:%2222%22"
+},
+{
+"arquivo": "dados_anos_estudo_2016_2024/area_localidade_e_cor_raca/area_localidade_e_cor_raca_2016.json",
+"url": "https://simcaq.c3sl.ufpr.br/api/v1/years_of_study?dims=location,new_pnad_ethnic_group&filter=min_year:%222016%22,max_year:%222016%22,state:%2222%22"
+},
+{
+"arquivo": "dados_anos_estudo_2016_2024/area_localidade_e_cor_raca/area_localidade_e_cor_raca_2017.json",
+"url": "https://simcaq.c3sl.ufpr.br/api/v1/years_of_study?dims=location,new_pnad_ethnic_group&filter=min_year:%222017%22,max_year:%222017%22,state:%2222%22"
+},
+{
+"arquivo": "dados_anos_estudo_2016_2024/area_localidade_e_cor_raca/area_localidade_e_cor_raca_2018.json",
+"url": "https://simcaq.c3sl.ufpr.br/api/v1/years_of_study?dims=location,new_pnad_ethnic_group&filter=min_year:%222018%22,max_year:%222018%22,state:%2222%22"
+},
+{
+"arquivo": "dados_anos_estudo_2016_2024/area_localidade_e_dependencia_administrativa/area_localidade_e_dependencia_administrativa_2016.json",
+"url": "https://simcaq.c3sl.ufpr.br/api/v1/years_of_study?dims=location,administrative_dependency&filter=min_year:%222016%22,max_year:%222016%22,state:%2222%22"
+},
+{
+"arquivo": "dados_anos_estudo_2016_2024/area_localidade_e_dependencia_administrativa/area_localidade_e_dependencia_administrativa_2017.json",
+"url": "https://simcaq.c3sl.ufpr.br/api/v1/years_of_study?dims=location,administrative_dependency&filter=min_year:%222017%22,max_year:%222017%22,state:%2222%22"
+},
+{
+"arquivo": "dados_anos_estudo_2016_2024/area_localidade_e_dependencia_administrativa/area_localidade_e_dependencia_administrativa_2018.json",
+"url": "https://simcaq.c3sl.ufpr.br/api/v1/years_of_study?dims=location,administrative_dependency&filter=min_year:%222018%22,max_year:%222018%22,state:%2222%22"
+},
+{
+"arquivo": "dados_anos_estudo_2016_2024/area_localidade_e_faixa_etaria/area_localidade_e_faixa_etaria_2016.json",
+"url": "https://simcaq.c3sl.ufpr.br/api/v1/years_of_study?dims=location,age_range&filter=min_year:%222016%22,max_year:%222016%22,state:%2222%22"
+},
+{
+"arquivo": "dados_anos_estudo_2016_2024/area_localidade_e_faixa_etaria/area_localidade_e_faixa_etaria_2017.json",
+"url": "https://simcaq.c3sl.ufpr.br/api/v1/years_of_study?dims=location,age_range&filter=min_year:%222017%22,max_year:%222017%22,state:%2222%22"
+},
+{
+"arquivo": "dados_anos_estudo_2016_2024/area_localidade_e_faixa_etaria/area_localidade_e_faixa_etaria_2018.json",
+"url": "https://simcaq.c3sl.ufpr.br/api/v1/years_of_study?dims=location,age_range&filter=min_year:%222018%22,max_year:%222018%22,state:%2222%22"
+},
+{
+"arquivo": "dados_anos_estudo_2016_2024/area_localidade_e_faixa_renda/area_localidade_e_faixa_renda_2016.json",
+"url": "https://simcaq.c3sl.ufpr.br/api/v1/years_of_study?dims=location,income_range&filter=min_year:%222016%22,max_year:%222016%22,state:%2222%22"
+},
+{
+"arquivo": "dados_anos_estudo_2016_2024/area_localidade_e_faixa_renda/area_localidade_e_faixa_renda_2017.json",
+"url": "https://simcaq.c3sl.ufpr.br/api/v1/years_of_study?dims=location,income_range&filter=min_year:%222017%22,max_year:%222017%22,state:%2222%22"
+},
+{
+"arquivo": "dados_anos_estudo_2016_2024/area_localidade_e_faixa_renda/area_localidade_e_faixa_renda_2018.json",
+"url": "https://simcaq.c3sl.ufpr.br/api/v1/years_of_study?dims=location,income_range&filter=min_year:%222018%22,max_year:%222018%22,state:%2222%22"
+},
+{
+"arquivo": "dados_anos_estudo_2016_2024/area_localidade_e_frequenta_escola/area_localidade_e_frequenta_escola_2016.json",
+"url": "https://simcaq.c3sl.ufpr.br/api/v1/years_of_study?dims=location,attends_school&filter=min_year:%222016%22,max_year:%222016%22,state:%2222%22"
+},
+{
+"arquivo": "dados_anos_estudo_2016_2024/area_localidade_e_frequenta_escola/area_localidade_e_frequenta_escola_2017.json",
+"url": "https://simcaq.c3sl.ufpr.br/api/v1/years_of_study?dims=location,attends_school&filter=min_year:%222017%22,max_year:%222017%22,state:%2222%22"
+},
+{
+"arquivo": "dados_anos_estudo_2016_2024/area_localidade_e_frequenta_escola/area_localidade_e_frequenta_escola_2018.json",
+"url": "https://simcaq.c3sl.ufpr.br/api/v1/years_of_study?dims=location,attends_school&filter=min_year:%222018%22,max_year:%222018%22,state:%2222%22"
+},
+{
+"arquivo": "dados_anos_estudo_2016_2024/area_localidade_e_modalidade_ensino/area_localidade_e_modalidade_ensino_2016.json",
+"url": "https://simcaq.c3sl.ufpr.br/api/v1/years_of_study?dims=location,modality&filter=min_year:%222016%22,max_year:%222016%22,state:%2222%22"
+},
+{
+"arquivo": "dados_anos_estudo_2016_2024/area_localidade_e_modalidade_ensino/area_localidade_e_modalidade_ensino_2017.json",
+"url": "https://simcaq.c3sl.ufpr.br/api/v1/years_of_study?dims=location,modality&filter=min_year:%222017%22,max_year:%222017%22,state:%2222%22"
+},
+{
+"arquivo": "dados_anos_estudo_2016_2024/area_localidade_e_modalidade_ensino/area_localidade_e_modalidade_ensino_2018.json",
+"url": "https://simcaq.c3sl.ufpr.br/api/v1/years_of_study?dims=location,modality&filter=min_year:%222018%22,max_year:%222018%22,state:%2222%22"
+},
+{
+"arquivo": "dados_anos_estudo_2016_2024/area_localidade_e_modalidade_frequentada/area_localidade_e_modalidade_frequentada_2016.json",
+"url": "https://simcaq.c3sl.ufpr.br/api/v1/years_of_study?dims=location,attended_modality&filter=min_year:%222016%22,max_year:%222016%22,state:%2222%22"
+},
+{
+"arquivo": "dados_anos_estudo_2016_2024/area_localidade_e_modalidade_frequentada/area_localidade_e_modalidade_frequentada_2017.json",
+"url": "https://simcaq.c3sl.ufpr.br/api/v1/years_of_study?dims=location,attended_modality&filter=min_year:%222017%22,max_year:%222017%22,state:%2222%22"
+},
+{
+"arquivo": "dados_anos_estudo_2016_2024/area_localidade_e_modalidade_frequentada/area_localidade_e_modalidade_frequentada_2018.json",
+"url": "https://simcaq.c3sl.ufpr.br/api/v1/years_of_study?dims=location,attended_modality&filter=min_year:%222018%22,max_year:%222018%22,state:%2222%22"
+},
+{
+"arquivo": "dados_anos_estudo_2016_2024/area_localidade_e_nivel_instrucao/area_localidade_e_nivel_instrucao_2016.json",
+"url": "https://simcaq.c3sl.ufpr.br/api/v1/years_of_study?dims=location,instruction_level&filter=min_year:%222016%22,max_year:%222016%22,state:%2222%22"
+},
+{
+"arquivo": "dados_anos_estudo_2016_2024/area_localidade_e_nivel_instrucao/area_localidade_e_nivel_instrucao_2017.json",
+"url": "https://simcaq.c3sl.ufpr.br/api/v1/years_of_study?dims=location,instruction_level&filter=min_year:%222017%22,max_year:%222017%22,state:%2222%22"
+},
+{
+"arquivo": "dados_anos_estudo_2016_2024/area_localidade_e_nivel_instrucao/area_localidade_e_nivel_instrucao_2018.json",
+"url": "https://simcaq.c3sl.ufpr.br/api/v1/years_of_study?dims=location,instruction_level&filter=min_year:%222018%22,max_year:%222018%22,state:%2222%22"
+},
+{
+"arquivo": "dados_anos_estudo_2016_2024/area_localidade_e_regiao_metropolitana/area_localidade_e_regiao_metropolitana_2016.json",
+"url": "https://simcaq.c3sl.ufpr.br/api/v1/years_of_study?dims=location,metro_code&filter=min_year:%222016%22,max_year:%222016%22,state:%2222%22"
+},
+{
+"arquivo": "dados_anos_estudo_2016_2024/area_localidade_e_regiao_metropolitana/area_localidade_e_regiao_metropolitana_2017.json",
+"url": "https://simcaq.c3sl.ufpr.br/api/v1/years_of_study?dims=location,metro_code&filter=min_year:%222017%22,max_year:%222017%22,state:%2222%22"
+},
+{
+"arquivo": "dados_anos_estudo_2016_2024/area_localidade_e_regiao_metropolitana/area_localidade_e_regiao_metropolitana_2018.json",
+"url": "https://simcaq.c3sl.ufpr.br/api/v1/years_of_study?dims=location,metro_code&filter=min_year:%222018%22,max_year:%222018%22,state:%2222%22"
+},
+{
+"arquivo": "dados_anos_estudo_2016_2024/area_localidade_e_sexo/area_localidade_e_sexo_2016.json",
+"url": "https://simcaq.c3sl.ufpr.br/api/v1/years_of_study?dims=location,gender&filter=min_year:%222016%22,max_year:%222016%22,state:%2222%22"
+},
+{
+"arquivo": "dados_anos_estudo_2016_2024/area_localidade_e_sexo/area_localidade_e_sexo_2017.json",
+"url": "https://simcaq.c3sl.ufpr.br/api/v1/years_of_study?dims=location,gender&filter=min_year:%222017%22,max_year:%222017%22,state:%2222%22"
+},
+{
+"arquivo": "dados_anos_estudo_2016_2024/area_localidade_e_sexo/area_localidade_e_sexo_2018.json",
+"url": "https://simcaq.c3sl.ufpr.br/api/v1/years_of_study?dims=location,gender&filter=min_year:%222018%22,max_year:%222018%22,state:%2222%22"
+},
+{
+"arquivo": "dados_anos_estudo_2016_2024/area_localidade_e_turno_modalidade/area_localidade_e_turno_modalidade_2016.json",
+"url": "https://simcaq.c3sl.ufpr.br/api/v1/years_of_study?dims=location,modality_shift&filter=min_year:%222016%22,max_year:%222016%22,state:%2222%22"
+},
+{
+"arquivo": "dados_anos_estudo_2016_2024/area_localidade_e_turno_modalidade/area_localidade_e_turno_modalidade_2017.json",
+"url": "https://simcaq.c3sl.ufpr.br/api/v1/years_of_study?dims=location,modality_shift&filter=min_year:%222017%22,max_year:%222017%22,state:%2222%22"
+},
+{
+"arquivo": "dados_anos_estudo_2016_2024/area_localidade_e_turno_modalidade/area_localidade_e_turno_modalidade_2018.json",
+"url": "https://simcaq.c3sl.ufpr.br/api/v1/years_of_study?dims=location,modality_shift&filter=min_year:%222018%22,max_year:%222018%22,state:%2222%22"
+},
+{
+"arquivo": "dados_anos_estudo_2016_2024/bolsa_familia_e_regiao_metropolitana/bolsa_familia_e_regiao_metropolitana_2016.json",
+"url": "https://simcaq.c3sl.ufpr.br/api/v1/years_of_study?dims=bolsa_familia,metro_code&filter=min_year:%222016%22,max_year:%222016%22,state:%2222%22"
+},
+{
+"arquivo": "dados_anos_estudo_2016_2024/bolsa_familia_e_regiao_metropolitana/bolsa_familia_e_regiao_metropolitana_2017.json",
+"url": "https://simcaq.c3sl.ufpr.br/api/v1/years_of_study?dims=bolsa_familia,metro_code&filter=min_year:%222017%22,max_year:%222017%22,state:%2222%22"
+},
+{
+"arquivo": "dados_anos_estudo_2016_2024/bolsa_familia_e_regiao_metropolitana/bolsa_familia_e_regiao_metropolitana_2018.json",
+"url": "https://simcaq.c3sl.ufpr.br/api/v1/years_of_study?dims=bolsa_familia,metro_code&filter=min_year:%222018%22,max_year:%222018%22,state:%2222%22"
+},
+{
+"arquivo": "dados_anos_estudo_2016_2024/bolsa_familia_e_sexo/bolsa_familia_e_sexo_2016.json",
+"url": "https://simcaq.c3sl.ufpr.br/api/v1/years_of_study?dims=bolsa_familia,gender&filter=min_year:%222016%22,max_year:%222016%22,state:%2222%22"
+},
+{
+"arquivo": "dados_anos_estudo_2016_2024/bolsa_familia_e_sexo/bolsa_familia_e_sexo_2017.json",
+"url": "https://simcaq.c3sl.ufpr.br/api/v1/years_of_study?dims=bolsa_familia,gender&filter=min_year:%222017%22,max_year:%222017%22,state:%2222%22"
+},
+{
+"arquivo": "dados_anos_estudo_2016_2024/bolsa_familia_e_sexo/bolsa_familia_e_sexo_2018.json",
+"url": "https://simcaq.c3sl.ufpr.br/api/v1/years_of_study?dims=bolsa_familia,gender&filter=min_year:%222018%22,max_year:%222018%22,state:%2222%22"
+},
+{
+"arquivo": "dados_anos_estudo_2016_2024/bolsa_familia_e_turno_modalidade/bolsa_familia_e_turno_modalidade_2016.json",
+"url": "https://simcaq.c3sl.ufpr.br/api/v1/years_of_study?dims=bolsa_familia,modality_shift&filter=min_year:%222016%22,max_year:%222016%22,state:%2222%22"
+},
+{
+"arquivo": "dados_anos_estudo_2016_2024/bolsa_familia_e_turno_modalidade/bolsa_familia_e_turno_modalidade_2017.json",
+"url": "https://simcaq.c3sl.ufpr.br/api/v1/years_of_study?dims=bolsa_familia,modality_shift&filter=min_year:%222017%22,max_year:%222017%22,state:%2222%22"
+},
+{
+"arquivo": "dados_anos_estudo_2016_2024/bolsa_familia_e_turno_modalidade/bolsa_familia_e_turno_modalidade_2018.json",
+"url": "https://simcaq.c3sl.ufpr.br/api/v1/years_of_study?dims=bolsa_familia,modality_shift&filter=min_year:%222018%22,max_year:%222018%22,state:%2222%22"
+},
+{
+"arquivo": "dados_anos_estudo_2016_2024/capital_e_bolsa_familia/capital_e_bolsa_familia_2016.json",
+"url": "https://simcaq.c3sl.ufpr.br/api/v1/years_of_study?dims=cap_code,bolsa_familia&filter=min_year:%222016%22,max_year:%222016%22,state:%2222%22"
+},
+{
+"arquivo": "dados_anos_estudo_2016_2024/capital_e_bolsa_familia/capital_e_bolsa_familia_2017.json",
+"url": "https://simcaq.c3sl.ufpr.br/api/v1/years_of_study?dims=cap_code,bolsa_familia&filter=min_year:%222017%22,max_year:%222017%22,state:%2222%22"
+},
+{
+"arquivo": "dados_anos_estudo_2016_2024/capital_e_bolsa_familia/capital_e_bolsa_familia_2018.json",
+"url": "https://simcaq.c3sl.ufpr.br/api/v1/years_of_study?dims=cap_code,bolsa_familia&filter=min_year:%222018%22,max_year:%222018%22,state:%2222%22"
+},
+{
+"arquivo": "dados_anos_estudo_2016_2024/capital_e_cor_raca/capital_e_cor_raca_2016.json",
+"url": "https://simcaq.c3sl.ufpr.br/api/v1/years_of_study?dims=cap_code,new_pnad_ethnic_group&filter=min_year:%222016%22,max_year:%222016%22,state:%2222%22"
+},
+{
+"arquivo": "dados_anos_estudo_2016_2024/capital_e_cor_raca/capital_e_cor_raca_2017.json",
+"url": "https://simcaq.c3sl.ufpr.br/api/v1/years_of_study?dims=cap_code,new_pnad_ethnic_group&filter=min_year:%222017%22,max_year:%222017%22,state:%2222%22"
+},
+{
+"arquivo": "dados_anos_estudo_2016_2024/capital_e_cor_raca/capital_e_cor_raca_2018.json",
+"url": "https://simcaq.c3sl.ufpr.br/api/v1/years_of_study?dims=cap_code,new_pnad_ethnic_group&filter=min_year:%222018%22,max_year:%222018%22,state:%2222%22"
+},
+{
+"arquivo": "dados_anos_estudo_2016_2024/capital_e_dependencia_administrativa/capital_e_dependencia_administrativa_2016.json",
+"url": "https://simcaq.c3sl.ufpr.br/api/v1/years_of_study?dims=cap_code,administrative_dependency&filter=min_year:%222016%22,max_year:%222016%22,state:%2222%22"
+},
+{
+"arquivo": "dados_anos_estudo_2016_2024/capital_e_dependencia_administrativa/capital_e_dependencia_administrativa_2017.json",
+"url": "https://simcaq.c3sl.ufpr.br/api/v1/years_of_study?dims=cap_code,administrative_dependency&filter=min_year:%222017%22,max_year:%222017%22,state:%2222%22"
+},
+{
+"arquivo": "dados_anos_estudo_2016_2024/capital_e_dependencia_administrativa/capital_e_dependencia_administrativa_2018.json",
+"url": "https://simcaq.c3sl.ufpr.br/api/v1/years_of_study?dims=cap_code,administrative_dependency&filter=min_year:%222018%22,max_year:%222018%22,state:%2222%22"
+},
+{
+"arquivo": "dados_anos_estudo_2016_2024/capital_e_faixa_etaria/capital_e_faixa_etaria_2016.json",
+"url": "https://simcaq.c3sl.ufpr.br/api/v1/years_of_study?dims=cap_code,age_range&filter=min_year:%222016%22,max_year:%222016%22,state:%2222%22"
+},
+{
+"arquivo": "dados_anos_estudo_2016_2024/capital_e_faixa_etaria/capital_e_faixa_etaria_2017.json",
+"url": "https://simcaq.c3sl.ufpr.br/api/v1/years_of_study?dims=cap_code,age_range&filter=min_year:%222017%22,max_year:%222017%22,state:%2222%22"
+},
+{
+"arquivo": "dados_anos_estudo_2016_2024/capital_e_faixa_etaria/capital_e_faixa_etaria_2018.json",
+"url": "https://simcaq.c3sl.ufpr.br/api/v1/years_of_study?dims=cap_code,age_range&filter=min_year:%222018%22,max_year:%222018%22,state:%2222%22"
+},
+{
+"arquivo": "dados_anos_estudo_2016_2024/capital_e_faixa_renda/capital_e_faixa_renda_2016.json",
+"url": "https://simcaq.c3sl.ufpr.br/api/v1/years_of_study?dims=cap_code,income_range&filter=min_year:%222016%22,max_year:%222016%22,state:%2222%22"
+},
+{
+"arquivo": "dados_anos_estudo_2016_2024/capital_e_faixa_renda/capital_e_faixa_renda_2017.json",
+"url": "https://simcaq.c3sl.ufpr.br/api/v1/years_of_study?dims=cap_code,income_range&filter=min_year:%222017%22,max_year:%222017%22,state:%2222%22"
+},
+{
+"arquivo": "dados_anos_estudo_2016_2024/capital_e_faixa_renda/capital_e_faixa_renda_2018.json",
+"url": "https://simcaq.c3sl.ufpr.br/api/v1/years_of_study?dims=cap_code,income_range&filter=min_year:%222018%22,max_year:%222018%22,state:%2222%22"
+},
+{
+"arquivo": "dados_anos_estudo_2016_2024/capital_e_frequenta_escola/capital_e_frequenta_escola_2016.json",
+"url": "https://simcaq.c3sl.ufpr.br/api/v1/years_of_study?dims=cap_code,attends_school&filter=min_year:%222016%22,max_year:%222016%22,state:%2222%22"
+},
+{
+"arquivo": "dados_anos_estudo_2016_2024/capital_e_frequenta_escola/capital_e_frequenta_escola_2017.json",
+"url": "https://simcaq.c3sl.ufpr.br/api/v1/years_of_study?dims=cap_code,attends_school&filter=min_year:%222017%22,max_year:%222017%22,state:%2222%22"
+},
+{
+"arquivo": "dados_anos_estudo_2016_2024/capital_e_frequenta_escola/capital_e_frequenta_escola_2018.json",
+"url": "https://simcaq.c3sl.ufpr.br/api/v1/years_of_study?dims=cap_code,attends_school&filter=min_year:%222018%22,max_year:%222018%22,state:%2222%22"
+},
+{
+"arquivo": "dados_anos_estudo_2016_2024/capital_e_modalidade_ensino/capital_e_modalidade_ensino_2016.json",
+"url": "https://simcaq.c3sl.ufpr.br/api/v1/years_of_study?dims=cap_code,modality&filter=min_year:%222016%22,max_year:%222016%22,state:%2222%22"
+},
+{
+"arquivo": "dados_anos_estudo_2016_2024/capital_e_modalidade_ensino/capital_e_modalidade_ensino_2017.json",
+"url": "https://simcaq.c3sl.ufpr.br/api/v1/years_of_study?dims=cap_code,modality&filter=min_year:%222017%22,max_year:%222017%22,state:%2222%22"
+},
+{
+"arquivo": "dados_anos_estudo_2016_2024/capital_e_modalidade_ensino/capital_e_modalidade_ensino_2018.json",
+"url": "https://simcaq.c3sl.ufpr.br/api/v1/years_of_study?dims=cap_code,modality&filter=min_year:%222018%22,max_year:%222018%22,state:%2222%22"
+},
+{
+"arquivo": "dados_anos_estudo_2016_2024/capital_e_modalidade_frequentada/capital_e_modalidade_frequentada_2016.json",
+"url": "https://simcaq.c3sl.ufpr.br/api/v1/years_of_study?dims=cap_code,attended_modality&filter=min_year:%222016%22,max_year:%222016%22,state:%2222%22"
+},
+{
+"arquivo": "dados_anos_estudo_2016_2024/capital_e_modalidade_frequentada/capital_e_modalidade_frequentada_2017.json",
+"url": "https://simcaq.c3sl.ufpr.br/api/v1/years_of_study?dims=cap_code,attended_modality&filter=min_year:%222017%22,max_year:%222017%22,state:%2222%22"
+},
+{
+"arquivo": "dados_anos_estudo_2016_2024/capital_e_modalidade_frequentada/capital_e_modalidade_frequentada_2018.json",
+"url": "https://simcaq.c3sl.ufpr.br/api/v1/years_of_study?dims=cap_code,attended_modality&filter=min_year:%222018%22,max_year:%222018%22,state:%2222%22"
+},
+{
+"arquivo": "dados_anos_estudo_2016_2024/capital_e_nivel_instrucao/capital_e_nivel_instrucao_2016.json",
+"url": "https://simcaq.c3sl.ufpr.br/api/v1/years_of_study?dims=cap_code,instruction_level&filter=min_year:%222016%22,max_year:%222016%22,state:%2222%22"
+},
+{
+"arquivo": "dados_anos_estudo_2016_2024/capital_e_nivel_instrucao/capital_e_nivel_instrucao_2017.json",
+"url": "https://simcaq.c3sl.ufpr.br/api/v1/years_of_study?dims=cap_code,instruction_level&filter=min_year:%222017%22,max_year:%222017%22,state:%2222%22"
+},
+{
+"arquivo": "dados_anos_estudo_2016_2024/capital_e_nivel_instrucao/capital_e_nivel_instrucao_2018.json",
+"url": "https://simcaq.c3sl.ufpr.br/api/v1/years_of_study?dims=cap_code,instruction_level&filter=min_year:%222018%22,max_year:%222018%22,state:%2222%22"
+},
+{
+"arquivo": "dados_anos_estudo_2016_2024/capital_e_regiao_metropolitana/capital_e_regiao_metropolitana_2016.json",
+"url": "https://simcaq.c3sl.ufpr.br/api/v1/years_of_study?dims=cap_code,metro_code&filter=min_year:%222016%22,max_year:%222016%22,state:%2222%22"
+},
+{
+"arquivo": "dados_anos_estudo_2016_2024/capital_e_regiao_metropolitana/capital_e_regiao_metropolitana_2017.json",
+"url": "https://simcaq.c3sl.ufpr.br/api/v1/years_of_study?dims=cap_code,metro_code&filter=min_year:%222017%22,max_year:%222017%22,state:%2222%22"
+},
+{
+"arquivo": "dados_anos_estudo_2016_2024/capital_e_regiao_metropolitana/capital_e_regiao_metropolitana_2018.json",
+"url": "https://simcaq.c3sl.ufpr.br/api/v1/years_of_study?dims=cap_code,metro_code&filter=min_year:%222018%22,max_year:%222018%22,state:%2222%22"
+},
+{
+"arquivo": "dados_anos_estudo_2016_2024/capital_e_sexo/capital_e_sexo_2016.json",
+"url": "https://simcaq.c3sl.ufpr.br/api/v1/years_of_study?dims=cap_code,gender&filter=min_year:%222016%22,max_year:%222016%22,state:%2222%22"
+},
+{
+"arquivo": "dados_anos_estudo_2016_2024/capital_e_sexo/capital_e_sexo_2017.json",
+"url": "https://simcaq.c3sl.ufpr.br/api/v1/years_of_study?dims=cap_code,gender&filter=min_year:%222017%22,max_year:%222017%22,state:%2222%22"
+},
+{
+"arquivo": "dados_anos_estudo_2016_2024/capital_e_sexo/capital_e_sexo_2018.json",
+"url": "https://simcaq.c3sl.ufpr.br/api/v1/years_of_study?dims=cap_code,gender&filter=min_year:%222018%22,max_year:%222018%22,state:%2222%22"
+},
+{
+"arquivo": "dados_anos_estudo_2016_2024/capital_e_turno_modalidade/capital_e_turno_modalidade_2016.json",
+"url": "https://simcaq.c3sl.ufpr.br/api/v1/years_of_study?dims=cap_code,modality_shift&filter=min_year:%222016%22,max_year:%222016%22,state:%2222%22"
+},
+{
+"arquivo": "dados_anos_estudo_2016_2024/capital_e_turno_modalidade/capital_e_turno_modalidade_2017.json",
+"url": "https://simcaq.c3sl.ufpr.br/api/v1/years_of_study?dims=cap_code,modality_shift&filter=min_year:%222017%22,max_year:%222017%22,state:%2222%22"
+},
+{
+"arquivo": "dados_anos_estudo_2016_2024/capital_e_turno_modalidade/capital_e_turno_modalidade_2018.json",
+"url": "https://simcaq.c3sl.ufpr.br/api/v1/years_of_study?dims=cap_code,modality_shift&filter=min_year:%222018%22,max_year:%222018%22,state:%2222%22"
+},
+{
+"arquivo": "dados_anos_estudo_2016_2024/cor_raca_e_bolsa_familia/cor_raca_e_bolsa_familia_2016.json",
+"url": "https://simcaq.c3sl.ufpr.br/api/v1/years_of_study?dims=new_pnad_ethnic_group,bolsa_familia&filter=min_year:%222016%22,max_year:%222016%22,state:%2222%22"
+},
+{
+"arquivo": "dados_anos_estudo_2016_2024/cor_raca_e_bolsa_familia/cor_raca_e_bolsa_familia_2017.json",
+"url": "https://simcaq.c3sl.ufpr.br/api/v1/years_of_study?dims=new_pnad_ethnic_group,bolsa_familia&filter=min_year:%222017%22,max_year:%222017%22,state:%2222%22"
+},
+{
+"arquivo": "dados_anos_estudo_2016_2024/cor_raca_e_bolsa_familia/cor_raca_e_bolsa_familia_2018.json",
+"url": "https://simcaq.c3sl.ufpr.br/api/v1/years_of_study?dims=new_pnad_ethnic_group,bolsa_familia&filter=min_year:%222018%22,max_year:%222018%22,state:%2222%22"
+},
+{
+"arquivo": "dados_anos_estudo_2016_2024/cor_raca_e_dependencia_administrativa/cor_raca_e_dependencia_administrativa_2016.json",
+"url": "https://simcaq.c3sl.ufpr.br/api/v1/years_of_study?dims=new_pnad_ethnic_group,administrative_dependency&filter=min_year:%222016%22,max_year:%222016%22,state:%2222%22"
+},
+{
+"arquivo": "dados_anos_estudo_2016_2024/cor_raca_e_dependencia_administrativa/cor_raca_e_dependencia_administrativa_2017.json",
+"url": "https://simcaq.c3sl.ufpr.br/api/v1/years_of_study?dims=new_pnad_ethnic_group,administrative_dependency&filter=min_year:%222017%22,max_year:%222017%22,state:%2222%22"
+},
+{
+"arquivo": "dados_anos_estudo_2016_2024/cor_raca_e_dependencia_administrativa/cor_raca_e_dependencia_administrativa_2018.json",
+"url": "https://simcaq.c3sl.ufpr.br/api/v1/years_of_study?dims=new_pnad_ethnic_group,administrative_dependency&filter=min_year:%222018%22,max_year:%222018%22,state:%2222%22"
+},
+{
+"arquivo": "dados_anos_estudo_2016_2024/cor_raca_e_faixa_etaria/cor_raca_e_faixa_etaria_2016.json",
+"url": "https://simcaq.c3sl.ufpr.br/api/v1/years_of_study?dims=new_pnad_ethnic_group,age_range&filter=min_year:%222016%22,max_year:%222016%22,state:%2222%22"
+},
+{
+"arquivo": "dados_anos_estudo_2016_2024/cor_raca_e_faixa_etaria/cor_raca_e_faixa_etaria_2017.json",
+"url": "https://simcaq.c3sl.ufpr.br/api/v1/years_of_study?dims=new_pnad_ethnic_group,age_range&filter=min_year:%222017%22,max_year:%222017%22,state:%2222%22"
+},
+{
+"arquivo": "dados_anos_estudo_2016_2024/cor_raca_e_faixa_etaria/cor_raca_e_faixa_etaria_2018.json",
+"url": "https://simcaq.c3sl.ufpr.br/api/v1/years_of_study?dims=new_pnad_ethnic_group,age_range&filter=min_year:%222018%22,max_year:%222018%22,state:%2222%22"
+},
+{
+"arquivo": "dados_anos_estudo_2016_2024/cor_raca_e_faixa_renda/cor_raca_e_faixa_renda_2016.json",
+"url": "https://simcaq.c3sl.ufpr.br/api/v1/years_of_study?dims=new_pnad_ethnic_group,income_range&filter=min_year:%222016%22,max_year:%222016%22,state:%2222%22"
+},
+{
+"arquivo": "dados_anos_estudo_2016_2024/cor_raca_e_faixa_renda/cor_raca_e_faixa_renda_2017.json",
+"url": "https://simcaq.c3sl.ufpr.br/api/v1/years_of_study?dims=new_pnad_ethnic_group,income_range&filter=min_year:%222017%22,max_year:%222017%22,state:%2222%22"
+},
+{
+"arquivo": "dados_anos_estudo_2016_2024/cor_raca_e_faixa_renda/cor_raca_e_faixa_renda_2018.json",
+"url": "https://simcaq.c3sl.ufpr.br/api/v1/years_of_study?dims=new_pnad_ethnic_group,income_range&filter=min_year:%222018%22,max_year:%222018%22,state:%2222%22"
+},
+{
+"arquivo": "dados_anos_estudo_2016_2024/cor_raca_e_frequenta_escola/cor_raca_e_frequenta_escola_2016.json",
+"url": "https://simcaq.c3sl.ufpr.br/api/v1/years_of_study?dims=new_pnad_ethnic_group,attends_school&filter=min_year:%222016%22,max_year:%222016%22,state:%2222%22"
+},
+{
+"arquivo": "dados_anos_estudo_2016_2024/cor_raca_e_frequenta_escola/cor_raca_e_frequenta_escola_2017.json",
+"url": "https://simcaq.c3sl.ufpr.br/api/v1/years_of_study?dims=new_pnad_ethnic_group,attends_school&filter=min_year:%222017%22,max_year:%222017%22,state:%2222%22"
+},
+{
+"arquivo": "dados_anos_estudo_2016_2024/cor_raca_e_frequenta_escola/cor_raca_e_frequenta_escola_2018.json",
+"url": "https://simcaq.c3sl.ufpr.br/api/v1/years_of_study?dims=new_pnad_ethnic_group,attends_school&filter=min_year:%222018%22,max_year:%222018%22,state:%2222%22"
+},
+{
+"arquivo": "dados_anos_estudo_2016_2024/cor_raca_e_modalidade_ensino/cor_raca_e_modalidade_ensino_2016.json",
+"url": "https://simcaq.c3sl.ufpr.br/api/v1/years_of_study?dims=new_pnad_ethnic_group,modality&filter=min_year:%222016%22,max_year:%222016%22,state:%2222%22"
+},
+{
+"arquivo": "dados_anos_estudo_2016_2024/cor_raca_e_modalidade_ensino/cor_raca_e_modalidade_ensino_2017.json",
+"url": "https://simcaq.c3sl.ufpr.br/api/v1/years_of_study?dims=new_pnad_ethnic_group,modality&filter=min_year:%222017%22,max_year:%222017%22,state:%2222%22"
+},
+{
+"arquivo": "dados_anos_estudo_2016_2024/cor_raca_e_modalidade_ensino/cor_raca_e_modalidade_ensino_2018.json",
+"url": "https://simcaq.c3sl.ufpr.br/api/v1/years_of_study?dims=new_pnad_ethnic_group,modality&filter=min_year:%222018%22,max_year:%222018%22,state:%2222%22"
+},
+{
+"arquivo": "dados_anos_estudo_2016_2024/cor_raca_e_modalidade_frequentada/cor_raca_e_modalidade_frequentada_2016.json",
+"url": "https://simcaq.c3sl.ufpr.br/api/v1/years_of_study?dims=new_pnad_ethnic_group,attended_modality&filter=min_year:%222016%22,max_year:%222016%22,state:%2222%22"
+},
+{
+"arquivo": "dados_anos_estudo_2016_2024/cor_raca_e_modalidade_frequentada/cor_raca_e_modalidade_frequentada_2017.json",
+"url": "https://simcaq.c3sl.ufpr.br/api/v1/years_of_study?dims=new_pnad_ethnic_group,attended_modality&filter=min_year:%222017%22,max_year:%222017%22,state:%2222%22"
+},
+{
+"arquivo": "dados_anos_estudo_2016_2024/cor_raca_e_modalidade_frequentada/cor_raca_e_modalidade_frequentada_2018.json",
+"url": "https://simcaq.c3sl.ufpr.br/api/v1/years_of_study?dims=new_pnad_ethnic_group,attended_modality&filter=min_year:%222018%22,max_year:%222018%22,state:%2222%22"
+},
+{
+"arquivo": "dados_anos_estudo_2016_2024/cor_raca_e_nivel_instrucao/cor_raca_e_nivel_instrucao_2016.json",
+"url": "https://simcaq.c3sl.ufpr.br/api/v1/years_of_study?dims=new_pnad_ethnic_group,instruction_level&filter=min_year:%222016%22,max_year:%222016%22,state:%2222%22"
+},
+{
+"arquivo": "dados_anos_estudo_2016_2024/cor_raca_e_nivel_instrucao/cor_raca_e_nivel_instrucao_2017.json",
+"url": "https://simcaq.c3sl.ufpr.br/api/v1/years_of_study?dims=new_pnad_ethnic_group,instruction_level&filter=min_year:%222017%22,max_year:%222017%22,state:%2222%22"
+},
+{
+"arquivo": "dados_anos_estudo_2016_2024/cor_raca_e_nivel_instrucao/cor_raca_e_nivel_instrucao_2018.json",
+"url": "https://simcaq.c3sl.ufpr.br/api/v1/years_of_study?dims=new_pnad_ethnic_group,instruction_level&filter=min_year:%222018%22,max_year:%222018%22,state:%2222%22"
+},
+{
+"arquivo": "dados_anos_estudo_2016_2024/cor_raca_e_regiao_metropolitana/cor_raca_e_regiao_metropolitana_2016.json",
+"url": "https://simcaq.c3sl.ufpr.br/api/v1/years_of_study?dims=new_pnad_ethnic_group,metro_code&filter=min_year:%222016%22,max_year:%222016%22,state:%2222%22"
+},
+{
+"arquivo": "dados_anos_estudo_2016_2024/cor_raca_e_regiao_metropolitana/cor_raca_e_regiao_metropolitana_2017.json",
+"url": "https://simcaq.c3sl.ufpr.br/api/v1/years_of_study?dims=new_pnad_ethnic_group,metro_code&filter=min_year:%222017%22,max_year:%222017%22,state:%2222%22"
+},
+{
+"arquivo": "dados_anos_estudo_2016_2024/cor_raca_e_regiao_metropolitana/cor_raca_e_regiao_metropolitana_2018.json",
+"url": "https://simcaq.c3sl.ufpr.br/api/v1/years_of_study?dims=new_pnad_ethnic_group,metro_code&filter=min_year:%222018%22,max_year:%222018%22,state:%2222%22"
+},
+{
+"arquivo": "dados_anos_estudo_2016_2024/cor_raca_e_sexo/cor_raca_e_sexo_2016.json",
+"url": "https://simcaq.c3sl.ufpr.br/api/v1/years_of_study?dims=new_pnad_ethnic_group,gender&filter=min_year:%222016%22,max_year:%222016%22,state:%2222%22"
+},
+{
+"arquivo": "dados_anos_estudo_2016_2024/cor_raca_e_sexo/cor_raca_e_sexo_2017.json",
+"url": "https://simcaq.c3sl.ufpr.br/api/v1/years_of_study?dims=new_pnad_ethnic_group,gender&filter=min_year:%222017%22,max_year:%222017%22,state:%2222%22"
+},
+{
+"arquivo": "dados_anos_estudo_2016_2024/cor_raca_e_sexo/cor_raca_e_sexo_2018.json",
+"url": "https://simcaq.c3sl.ufpr.br/api/v1/years_of_study?dims=new_pnad_ethnic_group,gender&filter=min_year:%222018%22,max_year:%222018%22,state:%2222%22"
+},
+{
+"arquivo": "dados_anos_estudo_2016_2024/cor_raca_e_turno_modalidade/cor_raca_e_turno_modalidade_2016.json",
+"url": "https://simcaq.c3sl.ufpr.br/api/v1/years_of_study?dims=new_pnad_ethnic_group,modality_shift&filter=min_year:%222016%22,max_year:%222016%22,state:%2222%22"
+},
+{
+"arquivo": "dados_anos_estudo_2016_2024/cor_raca_e_turno_modalidade/cor_raca_e_turno_modalidade_2017.json",
+"url": "https://simcaq.c3sl.ufpr.br/api/v1/years_of_study?dims=new_pnad_ethnic_group,modality_shift&filter=min_year:%222017%22,max_year:%222017%22,state:%2222%22"
+},
+{
+"arquivo": "dados_anos_estudo_2016_2024/cor_raca_e_turno_modalidade/cor_raca_e_turno_modalidade_2018.json",
+"url": "https://simcaq.c3sl.ufpr.br/api/v1/years_of_study?dims=new_pnad_ethnic_group,modality_shift&filter=min_year:%222018%22,max_year:%222018%22,state:%2222%22"
+},
+{
+"arquivo": "dados_anos_estudo_2016_2024/dependencia_administrativa_e_bolsa_familia/dependencia_administrativa_e_bolsa_familia_2016.json",
+"url": "https://simcaq.c3sl.ufpr.br/api/v1/years_of_study?dims=administrative_dependency,bolsa_familia&filter=min_year:%222016%22,max_year:%222016%22,state:%2222%22"
+},
+{
+"arquivo": "dados_anos_estudo_2016_2024/dependencia_administrativa_e_bolsa_familia/dependencia_administrativa_e_bolsa_familia_2017.json",
+"url": "https://simcaq.c3sl.ufpr.br/api/v1/years_of_study?dims=administrative_dependency,bolsa_familia&filter=min_year:%222017%22,max_year:%222017%22,state:%2222%22"
+},
+{
+"arquivo": "dados_anos_estudo_2016_2024/dependencia_administrativa_e_bolsa_familia/dependencia_administrativa_e_bolsa_familia_2018.json",
+"url": "https://simcaq.c3sl.ufpr.br/api/v1/years_of_study?dims=administrative_dependency,bolsa_familia&filter=min_year:%222018%22,max_year:%222018%22,state:%2222%22"
+},
+{
+"arquivo": "dados_anos_estudo_2016_2024/dependencia_administrativa_e_faixa_etaria/dependencia_administrativa_e_faixa_etaria_2016.json",
+"url": "https://simcaq.c3sl.ufpr.br/api/v1/years_of_study?dims=administrative_dependency,age_range&filter=min_year:%222016%22,max_year:%222016%22,state:%2222%22"
+},
+{
+"arquivo": "dados_anos_estudo_2016_2024/dependencia_administrativa_e_faixa_etaria/dependencia_administrativa_e_faixa_etaria_2017.json",
+"url": "https://simcaq.c3sl.ufpr.br/api/v1/years_of_study?dims=administrative_dependency,age_range&filter=min_year:%222017%22,max_year:%222017%22,state:%2222%22"
+},
+{
+"arquivo": "dados_anos_estudo_2016_2024/dependencia_administrativa_e_faixa_etaria/dependencia_administrativa_e_faixa_etaria_2018.json",
+"url": "https://simcaq.c3sl.ufpr.br/api/v1/years_of_study?dims=administrative_dependency,age_range&filter=min_year:%222018%22,max_year:%222018%22,state:%2222%22"
+},
+{
+"arquivo": "dados_anos_estudo_2016_2024/dependencia_administrativa_e_faixa_renda/dependencia_administrativa_e_faixa_renda_2016.json",
+"url": "https://simcaq.c3sl.ufpr.br/api/v1/years_of_study?dims=administrative_dependency,income_range&filter=min_year:%222016%22,max_year:%222016%22,state:%2222%22"
+},
+{
+"arquivo": "dados_anos_estudo_2016_2024/dependencia_administrativa_e_faixa_renda/dependencia_administrativa_e_faixa_renda_2017.json",
+"url": "https://simcaq.c3sl.ufpr.br/api/v1/years_of_study?dims=administrative_dependency,income_range&filter=min_year:%222017%22,max_year:%222017%22,state:%2222%22"
+},
+{
+"arquivo": "dados_anos_estudo_2016_2024/dependencia_administrativa_e_faixa_renda/dependencia_administrativa_e_faixa_renda_2018.json",
+"url": "https://simcaq.c3sl.ufpr.br/api/v1/years_of_study?dims=administrative_dependency,income_range&filter=min_year:%222018%22,max_year:%222018%22,state:%2222%22"
+},
+{
+"arquivo": "dados_anos_estudo_2016_2024/dependencia_administrativa_e_frequenta_escola/dependencia_administrativa_e_frequenta_escola_2016.json",
+"url": "https://simcaq.c3sl.ufpr.br/api/v1/years_of_study?dims=administrative_dependency,attends_school&filter=min_year:%222016%22,max_year:%222016%22,state:%2222%22"
+},
+{
+"arquivo": "dados_anos_estudo_2016_2024/dependencia_administrativa_e_frequenta_escola/dependencia_administrativa_e_frequenta_escola_2017.json",
+"url": "https://simcaq.c3sl.ufpr.br/api/v1/years_of_study?dims=administrative_dependency,attends_school&filter=min_year:%222017%22,max_year:%222017%22,state:%2222%22"
+},
+{
+"arquivo": "dados_anos_estudo_2016_2024/dependencia_administrativa_e_frequenta_escola/dependencia_administrativa_e_frequenta_escola_2018.json",
+"url": "https://simcaq.c3sl.ufpr.br/api/v1/years_of_study?dims=administrative_dependency,attends_school&filter=min_year:%222018%22,max_year:%222018%22,state:%2222%22"
+},
+{
+"arquivo": "dados_anos_estudo_2016_2024/dependencia_administrativa_e_modalidade_ensino/dependencia_administrativa_e_modalidade_ensino_2016.json",
+"url": "https://simcaq.c3sl.ufpr.br/api/v1/years_of_study?dims=administrative_dependency,modality&filter=min_year:%222016%22,max_year:%222016%22,state:%2222%22"
+},
+{
+"arquivo": "dados_anos_estudo_2016_2024/dependencia_administrativa_e_modalidade_ensino/dependencia_administrativa_e_modalidade_ensino_2017.json",
+"url": "https://simcaq.c3sl.ufpr.br/api/v1/years_of_study?dims=administrative_dependency,modality&filter=min_year:%222017%22,max_year:%222017%22,state:%2222%22"
+},
+{
+"arquivo": "dados_anos_estudo_2016_2024/dependencia_administrativa_e_modalidade_ensino/dependencia_administrativa_e_modalidade_ensino_2018.json",
+"url": "https://simcaq.c3sl.ufpr.br/api/v1/years_of_study?dims=administrative_dependency,modality&filter=min_year:%222018%22,max_year:%222018%22,state:%2222%22"
+},
+{
+"arquivo": "dados_anos_estudo_2016_2024/dependencia_administrativa_e_modalidade_frequentada/dependencia_administrativa_e_modalidade_frequentada_2016.json",
+"url": "https://simcaq.c3sl.ufpr.br/api/v1/years_of_study?dims=administrative_dependency,attended_modality&filter=min_year:%222016%22,max_year:%222016%22,state:%2222%22"
+},
+{
+"arquivo": "dados_anos_estudo_2016_2024/dependencia_administrativa_e_modalidade_frequentada/dependencia_administrativa_e_modalidade_frequentada_2017.json",
+"url": "https://simcaq.c3sl.ufpr.br/api/v1/years_of_study?dims=administrative_dependency,attended_modality&filter=min_year:%222017%22,max_year:%222017%22,state:%2222%22"
+},
+{
+"arquivo": "dados_anos_estudo_2016_2024/dependencia_administrativa_e_modalidade_frequentada/dependencia_administrativa_e_modalidade_frequentada_2018.json",
+"url": "https://simcaq.c3sl.ufpr.br/api/v1/years_of_study?dims=administrative_dependency,attended_modality&filter=min_year:%222018%22,max_year:%222018%22,state:%2222%22"
+},
+{
+"arquivo": "dados_anos_estudo_2016_2024/dependencia_administrativa_e_nivel_instrucao/dependencia_administrativa_e_nivel_instrucao_2016.json",
+"url": "https://simcaq.c3sl.ufpr.br/api/v1/years_of_study?dims=administrative_dependency,instruction_level&filter=min_year:%222016%22,max_year:%222016%22,state:%2222%22"
+},
+{
+"arquivo": "dados_anos_estudo_2016_2024/dependencia_administrativa_e_nivel_instrucao/dependencia_administrativa_e_nivel_instrucao_2017.json",
+"url": "https://simcaq.c3sl.ufpr.br/api/v1/years_of_study?dims=administrative_dependency,instruction_level&filter=min_year:%222017%22,max_year:%222017%22,state:%2222%22"
+},
+{
+"arquivo": "dados_anos_estudo_2016_2024/dependencia_administrativa_e_nivel_instrucao/dependencia_administrativa_e_nivel_instrucao_2018.json",
+"url": "https://simcaq.c3sl.ufpr.br/api/v1/years_of_study?dims=administrative_dependency,instruction_level&filter=min_year:%222018%22,max_year:%222018%22,state:%2222%22"
+},
+{
+"arquivo": "dados_anos_estudo_2016_2024/dependencia_administrativa_e_regiao_metropolitana/dependencia_administrativa_e_regiao_metropolitana_2016.json",
+"url": "https://simcaq.c3sl.ufpr.br/api/v1/years_of_study?dims=administrative_dependency,metro_code&filter=min_year:%222016%22,max_year:%222016%22,state:%2222%22"
+},
+{
+"arquivo": "dados_anos_estudo_2016_2024/dependencia_administrativa_e_regiao_metropolitana/dependencia_administrativa_e_regiao_metropolitana_2017.json",
+"url": "https://simcaq.c3sl.ufpr.br/api/v1/years_of_study?dims=administrative_dependency,metro_code&filter=min_year:%222017%22,max_year:%222017%22,state:%2222%22"
+},
+{
+"arquivo": "dados_anos_estudo_2016_2024/dependencia_administrativa_e_regiao_metropolitana/dependencia_administrativa_e_regiao_metropolitana_2018.json",
+"url": "https://simcaq.c3sl.ufpr.br/api/v1/years_of_study?dims=administrative_dependency,metro_code&filter=min_year:%222018%22,max_year:%222018%22,state:%2222%22"
+},
+{
+"arquivo": "dados_anos_estudo_2016_2024/dependencia_administrativa_e_sexo/dependencia_administrativa_e_sexo_2016.json",
+"url": "https://simcaq.c3sl.ufpr.br/api/v1/years_of_study?dims=administrative_dependency,gender&filter=min_year:%222016%22,max_year:%222016%22,state:%2222%22"
+},
+{
+"arquivo": "dados_anos_estudo_2016_2024/dependencia_administrativa_e_sexo/dependencia_administrativa_e_sexo_2017.json",
+"url": "https://simcaq.c3sl.ufpr.br/api/v1/years_of_study?dims=administrative_dependency,gender&filter=min_year:%222017%22,max_year:%222017%22,state:%2222%22"
+},
+{
+"arquivo": "dados_anos_estudo_2016_2024/dependencia_administrativa_e_sexo/dependencia_administrativa_e_sexo_2018.json",
+"url": "https://simcaq.c3sl.ufpr.br/api/v1/years_of_study?dims=administrative_dependency,gender&filter=min_year:%222018%22,max_year:%222018%22,state:%2222%22"
+},
+{
+"arquivo": "dados_anos_estudo_2016_2024/dependencia_administrativa_e_turno_modalidade/dependencia_administrativa_e_turno_modalidade_2016.json",
+"url": "https://simcaq.c3sl.ufpr.br/api/v1/years_of_study?dims=administrative_dependency,modality_shift&filter=min_year:%222016%22,max_year:%222016%22,state:%2222%22"
+},
+{
+"arquivo": "dados_anos_estudo_2016_2024/dependencia_administrativa_e_turno_modalidade/dependencia_administrativa_e_turno_modalidade_2017.json",
+"url": "https://simcaq.c3sl.ufpr.br/api/v1/years_of_study?dims=administrative_dependency,modality_shift&filter=min_year:%222017%22,max_year:%222017%22,state:%2222%22"
+},
+{
+"arquivo": "dados_anos_estudo_2016_2024/dependencia_administrativa_e_turno_modalidade/dependencia_administrativa_e_turno_modalidade_2018.json",
+"url": "https://simcaq.c3sl.ufpr.br/api/v1/years_of_study?dims=administrative_dependency,modality_shift&filter=min_year:%222018%22,max_year:%222018%22,state:%2222%22"
+},
+{
+"arquivo": "dados_anos_estudo_2016_2024/faixa_etaria_e_bolsa_familia/faixa_etaria_e_bolsa_familia_2016.json",
+"url": "https://simcaq.c3sl.ufpr.br/api/v1/years_of_study?dims=age_range,bolsa_familia&filter=min_year:%222016%22,max_year:%222016%22,state:%2222%22"
+},
+{
+"arquivo": "dados_anos_estudo_2016_2024/faixa_etaria_e_bolsa_familia/faixa_etaria_e_bolsa_familia_2017.json",
+"url": "https://simcaq.c3sl.ufpr.br/api/v1/years_of_study?dims=age_range,bolsa_familia&filter=min_year:%222017%22,max_year:%222017%22,state:%2222%22"
+},
+{
+"arquivo": "dados_anos_estudo_2016_2024/faixa_etaria_e_bolsa_familia/faixa_etaria_e_bolsa_familia_2018.json",
+"url": "https://simcaq.c3sl.ufpr.br/api/v1/years_of_study?dims=age_range,bolsa_familia&filter=min_year:%222018%22,max_year:%222018%22,state:%2222%22"
+},
+{
+"arquivo": "dados_anos_estudo_2016_2024/faixa_etaria_e_frequenta_escola/faixa_etaria_e_frequenta_escola_2016.json",
+"url": "https://simcaq.c3sl.ufpr.br/api/v1/years_of_study?dims=age_range,attends_school&filter=min_year:%222016%22,max_year:%222016%22,state:%2222%22"
+},
+{
+"arquivo": "dados_anos_estudo_2016_2024/faixa_etaria_e_frequenta_escola/faixa_etaria_e_frequenta_escola_2017.json",
+"url": "https://simcaq.c3sl.ufpr.br/api/v1/years_of_study?dims=age_range,attends_school&filter=min_year:%222017%22,max_year:%222017%22,state:%2222%22"
+},
+{
+"arquivo": "dados_anos_estudo_2016_2024/faixa_etaria_e_frequenta_escola/faixa_etaria_e_frequenta_escola_2018.json",
+"url": "https://simcaq.c3sl.ufpr.br/api/v1/years_of_study?dims=age_range,attends_school&filter=min_year:%222018%22,max_year:%222018%22,state:%2222%22"
+},
+{
+"arquivo": "dados_anos_estudo_2016_2024/faixa_etaria_e_modalidade_ensino/faixa_etaria_e_modalidade_ensino_2016.json",
+"url": "https://simcaq.c3sl.ufpr.br/api/v1/years_of_study?dims=age_range,modality&filter=min_year:%222016%22,max_year:%222016%22,state:%2222%22"
+},
+{
+"arquivo": "dados_anos_estudo_2016_2024/faixa_etaria_e_modalidade_ensino/faixa_etaria_e_modalidade_ensino_2017.json",
+"url": "https://simcaq.c3sl.ufpr.br/api/v1/years_of_study?dims=age_range,modality&filter=min_year:%222017%22,max_year:%222017%22,state:%2222%22"
+},
+{
+"arquivo": "dados_anos_estudo_2016_2024/faixa_etaria_e_modalidade_ensino/faixa_etaria_e_modalidade_ensino_2018.json",
+"url": "https://simcaq.c3sl.ufpr.br/api/v1/years_of_study?dims=age_range,modality&filter=min_year:%222018%22,max_year:%222018%22,state:%2222%22"
+},
+{
+"arquivo": "dados_anos_estudo_2016_2024/faixa_etaria_e_modalidade_frequentada/faixa_etaria_e_modalidade_frequentada_2016.json",
+"url": "https://simcaq.c3sl.ufpr.br/api/v1/years_of_study?dims=age_range,attended_modality&filter=min_year:%222016%22,max_year:%222016%22,state:%2222%22"
+},
+{
+"arquivo": "dados_anos_estudo_2016_2024/faixa_etaria_e_modalidade_frequentada/faixa_etaria_e_modalidade_frequentada_2017.json",
+"url": "https://simcaq.c3sl.ufpr.br/api/v1/years_of_study?dims=age_range,attended_modality&filter=min_year:%222017%22,max_year:%222017%22,state:%2222%22"
+},
+{
+"arquivo": "dados_anos_estudo_2016_2024/faixa_etaria_e_modalidade_frequentada/faixa_etaria_e_modalidade_frequentada_2018.json",
+"url": "https://simcaq.c3sl.ufpr.br/api/v1/years_of_study?dims=age_range,attended_modality&filter=min_year:%222018%22,max_year:%222018%22,state:%2222%22"
+},
+{
+"arquivo": "dados_anos_estudo_2016_2024/faixa_etaria_e_nivel_instrucao/faixa_etaria_e_nivel_instrucao_2016.json",
+"url": "https://simcaq.c3sl.ufpr.br/api/v1/years_of_study?dims=age_range,instruction_level&filter=min_year:%222016%22,max_year:%222016%22,state:%2222%22"
+},
+{
+"arquivo": "dados_anos_estudo_2016_2024/faixa_etaria_e_nivel_instrucao/faixa_etaria_e_nivel_instrucao_2017.json",
+"url": "https://simcaq.c3sl.ufpr.br/api/v1/years_of_study?dims=age_range,instruction_level&filter=min_year:%222017%22,max_year:%222017%22,state:%2222%22"
+},
+{
+"arquivo": "dados_anos_estudo_2016_2024/faixa_etaria_e_nivel_instrucao/faixa_etaria_e_nivel_instrucao_2018.json",
+"url": "https://simcaq.c3sl.ufpr.br/api/v1/years_of_study?dims=age_range,instruction_level&filter=min_year:%222018%22,max_year:%222018%22,state:%2222%22"
+},
+{
+"arquivo": "dados_anos_estudo_2016_2024/faixa_etaria_e_regiao_metropolitana/faixa_etaria_e_regiao_metropolitana_2016.json",
+"url": "https://simcaq.c3sl.ufpr.br/api/v1/years_of_study?dims=age_range,metro_code&filter=min_year:%222016%22,max_year:%222016%22,state:%2222%22"
+},
+{
+"arquivo": "dados_anos_estudo_2016_2024/faixa_etaria_e_regiao_metropolitana/faixa_etaria_e_regiao_metropolitana_2017.json",
+"url": "https://simcaq.c3sl.ufpr.br/api/v1/years_of_study?dims=age_range,metro_code&filter=min_year:%222017%22,max_year:%222017%22,state:%2222%22"
+},
+{
+"arquivo": "dados_anos_estudo_2016_2024/faixa_etaria_e_regiao_metropolitana/faixa_etaria_e_regiao_metropolitana_2018.json",
+"url": "https://simcaq.c3sl.ufpr.br/api/v1/years_of_study?dims=age_range,metro_code&filter=min_year:%222018%22,max_year:%222018%22,state:%2222%22"
+},
+{
+"arquivo": "dados_anos_estudo_2016_2024/faixa_etaria_e_sexo/faixa_etaria_e_sexo_2016.json",
+"url": "https://simcaq.c3sl.ufpr.br/api/v1/years_of_study?dims=age_range,gender&filter=min_year:%222016%22,max_year:%222016%22,state:%2222%22"
+},
+{
+"arquivo": "dados_anos_estudo_2016_2024/faixa_etaria_e_sexo/faixa_etaria_e_sexo_2017.json",
+"url": "https://simcaq.c3sl.ufpr.br/api/v1/years_of_study?dims=age_range,gender&filter=min_year:%222017%22,max_year:%222017%22,state:%2222%22"
+},
+{
+"arquivo": "dados_anos_estudo_2016_2024/faixa_etaria_e_sexo/faixa_etaria_e_sexo_2018.json",
+"url": "https://simcaq.c3sl.ufpr.br/api/v1/years_of_study?dims=age_range,gender&filter=min_year:%222018%22,max_year:%222018%22,state:%2222%22"
+},
+{
+"arquivo": "dados_anos_estudo_2016_2024/faixa_etaria_e_turno_modalidade/faixa_etaria_e_turno_modalidade_2016.json",
+"url": "https://simcaq.c3sl.ufpr.br/api/v1/years_of_study?dims=age_range,modality_shift&filter=min_year:%222016%22,max_year:%222016%22,state:%2222%22"
+},
+{
+"arquivo": "dados_anos_estudo_2016_2024/faixa_etaria_e_turno_modalidade/faixa_etaria_e_turno_modalidade_2017.json",
+"url": "https://simcaq.c3sl.ufpr.br/api/v1/years_of_study?dims=age_range,modality_shift&filter=min_year:%222017%22,max_year:%222017%22,state:%2222%22"
+},
+{
+"arquivo": "dados_anos_estudo_2016_2024/faixa_etaria_e_turno_modalidade/faixa_etaria_e_turno_modalidade_2018.json",
+"url": "https://simcaq.c3sl.ufpr.br/api/v1/years_of_study?dims=age_range,modality_shift&filter=min_year:%222018%22,max_year:%222018%22,state:%2222%22"
+},
+{
+"arquivo": "dados_anos_estudo_2016_2024/faixa_renda_e_bolsa_familia/faixa_renda_e_bolsa_familia_2016.json",
+"url": "https://simcaq.c3sl.ufpr.br/api/v1/years_of_study?dims=income_range,bolsa_familia&filter=min_year:%222016%22,max_year:%222016%22,state:%2222%22"
+},
+{
+"arquivo": "dados_anos_estudo_2016_2024/faixa_renda_e_bolsa_familia/faixa_renda_e_bolsa_familia_2017.json",
+"url": "https://simcaq.c3sl.ufpr.br/api/v1/years_of_study?dims=income_range,bolsa_familia&filter=min_year:%222017%22,max_year:%222017%22,state:%2222%22"
+},
+{
+"arquivo": "dados_anos_estudo_2016_2024/faixa_renda_e_bolsa_familia/faixa_renda_e_bolsa_familia_2018.json",
+"url": "https://simcaq.c3sl.ufpr.br/api/v1/years_of_study?dims=income_range,bolsa_familia&filter=min_year:%222018%22,max_year:%222018%22,state:%2222%22"
+},
+{
+"arquivo": "dados_anos_estudo_2016_2024/faixa_renda_e_faixa_etaria/faixa_renda_e_faixa_etaria_2016.json",
+"url": "https://simcaq.c3sl.ufpr.br/api/v1/years_of_study?dims=income_range,age_range&filter=min_year:%222016%22,max_year:%222016%22,state:%2222%22"
+},
+{
+"arquivo": "dados_anos_estudo_2016_2024/faixa_renda_e_faixa_etaria/faixa_renda_e_faixa_etaria_2017.json",
+"url": "https://simcaq.c3sl.ufpr.br/api/v1/years_of_study?dims=income_range,age_range&filter=min_year:%222017%22,max_year:%222017%22,state:%2222%22"
+},
+{
+"arquivo": "dados_anos_estudo_2016_2024/faixa_renda_e_faixa_etaria/faixa_renda_e_faixa_etaria_2018.json",
+"url": "https://simcaq.c3sl.ufpr.br/api/v1/years_of_study?dims=income_range,age_range&filter=min_year:%222018%22,max_year:%222018%22,state:%2222%22"
+},
+{
+"arquivo": "dados_anos_estudo_2016_2024/faixa_renda_e_frequenta_escola/faixa_renda_e_frequenta_escola_2016.json",
+"url": "https://simcaq.c3sl.ufpr.br/api/v1/years_of_study?dims=income_range,attends_school&filter=min_year:%222016%22,max_year:%222016%22,state:%2222%22"
+},
+{
+"arquivo": "dados_anos_estudo_2016_2024/faixa_renda_e_frequenta_escola/faixa_renda_e_frequenta_escola_2017.json",
+"url": "https://simcaq.c3sl.ufpr.br/api/v1/years_of_study?dims=income_range,attends_school&filter=min_year:%222017%22,max_year:%222017%22,state:%2222%22"
+},
+{
+"arquivo": "dados_anos_estudo_2016_2024/faixa_renda_e_frequenta_escola/faixa_renda_e_frequenta_escola_2018.json",
+"url": "https://simcaq.c3sl.ufpr.br/api/v1/years_of_study?dims=income_range,attends_school&filter=min_year:%222018%22,max_year:%222018%22,state:%2222%22"
+},
+{
+"arquivo": "dados_anos_estudo_2016_2024/faixa_renda_e_modalidade_ensino/faixa_renda_e_modalidade_ensino_2016.json",
+"url": "https://simcaq.c3sl.ufpr.br/api/v1/years_of_study?dims=income_range,modality&filter=min_year:%222016%22,max_year:%222016%22,state:%2222%22"
+},
+{
+"arquivo": "dados_anos_estudo_2016_2024/faixa_renda_e_modalidade_ensino/faixa_renda_e_modalidade_ensino_2017.json",
+"url": "https://simcaq.c3sl.ufpr.br/api/v1/years_of_study?dims=income_range,modality&filter=min_year:%222017%22,max_year:%222017%22,state:%2222%22"
+},
+{
+"arquivo": "dados_anos_estudo_2016_2024/faixa_renda_e_modalidade_ensino/faixa_renda_e_modalidade_ensino_2018.json",
+"url": "https://simcaq.c3sl.ufpr.br/api/v1/years_of_study?dims=income_range,modality&filter=min_year:%222018%22,max_year:%222018%22,state:%2222%22"
+},
+{
+"arquivo": "dados_anos_estudo_2016_2024/faixa_renda_e_modalidade_frequentada/faixa_renda_e_modalidade_frequentada_2016.json",
+"url": "https://simcaq.c3sl.ufpr.br/api/v1/years_of_study?dims=income_range,attended_modality&filter=min_year:%222016%22,max_year:%222016%22,state:%2222%22"
+},
+{
+"arquivo": "dados_anos_estudo_2016_2024/faixa_renda_e_modalidade_frequentada/faixa_renda_e_modalidade_frequentada_2017.json",
+"url": "https://simcaq.c3sl.ufpr.br/api/v1/years_of_study?dims=income_range,attended_modality&filter=min_year:%222017%22,max_year:%222017%22,state:%2222%22"
+},
+{
+"arquivo": "dados_anos_estudo_2016_2024/faixa_renda_e_modalidade_frequentada/faixa_renda_e_modalidade_frequentada_2018.json",
+"url": "https://simcaq.c3sl.ufpr.br/api/v1/years_of_study?dims=income_range,attended_modality&filter=min_year:%222018%22,max_year:%222018%22,state:%2222%22"
+},
+{
+"arquivo": "dados_anos_estudo_2016_2024/faixa_renda_e_nivel_instrucao/faixa_renda_e_nivel_instrucao_2016.json",
+"url": "https://simcaq.c3sl.ufpr.br/api/v1/years_of_study?dims=income_range,instruction_level&filter=min_year:%222016%22,max_year:%222016%22,state:%2222%22"
+},
+{
+"arquivo": "dados_anos_estudo_2016_2024/faixa_renda_e_nivel_instrucao/faixa_renda_e_nivel_instrucao_2017.json",
+"url": "https://simcaq.c3sl.ufpr.br/api/v1/years_of_study?dims=income_range,instruction_level&filter=min_year:%222017%22,max_year:%222017%22,state:%2222%22"
+},
+{
+"arquivo": "dados_anos_estudo_2016_2024/faixa_renda_e_nivel_instrucao/faixa_renda_e_nivel_instrucao_2018.json",
+"url": "https://simcaq.c3sl.ufpr.br/api/v1/years_of_study?dims=income_range,instruction_level&filter=min_year:%222018%22,max_year:%222018%22,state:%2222%22"
+},
+{
+"arquivo": "dados_anos_estudo_2016_2024/faixa_renda_e_regiao_metropolitana/faixa_renda_e_regiao_metropolitana_2016.json",
+"url": "https://simcaq.c3sl.ufpr.br/api/v1/years_of_study?dims=income_range,metro_code&filter=min_year:%222016%22,max_year:%222016%22,state:%2222%22"
+},
+{
+"arquivo": "dados_anos_estudo_2016_2024/faixa_renda_e_regiao_metropolitana/faixa_renda_e_regiao_metropolitana_2017.json",
+"url": "https://simcaq.c3sl.ufpr.br/api/v1/years_of_study?dims=income_range,metro_code&filter=min_year:%222017%22,max_year:%222017%22,state:%2222%22"
+},
+{
+"arquivo": "dados_anos_estudo_2016_2024/faixa_renda_e_regiao_metropolitana/faixa_renda_e_regiao_metropolitana_2018.json",
+"url": "https://simcaq.c3sl.ufpr.br/api/v1/years_of_study?dims=income_range,metro_code&filter=min_year:%222018%22,max_year:%222018%22,state:%2222%22"
+},
+{
+"arquivo": "dados_anos_estudo_2016_2024/faixa_renda_e_sexo/faixa_renda_e_sexo_2016.json",
+"url": "https://simcaq.c3sl.ufpr.br/api/v1/years_of_study?dims=income_range,gender&filter=min_year:%222016%22,max_year:%222016%22,state:%2222%22"
+},
+{
+"arquivo": "dados_anos_estudo_2016_2024/faixa_renda_e_sexo/faixa_renda_e_sexo_2017.json",
+"url": "https://simcaq.c3sl.ufpr.br/api/v1/years_of_study?dims=income_range,gender&filter=min_year:%222017%22,max_year:%222017%22,state:%2222%22"
+},
+{
+"arquivo": "dados_anos_estudo_2016_2024/faixa_renda_e_sexo/faixa_renda_e_sexo_2018.json",
+"url": "https://simcaq.c3sl.ufpr.br/api/v1/years_of_study?dims=income_range,gender&filter=min_year:%222018%22,max_year:%222018%22,state:%2222%22"
+},
+{
+"arquivo": "dados_anos_estudo_2016_2024/faixa_renda_e_turno_modalidade/faixa_renda_e_turno_modalidade_2016.json",
+"url": "https://simcaq.c3sl.ufpr.br/api/v1/years_of_study?dims=income_range,modality_shift&filter=min_year:%222016%22,max_year:%222016%22,state:%2222%22"
+},
+{
+"arquivo": "dados_anos_estudo_2016_2024/faixa_renda_e_turno_modalidade/faixa_renda_e_turno_modalidade_2017.json",
+"url": "https://simcaq.c3sl.ufpr.br/api/v1/years_of_study?dims=income_range,modality_shift&filter=min_year:%222017%22,max_year:%222017%22,state:%2222%22"
+},
+{
+"arquivo": "dados_anos_estudo_2016_2024/faixa_renda_e_turno_modalidade/faixa_renda_e_turno_modalidade_2018.json",
+"url": "https://simcaq.c3sl.ufpr.br/api/v1/years_of_study?dims=income_range,modality_shift&filter=min_year:%222018%22,max_year:%222018%22,state:%2222%22"
+},
+{
+"arquivo": "dados_anos_estudo_2016_2024/frequenta_escola_e_bolsa_familia/frequenta_escola_e_bolsa_familia_2016.json",
+"url": "https://simcaq.c3sl.ufpr.br/api/v1/years_of_study?dims=attends_school,bolsa_familia&filter=min_year:%222016%22,max_year:%222016%22,state:%2222%22"
+},
+{
+"arquivo": "dados_anos_estudo_2016_2024/frequenta_escola_e_bolsa_familia/frequenta_escola_e_bolsa_familia_2017.json",
+"url": "https://simcaq.c3sl.ufpr.br/api/v1/years_of_study?dims=attends_school,bolsa_familia&filter=min_year:%222017%22,max_year:%222017%22,state:%2222%22"
+},
+{
+"arquivo": "dados_anos_estudo_2016_2024/frequenta_escola_e_bolsa_familia/frequenta_escola_e_bolsa_familia_2018.json",
+"url": "https://simcaq.c3sl.ufpr.br/api/v1/years_of_study?dims=attends_school,bolsa_familia&filter=min_year:%222018%22,max_year:%222018%22,state:%2222%22"
+},
+{
+"arquivo": "dados_anos_estudo_2016_2024/frequenta_escola_e_modalidade_ensino/frequenta_escola_e_modalidade_ensino_2016.json",
+"url": "https://simcaq.c3sl.ufpr.br/api/v1/years_of_study?dims=attends_school,modality&filter=min_year:%222016%22,max_year:%222016%22,state:%2222%22"
+},
+{
+"arquivo": "dados_anos_estudo_2016_2024/frequenta_escola_e_modalidade_ensino/frequenta_escola_e_modalidade_ensino_2017.json",
+"url": "https://simcaq.c3sl.ufpr.br/api/v1/years_of_study?dims=attends_school,modality&filter=min_year:%222017%22,max_year:%222017%22,state:%2222%22"
+},
+{
+"arquivo": "dados_anos_estudo_2016_2024/frequenta_escola_e_modalidade_ensino/frequenta_escola_e_modalidade_ensino_2018.json",
+"url": "https://simcaq.c3sl.ufpr.br/api/v1/years_of_study?dims=attends_school,modality&filter=min_year:%222018%22,max_year:%222018%22,state:%2222%22"
+},
+{
+"arquivo": "dados_anos_estudo_2016_2024/frequenta_escola_e_modalidade_frequentada/frequenta_escola_e_modalidade_frequentada_2016.json",
+"url": "https://simcaq.c3sl.ufpr.br/api/v1/years_of_study?dims=attends_school,attended_modality&filter=min_year:%222016%22,max_year:%222016%22,state:%2222%22"
+},
+{
+"arquivo": "dados_anos_estudo_2016_2024/frequenta_escola_e_modalidade_frequentada/frequenta_escola_e_modalidade_frequentada_2017.json",
+"url": "https://simcaq.c3sl.ufpr.br/api/v1/years_of_study?dims=attends_school,attended_modality&filter=min_year:%222017%22,max_year:%222017%22,state:%2222%22"
+},
+{
+"arquivo": "dados_anos_estudo_2016_2024/frequenta_escola_e_modalidade_frequentada/frequenta_escola_e_modalidade_frequentada_2018.json",
+"url": "https://simcaq.c3sl.ufpr.br/api/v1/years_of_study?dims=attends_school,attended_modality&filter=min_year:%222018%22,max_year:%222018%22,state:%2222%22"
+},
+{
+"arquivo": "dados_anos_estudo_2016_2024/frequenta_escola_e_nivel_instrucao/frequenta_escola_e_nivel_instrucao_2016.json",
+"url": "https://simcaq.c3sl.ufpr.br/api/v1/years_of_study?dims=attends_school,instruction_level&filter=min_year:%222016%22,max_year:%222016%22,state:%2222%22"
+},
+{
+"arquivo": "dados_anos_estudo_2016_2024/frequenta_escola_e_nivel_instrucao/frequenta_escola_e_nivel_instrucao_2017.json",
+"url": "https://simcaq.c3sl.ufpr.br/api/v1/years_of_study?dims=attends_school,instruction_level&filter=min_year:%222017%22,max_year:%222017%22,state:%2222%22"
+},
+{
+"arquivo": "dados_anos_estudo_2016_2024/frequenta_escola_e_nivel_instrucao/frequenta_escola_e_nivel_instrucao_2018.json",
+"url": "https://simcaq.c3sl.ufpr.br/api/v1/years_of_study?dims=attends_school,instruction_level&filter=min_year:%222018%22,max_year:%222018%22,state:%2222%22"
+},
+{
+"arquivo": "dados_anos_estudo_2016_2024/frequenta_escola_e_regiao_metropolitana/frequenta_escola_e_regiao_metropolitana_2016.json",
+"url": "https://simcaq.c3sl.ufpr.br/api/v1/years_of_study?dims=attends_school,metro_code&filter=min_year:%222016%22,max_year:%222016%22,state:%2222%22"
+},
+{
+"arquivo": "dados_anos_estudo_2016_2024/frequenta_escola_e_regiao_metropolitana/frequenta_escola_e_regiao_metropolitana_2017.json",
+"url": "https://simcaq.c3sl.ufpr.br/api/v1/years_of_study?dims=attends_school,metro_code&filter=min_year:%222017%22,max_year:%222017%22,state:%2222%22"
+},
+{
+"arquivo": "dados_anos_estudo_2016_2024/frequenta_escola_e_regiao_metropolitana/frequenta_escola_e_regiao_metropolitana_2018.json",
+"url": "https://simcaq.c3sl.ufpr.br/api/v1/years_of_study?dims=attends_school,metro_code&filter=min_year:%222018%22,max_year:%222018%22,state:%2222%22"
+},
+{
+"arquivo": "dados_anos_estudo_2016_2024/frequenta_escola_e_sexo/frequenta_escola_e_sexo_2016.json",
+"url": "https://simcaq.c3sl.ufpr.br/api/v1/years_of_study?dims=attends_school,gender&filter=min_year:%222016%22,max_year:%222016%22,state:%2222%22"
+},
+{
+"arquivo": "dados_anos_estudo_2016_2024/frequenta_escola_e_sexo/frequenta_escola_e_sexo_2017.json",
+"url": "https://simcaq.c3sl.ufpr.br/api/v1/years_of_study?dims=attends_school,gender&filter=min_year:%222017%22,max_year:%222017%22,state:%2222%22"
+},
+{
+"arquivo": "dados_anos_estudo_2016_2024/frequenta_escola_e_sexo/frequenta_escola_e_sexo_2018.json",
+"url": "https://simcaq.c3sl.ufpr.br/api/v1/years_of_study?dims=attends_school,gender&filter=min_year:%222018%22,max_year:%222018%22,state:%2222%22"
+},
+{
+"arquivo": "dados_anos_estudo_2016_2024/frequenta_escola_e_turno_modalidade/frequenta_escola_e_turno_modalidade_2016.json",
+"url": "https://simcaq.c3sl.ufpr.br/api/v1/years_of_study?dims=attends_school,modality_shift&filter=min_year:%222016%22,max_year:%222016%22,state:%2222%22"
+},
+{
+"arquivo": "dados_anos_estudo_2016_2024/frequenta_escola_e_turno_modalidade/frequenta_escola_e_turno_modalidade_2017.json",
+"url": "https://simcaq.c3sl.ufpr.br/api/v1/years_of_study?dims=attends_school,modality_shift&filter=min_year:%222017%22,max_year:%222017%22,state:%2222%22"
+},
+{
+"arquivo": "dados_anos_estudo_2016_2024/frequenta_escola_e_turno_modalidade/frequenta_escola_e_turno_modalidade_2018.json",
+"url": "https://simcaq.c3sl.ufpr.br/api/v1/years_of_study?dims=attends_school,modality_shift&filter=min_year:%222018%22,max_year:%222018%22,state:%2222%22"
+},
+{
+"arquivo": "dados_anos_estudo_2016_2024/macro_analfabetismo/macro_analfabetismo_2016.json",
+"url": "https://simcaq.c3sl.ufpr.br/api/v1/years_of_study?dims=illiteracy&filter=min_year:%222016%22,max_year:%222016%22,state:%2222%22"
+},
+{
+"arquivo": "dados_anos_estudo_2016_2024/macro_analfabetismo/macro_analfabetismo_2017.json",
+"url": "https://simcaq.c3sl.ufpr.br/api/v1/years_of_study?dims=illiteracy&filter=min_year:%222017%22,max_year:%222017%22,state:%2222%22"
+},
+{
+"arquivo": "dados_anos_estudo_2016_2024/macro_analfabetismo/macro_analfabetismo_2018.json",
+"url": "https://simcaq.c3sl.ufpr.br/api/v1/years_of_study?dims=illiteracy&filter=min_year:%222018%22,max_year:%222018%22,state:%2222%22"
+},
+{
+"arquivo": "dados_anos_estudo_2016_2024/macro_area_localidade/macro_area_localidade_2016.json",
+"url": "https://simcaq.c3sl.ufpr.br/api/v1/years_of_study?dims=location&filter=min_year:%222016%22,max_year:%222016%22,state:%2222%22"
+},
+{
+"arquivo": "dados_anos_estudo_2016_2024/macro_area_localidade/macro_area_localidade_2017.json",
+"url": "https://simcaq.c3sl.ufpr.br/api/v1/years_of_study?dims=location&filter=min_year:%222017%22,max_year:%222017%22,state:%2222%22"
+},
+{
+"arquivo": "dados_anos_estudo_2016_2024/macro_area_localidade/macro_area_localidade_2018.json",
+"url": "https://simcaq.c3sl.ufpr.br/api/v1/years_of_study?dims=location&filter=min_year:%222018%22,max_year:%222018%22,state:%2222%22"
+},
+{
+"arquivo": "dados_anos_estudo_2016_2024/macro_bolsa_familia/macro_bolsa_familia_2016.json",
+"url": "https://simcaq.c3sl.ufpr.br/api/v1/years_of_study?dims=bolsa_familia&filter=min_year:%222016%22,max_year:%222016%22,state:%2222%22"
+},
+{
+"arquivo": "dados_anos_estudo_2016_2024/macro_bolsa_familia/macro_bolsa_familia_2017.json",
+"url": "https://simcaq.c3sl.ufpr.br/api/v1/years_of_study?dims=bolsa_familia&filter=min_year:%222017%22,max_year:%222017%22,state:%2222%22"
+},
+{
+"arquivo": "dados_anos_estudo_2016_2024/macro_bolsa_familia/macro_bolsa_familia_2018.json",
+"url": "https://simcaq.c3sl.ufpr.br/api/v1/years_of_study?dims=bolsa_familia&filter=min_year:%222018%22,max_year:%222018%22,state:%2222%22"
+},
+{
+"arquivo": "dados_anos_estudo_2016_2024/macro_capital/macro_capital_2016.json",
+"url": "https://simcaq.c3sl.ufpr.br/api/v1/years_of_study?dims=cap_code&filter=min_year:%222016%22,max_year:%222016%22,state:%2222%22"
+},
+{
+"arquivo": "dados_anos_estudo_2016_2024/macro_capital/macro_capital_2017.json",
+"url": "https://simcaq.c3sl.ufpr.br/api/v1/years_of_study?dims=cap_code&filter=min_year:%222017%22,max_year:%222017%22,state:%2222%22"
+},
+{
+"arquivo": "dados_anos_estudo_2016_2024/macro_capital/macro_capital_2018.json",
+"url": "https://simcaq.c3sl.ufpr.br/api/v1/years_of_study?dims=cap_code&filter=min_year:%222018%22,max_year:%222018%22,state:%2222%22"
+},
+{
+"arquivo": "dados_anos_estudo_2016_2024/macro_cor_raca/macro_cor_raca_2016.json",
+"url": "https://simcaq.c3sl.ufpr.br/api/v1/years_of_study?dims=new_pnad_ethnic_group&filter=min_year:%222016%22,max_year:%222016%22,state:%2222%22"
+},
+{
+"arquivo": "dados_anos_estudo_2016_2024/macro_cor_raca/macro_cor_raca_2017.json",
+"url": "https://simcaq.c3sl.ufpr.br/api/v1/years_of_study?dims=new_pnad_ethnic_group&filter=min_year:%222017%22,max_year:%222017%22,state:%2222%22"
+},
+{
+"arquivo": "dados_anos_estudo_2016_2024/macro_cor_raca/macro_cor_raca_2018.json",
+"url": "https://simcaq.c3sl.ufpr.br/api/v1/years_of_study?dims=new_pnad_ethnic_group&filter=min_year:%222018%22,max_year:%222018%22,state:%2222%22"
+},
+{
+"arquivo": "dados_anos_estudo_2016_2024/macro_dependencia_administrativa/macro_dependencia_administrativa_2016.json",
+"url": "https://simcaq.c3sl.ufpr.br/api/v1/years_of_study?dims=administrative_dependency&filter=min_year:%222016%22,max_year:%222016%22,state:%2222%22"
+},
+{
+"arquivo": "dados_anos_estudo_2016_2024/macro_dependencia_administrativa/macro_dependencia_administrativa_2017.json",
+"url": "https://simcaq.c3sl.ufpr.br/api/v1/years_of_study?dims=administrative_dependency&filter=min_year:%222017%22,max_year:%222017%22,state:%2222%22"
+},
+{
+"arquivo": "dados_anos_estudo_2016_2024/macro_dependencia_administrativa/macro_dependencia_administrativa_2018.json",
+"url": "https://simcaq.c3sl.ufpr.br/api/v1/years_of_study?dims=administrative_dependency&filter=min_year:%222018%22,max_year:%222018%22,state:%2222%22"
+},
+{
+"arquivo": "dados_anos_estudo_2016_2024/macro_faixa_etaria/macro_faixa_etaria_2016.json",
+"url": "https://simcaq.c3sl.ufpr.br/api/v1/years_of_study?dims=age_range&filter=min_year:%222016%22,max_year:%222016%22,state:%2222%22"
+},
+{
+"arquivo": "dados_anos_estudo_2016_2024/macro_faixa_etaria/macro_faixa_etaria_2017.json",
+"url": "https://simcaq.c3sl.ufpr.br/api/v1/years_of_study?dims=age_range&filter=min_year:%222017%22,max_year:%222017%22,state:%2222%22"
+},
+{
+"arquivo": "dados_anos_estudo_2016_2024/macro_faixa_etaria/macro_faixa_etaria_2018.json",
+"url": "https://simcaq.c3sl.ufpr.br/api/v1/years_of_study?dims=age_range&filter=min_year:%222018%22,max_year:%222018%22,state:%2222%22"
+},
+{
+"arquivo": "dados_anos_estudo_2016_2024/macro_faixa_renda/macro_faixa_renda_2016.json",
+"url": "https://simcaq.c3sl.ufpr.br/api/v1/years_of_study?dims=income_range&filter=min_year:%222016%22,max_year:%222016%22,state:%2222%22"
+},
+{
+"arquivo": "dados_anos_estudo_2016_2024/macro_faixa_renda/macro_faixa_renda_2017.json",
+"url": "https://simcaq.c3sl.ufpr.br/api/v1/years_of_study?dims=income_range&filter=min_year:%222017%22,max_year:%222017%22,state:%2222%22"
+},
+{
+"arquivo": "dados_anos_estudo_2016_2024/macro_faixa_renda/macro_faixa_renda_2018.json",
+"url": "https://simcaq.c3sl.ufpr.br/api/v1/years_of_study?dims=income_range&filter=min_year:%222018%22,max_year:%222018%22,state:%2222%22"
+},
+{
+"arquivo": "dados_anos_estudo_2016_2024/macro_frequenta_escola/macro_frequenta_escola_2016.json",
+"url": "https://simcaq.c3sl.ufpr.br/api/v1/years_of_study?dims=attends_school&filter=min_year:%222016%22,max_year:%222016%22,state:%2222%22"
+},
+{
+"arquivo": "dados_anos_estudo_2016_2024/macro_frequenta_escola/macro_frequenta_escola_2017.json",
+"url": "https://simcaq.c3sl.ufpr.br/api/v1/years_of_study?dims=attends_school&filter=min_year:%222017%22,max_year:%222017%22,state:%2222%22"
+},
+{
+"arquivo": "dados_anos_estudo_2016_2024/macro_frequenta_escola/macro_frequenta_escola_2018.json",
+"url": "https://simcaq.c3sl.ufpr.br/api/v1/years_of_study?dims=attends_school&filter=min_year:%222018%22,max_year:%222018%22,state:%2222%22"
+},
+{
+"arquivo": "dados_anos_estudo_2016_2024/macro_modalidade_ensino/macro_modalidade_ensino_2016.json",
+"url": "https://simcaq.c3sl.ufpr.br/api/v1/years_of_study?dims=modality&filter=min_year:%222016%22,max_year:%222016%22,state:%2222%22"
+},
+{
+"arquivo": "dados_anos_estudo_2016_2024/macro_modalidade_ensino/macro_modalidade_ensino_2017.json",
+"url": "https://simcaq.c3sl.ufpr.br/api/v1/years_of_study?dims=modality&filter=min_year:%222017%22,max_year:%222017%22,state:%2222%22"
+},
+{
+"arquivo": "dados_anos_estudo_2016_2024/macro_modalidade_ensino/macro_modalidade_ensino_2018.json",
+"url": "https://simcaq.c3sl.ufpr.br/api/v1/years_of_study?dims=modality&filter=min_year:%222018%22,max_year:%222018%22,state:%2222%22"
+},
+{
+"arquivo": "dados_anos_estudo_2016_2024/macro_modalidade_frequentada/macro_modalidade_frequentada_2016.json",
+"url": "https://simcaq.c3sl.ufpr.br/api/v1/years_of_study?dims=attended_modality&filter=min_year:%222016%22,max_year:%222016%22,state:%2222%22"
+},
+{
+"arquivo": "dados_anos_estudo_2016_2024/macro_modalidade_frequentada/macro_modalidade_frequentada_2017.json",
+"url": "https://simcaq.c3sl.ufpr.br/api/v1/years_of_study?dims=attended_modality&filter=min_year:%222017%22,max_year:%222017%22,state:%2222%22"
+},
+{
+"arquivo": "dados_anos_estudo_2016_2024/macro_modalidade_frequentada/macro_modalidade_frequentada_2018.json",
+"url": "https://simcaq.c3sl.ufpr.br/api/v1/years_of_study?dims=attended_modality&filter=min_year:%222018%22,max_year:%222018%22,state:%2222%22"
+},
+{
+"arquivo": "dados_anos_estudo_2016_2024/macro_nivel_instrucao/macro_nivel_instrucao_2016.json",
+"url": "https://simcaq.c3sl.ufpr.br/api/v1/years_of_study?dims=instruction_level&filter=min_year:%222016%22,max_year:%222016%22,state:%2222%22"
+},
+{
+"arquivo": "dados_anos_estudo_2016_2024/macro_nivel_instrucao/macro_nivel_instrucao_2017.json",
+"url": "https://simcaq.c3sl.ufpr.br/api/v1/years_of_study?dims=instruction_level&filter=min_year:%222017%22,max_year:%222017%22,state:%2222%22"
+},
+{
+"arquivo": "dados_anos_estudo_2016_2024/macro_nivel_instrucao/macro_nivel_instrucao_2018.json",
+"url": "https://simcaq.c3sl.ufpr.br/api/v1/years_of_study?dims=instruction_level&filter=min_year:%222018%22,max_year:%222018%22,state:%2222%22"
+},
+{
+"arquivo": "dados_anos_estudo_2016_2024/macro_regiao_metropolitana/macro_regiao_metropolitana_2016.json",
+"url": "https://simcaq.c3sl.ufpr.br/api/v1/years_of_study?dims=metro_code&filter=min_year:%222016%22,max_year:%222016%22,state:%2222%22"
+},
+{
+"arquivo": "dados_anos_estudo_2016_2024/macro_regiao_metropolitana/macro_regiao_metropolitana_2017.json",
+"url": "https://simcaq.c3sl.ufpr.br/api/v1/years_of_study?dims=metro_code&filter=min_year:%222017%22,max_year:%222017%22,state:%2222%22"
+},
+{
+"arquivo": "dados_anos_estudo_2016_2024/macro_regiao_metropolitana/macro_regiao_metropolitana_2018.json",
+"url": "https://simcaq.c3sl.ufpr.br/api/v1/years_of_study?dims=metro_code&filter=min_year:%222018%22,max_year:%222018%22,state:%2222%22"
+},
+{
+"arquivo": "dados_anos_estudo_2016_2024/macro_sexo/macro_sexo_2016.json",
+"url": "https://simcaq.c3sl.ufpr.br/api/v1/years_of_study?dims=gender&filter=min_year:%222016%22,max_year:%222016%22,state:%2222%22"
+},
+{
+"arquivo": "dados_anos_estudo_2016_2024/macro_sexo/macro_sexo_2017.json",
+"url": "https://simcaq.c3sl.ufpr.br/api/v1/years_of_study?dims=gender&filter=min_year:%222017%22,max_year:%222017%22,state:%2222%22"
+},
+{
+"arquivo": "dados_anos_estudo_2016_2024/macro_sexo/macro_sexo_2018.json",
+"url": "https://simcaq.c3sl.ufpr.br/api/v1/years_of_study?dims=gender&filter=min_year:%222018%22,max_year:%222018%22,state:%2222%22"
+},
+{
+"arquivo": "dados_anos_estudo_2016_2024/macro_turno_modalidade/macro_turno_modalidade_2016.json",
+"url": "https://simcaq.c3sl.ufpr.br/api/v1/years_of_study?dims=modality_shift&filter=min_year:%222016%22,max_year:%222016%22,state:%2222%22"
+},
+{
+"arquivo": "dados_anos_estudo_2016_2024/macro_turno_modalidade/macro_turno_modalidade_2017.json",
+"url": "https://simcaq.c3sl.ufpr.br/api/v1/years_of_study?dims=modality_shift&filter=min_year:%222017%22,max_year:%222017%22,state:%2222%22"
+},
+{
+"arquivo": "dados_anos_estudo_2016_2024/macro_turno_modalidade/macro_turno_modalidade_2018.json",
+"url": "https://simcaq.c3sl.ufpr.br/api/v1/years_of_study?dims=modality_shift&filter=min_year:%222018%22,max_year:%222018%22,state:%2222%22"
+},
+{
+"arquivo": "dados_anos_estudo_2016_2024/modalidade_ensino_e_bolsa_familia/modalidade_ensino_e_bolsa_familia_2016.json",
+"url": "https://simcaq.c3sl.ufpr.br/api/v1/years_of_study?dims=modality,bolsa_familia&filter=min_year:%222016%22,max_year:%222016%22,state:%2222%22"
+},
+{
+"arquivo": "dados_anos_estudo_2016_2024/modalidade_ensino_e_bolsa_familia/modalidade_ensino_e_bolsa_familia_2017.json",
+"url": "https://simcaq.c3sl.ufpr.br/api/v1/years_of_study?dims=modality,bolsa_familia&filter=min_year:%222017%22,max_year:%222017%22,state:%2222%22"
+},
+{
+"arquivo": "dados_anos_estudo_2016_2024/modalidade_ensino_e_bolsa_familia/modalidade_ensino_e_bolsa_familia_2018.json",
+"url": "https://simcaq.c3sl.ufpr.br/api/v1/years_of_study?dims=modality,bolsa_familia&filter=min_year:%222018%22,max_year:%222018%22,state:%2222%22"
+},
+{
+"arquivo": "dados_anos_estudo_2016_2024/modalidade_ensino_e_modalidade_frequentada/modalidade_ensino_e_modalidade_frequentada_2016.json",
+"url": "https://simcaq.c3sl.ufpr.br/api/v1/years_of_study?dims=modality,attended_modality&filter=min_year:%222016%22,max_year:%222016%22,state:%2222%22"
+},
+{
+"arquivo": "dados_anos_estudo_2016_2024/modalidade_ensino_e_modalidade_frequentada/modalidade_ensino_e_modalidade_frequentada_2017.json",
+"url": "https://simcaq.c3sl.ufpr.br/api/v1/years_of_study?dims=modality,attended_modality&filter=min_year:%222017%22,max_year:%222017%22,state:%2222%22"
+},
+{
+"arquivo": "dados_anos_estudo_2016_2024/modalidade_ensino_e_modalidade_frequentada/modalidade_ensino_e_modalidade_frequentada_2018.json",
+"url": "https://simcaq.c3sl.ufpr.br/api/v1/years_of_study?dims=modality,attended_modality&filter=min_year:%222018%22,max_year:%222018%22,state:%2222%22"
+},
+{
+"arquivo": "dados_anos_estudo_2016_2024/modalidade_ensino_e_nivel_instrucao/modalidade_ensino_e_nivel_instrucao_2016.json",
+"url": "https://simcaq.c3sl.ufpr.br/api/v1/years_of_study?dims=modality,instruction_level&filter=min_year:%222016%22,max_year:%222016%22,state:%2222%22"
+},
+{
+"arquivo": "dados_anos_estudo_2016_2024/modalidade_ensino_e_nivel_instrucao/modalidade_ensino_e_nivel_instrucao_2017.json",
+"url": "https://simcaq.c3sl.ufpr.br/api/v1/years_of_study?dims=modality,instruction_level&filter=min_year:%222017%22,max_year:%222017%22,state:%2222%22"
+},
+{
+"arquivo": "dados_anos_estudo_2016_2024/modalidade_ensino_e_nivel_instrucao/modalidade_ensino_e_nivel_instrucao_2018.json",
+"url": "https://simcaq.c3sl.ufpr.br/api/v1/years_of_study?dims=modality,instruction_level&filter=min_year:%222018%22,max_year:%222018%22,state:%2222%22"
+},
+{
+"arquivo": "dados_anos_estudo_2016_2024/modalidade_ensino_e_regiao_metropolitana/modalidade_ensino_e_regiao_metropolitana_2016.json",
+"url": "https://simcaq.c3sl.ufpr.br/api/v1/years_of_study?dims=modality,metro_code&filter=min_year:%222016%22,max_year:%222016%22,state:%2222%22"
+},
+{
+"arquivo": "dados_anos_estudo_2016_2024/modalidade_ensino_e_regiao_metropolitana/modalidade_ensino_e_regiao_metropolitana_2017.json",
+"url": "https://simcaq.c3sl.ufpr.br/api/v1/years_of_study?dims=modality,metro_code&filter=min_year:%222017%22,max_year:%222017%22,state:%2222%22"
+},
+{
+"arquivo": "dados_anos_estudo_2016_2024/modalidade_ensino_e_regiao_metropolitana/modalidade_ensino_e_regiao_metropolitana_2018.json",
+"url": "https://simcaq.c3sl.ufpr.br/api/v1/years_of_study?dims=modality,metro_code&filter=min_year:%222018%22,max_year:%222018%22,state:%2222%22"
+},
+{
+"arquivo": "dados_anos_estudo_2016_2024/modalidade_ensino_e_sexo/modalidade_ensino_e_sexo_2016.json",
+"url": "https://simcaq.c3sl.ufpr.br/api/v1/years_of_study?dims=modality,gender&filter=min_year:%222016%22,max_year:%222016%22,state:%2222%22"
+},
+{
+"arquivo": "dados_anos_estudo_2016_2024/modalidade_ensino_e_sexo/modalidade_ensino_e_sexo_2017.json",
+"url": "https://simcaq.c3sl.ufpr.br/api/v1/years_of_study?dims=modality,gender&filter=min_year:%222017%22,max_year:%222017%22,state:%2222%22"
+},
+{
+"arquivo": "dados_anos_estudo_2016_2024/modalidade_ensino_e_sexo/modalidade_ensino_e_sexo_2018.json",
+"url": "https://simcaq.c3sl.ufpr.br/api/v1/years_of_study?dims=modality,gender&filter=min_year:%222018%22,max_year:%222018%22,state:%2222%22"
+},
+{
+"arquivo": "dados_anos_estudo_2016_2024/modalidade_ensino_e_turno_modalidade/modalidade_ensino_e_turno_modalidade_2016.json",
+"url": "https://simcaq.c3sl.ufpr.br/api/v1/years_of_study?dims=modality,modality_shift&filter=min_year:%222016%22,max_year:%222016%22,state:%2222%22"
+},
+{
+"arquivo": "dados_anos_estudo_2016_2024/modalidade_ensino_e_turno_modalidade/modalidade_ensino_e_turno_modalidade_2017.json",
+"url": "https://simcaq.c3sl.ufpr.br/api/v1/years_of_study?dims=modality,modality_shift&filter=min_year:%222017%22,max_year:%222017%22,state:%2222%22"
+},
+{
+"arquivo": "dados_anos_estudo_2016_2024/modalidade_ensino_e_turno_modalidade/modalidade_ensino_e_turno_modalidade_2018.json",
+"url": "https://simcaq.c3sl.ufpr.br/api/v1/years_of_study?dims=modality,modality_shift&filter=min_year:%222018%22,max_year:%222018%22,state:%2222%22"
+},
+{
+"arquivo": "dados_anos_estudo_2016_2024/modalidade_frequentada_e_bolsa_familia/modalidade_frequentada_e_bolsa_familia_2016.json",
+"url": "https://simcaq.c3sl.ufpr.br/api/v1/years_of_study?dims=attended_modality,bolsa_familia&filter=min_year:%222016%22,max_year:%222016%22,state:%2222%22"
+},
+{
+"arquivo": "dados_anos_estudo_2016_2024/modalidade_frequentada_e_bolsa_familia/modalidade_frequentada_e_bolsa_familia_2017.json",
+"url": "https://simcaq.c3sl.ufpr.br/api/v1/years_of_study?dims=attended_modality,bolsa_familia&filter=min_year:%222017%22,max_year:%222017%22,state:%2222%22"
+},
+{
+"arquivo": "dados_anos_estudo_2016_2024/modalidade_frequentada_e_bolsa_familia/modalidade_frequentada_e_bolsa_familia_2018.json",
+"url": "https://simcaq.c3sl.ufpr.br/api/v1/years_of_study?dims=attended_modality,bolsa_familia&filter=min_year:%222018%22,max_year:%222018%22,state:%2222%22"
+},
+{
+"arquivo": "dados_anos_estudo_2016_2024/modalidade_frequentada_e_nivel_instrucao/modalidade_frequentada_e_nivel_instrucao_2016.json",
+"url": "https://simcaq.c3sl.ufpr.br/api/v1/years_of_study?dims=attended_modality,instruction_level&filter=min_year:%222016%22,max_year:%222016%22,state:%2222%22"
+},
+{
+"arquivo": "dados_anos_estudo_2016_2024/modalidade_frequentada_e_nivel_instrucao/modalidade_frequentada_e_nivel_instrucao_2017.json",
+"url": "https://simcaq.c3sl.ufpr.br/api/v1/years_of_study?dims=attended_modality,instruction_level&filter=min_year:%222017%22,max_year:%222017%22,state:%2222%22"
+},
+{
+"arquivo": "dados_anos_estudo_2016_2024/modalidade_frequentada_e_nivel_instrucao/modalidade_frequentada_e_nivel_instrucao_2018.json",
+"url": "https://simcaq.c3sl.ufpr.br/api/v1/years_of_study?dims=attended_modality,instruction_level&filter=min_year:%222018%22,max_year:%222018%22,state:%2222%22"
+},
+{
+"arquivo": "dados_anos_estudo_2016_2024/modalidade_frequentada_e_regiao_metropolitana/modalidade_frequentada_e_regiao_metropolitana_2016.json",
+"url": "https://simcaq.c3sl.ufpr.br/api/v1/years_of_study?dims=attended_modality,metro_code&filter=min_year:%222016%22,max_year:%222016%22,state:%2222%22"
+},
+{
+"arquivo": "dados_anos_estudo_2016_2024/modalidade_frequentada_e_regiao_metropolitana/modalidade_frequentada_e_regiao_metropolitana_2017.json",
+"url": "https://simcaq.c3sl.ufpr.br/api/v1/years_of_study?dims=attended_modality,metro_code&filter=min_year:%222017%22,max_year:%222017%22,state:%2222%22"
+},
+{
+"arquivo": "dados_anos_estudo_2016_2024/modalidade_frequentada_e_regiao_metropolitana/modalidade_frequentada_e_regiao_metropolitana_2018.json",
+"url": "https://simcaq.c3sl.ufpr.br/api/v1/years_of_study?dims=attended_modality,metro_code&filter=min_year:%222018%22,max_year:%222018%22,state:%2222%22"
+},
+{
+"arquivo": "dados_anos_estudo_2016_2024/modalidade_frequentada_e_sexo/modalidade_frequentada_e_sexo_2016.json",
+"url": "https://simcaq.c3sl.ufpr.br/api/v1/years_of_study?dims=attended_modality,gender&filter=min_year:%222016%22,max_year:%222016%22,state:%2222%22"
+},
+{
+"arquivo": "dados_anos_estudo_2016_2024/modalidade_frequentada_e_sexo/modalidade_frequentada_e_sexo_2017.json",
+"url": "https://simcaq.c3sl.ufpr.br/api/v1/years_of_study?dims=attended_modality,gender&filter=min_year:%222017%22,max_year:%222017%22,state:%2222%22"
+},
+{
+"arquivo": "dados_anos_estudo_2016_2024/modalidade_frequentada_e_sexo/modalidade_frequentada_e_sexo_2018.json",
+"url": "https://simcaq.c3sl.ufpr.br/api/v1/years_of_study?dims=attended_modality,gender&filter=min_year:%222018%22,max_year:%222018%22,state:%2222%22"
+},
+{
+"arquivo": "dados_anos_estudo_2016_2024/modalidade_frequentada_e_turno_modalidade/modalidade_frequentada_e_turno_modalidade_2016.json",
+"url": "https://simcaq.c3sl.ufpr.br/api/v1/years_of_study?dims=attended_modality,modality_shift&filter=min_year:%222016%22,max_year:%222016%22,state:%2222%22"
+},
+{
+"arquivo": "dados_anos_estudo_2016_2024/modalidade_frequentada_e_turno_modalidade/modalidade_frequentada_e_turno_modalidade_2017.json",
+"url": "https://simcaq.c3sl.ufpr.br/api/v1/years_of_study?dims=attended_modality,modality_shift&filter=min_year:%222017%22,max_year:%222017%22,state:%2222%22"
+},
+{
+"arquivo": "dados_anos_estudo_2016_2024/modalidade_frequentada_e_turno_modalidade/modalidade_frequentada_e_turno_modalidade_2018.json",
+"url": "https://simcaq.c3sl.ufpr.br/api/v1/years_of_study?dims=attended_modality,modality_shift&filter=min_year:%222018%22,max_year:%222018%22,state:%2222%22"
+},
+{
+"arquivo": "dados_anos_estudo_2016_2024/nivel_instrucao_e_bolsa_familia/nivel_instrucao_e_bolsa_familia_2016.json",
+"url": "https://simcaq.c3sl.ufpr.br/api/v1/years_of_study?dims=instruction_level,bolsa_familia&filter=min_year:%222016%22,max_year:%222016%22,state:%2222%22"
+},
+{
+"arquivo": "dados_anos_estudo_2016_2024/nivel_instrucao_e_bolsa_familia/nivel_instrucao_e_bolsa_familia_2017.json",
+"url": "https://simcaq.c3sl.ufpr.br/api/v1/years_of_study?dims=instruction_level,bolsa_familia&filter=min_year:%222017%22,max_year:%222017%22,state:%2222%22"
+},
+{
+"arquivo": "dados_anos_estudo_2016_2024/nivel_instrucao_e_bolsa_familia/nivel_instrucao_e_bolsa_familia_2018.json",
+"url": "https://simcaq.c3sl.ufpr.br/api/v1/years_of_study?dims=instruction_level,bolsa_familia&filter=min_year:%222018%22,max_year:%222018%22,state:%2222%22"
+},
+{
+"arquivo": "dados_anos_estudo_2016_2024/nivel_instrucao_e_regiao_metropolitana/nivel_instrucao_e_regiao_metropolitana_2016.json",
+"url": "https://simcaq.c3sl.ufpr.br/api/v1/years_of_study?dims=instruction_level,metro_code&filter=min_year:%222016%22,max_year:%222016%22,state:%2222%22"
+},
+{
+"arquivo": "dados_anos_estudo_2016_2024/nivel_instrucao_e_regiao_metropolitana/nivel_instrucao_e_regiao_metropolitana_2017.json",
+"url": "https://simcaq.c3sl.ufpr.br/api/v1/years_of_study?dims=instruction_level,metro_code&filter=min_year:%222017%22,max_year:%222017%22,state:%2222%22"
+},
+{
+"arquivo": "dados_anos_estudo_2016_2024/nivel_instrucao_e_regiao_metropolitana/nivel_instrucao_e_regiao_metropolitana_2018.json",
+"url": "https://simcaq.c3sl.ufpr.br/api/v1/years_of_study?dims=instruction_level,metro_code&filter=min_year:%222018%22,max_year:%222018%22,state:%2222%22"
+},
+{
+"arquivo": "dados_anos_estudo_2016_2024/nivel_instrucao_e_sexo/nivel_instrucao_e_sexo_2016.json",
+"url": "https://simcaq.c3sl.ufpr.br/api/v1/years_of_study?dims=instruction_level,gender&filter=min_year:%222016%22,max_year:%222016%22,state:%2222%22"
+},
+{
+"arquivo": "dados_anos_estudo_2016_2024/nivel_instrucao_e_sexo/nivel_instrucao_e_sexo_2017.json",
+"url": "https://simcaq.c3sl.ufpr.br/api/v1/years_of_study?dims=instruction_level,gender&filter=min_year:%222017%22,max_year:%222017%22,state:%2222%22"
+},
+{
+"arquivo": "dados_anos_estudo_2016_2024/nivel_instrucao_e_sexo/nivel_instrucao_e_sexo_2018.json",
+"url": "https://simcaq.c3sl.ufpr.br/api/v1/years_of_study?dims=instruction_level,gender&filter=min_year:%222018%22,max_year:%222018%22,state:%2222%22"
+},
+{
+"arquivo": "dados_anos_estudo_2016_2024/nivel_instrucao_e_turno_modalidade/nivel_instrucao_e_turno_modalidade_2016.json",
+"url": "https://simcaq.c3sl.ufpr.br/api/v1/years_of_study?dims=instruction_level,modality_shift&filter=min_year:%222016%22,max_year:%222016%22,state:%2222%22"
+},
+{
+"arquivo": "dados_anos_estudo_2016_2024/nivel_instrucao_e_turno_modalidade/nivel_instrucao_e_turno_modalidade_2017.json",
+"url": "https://simcaq.c3sl.ufpr.br/api/v1/years_of_study?dims=instruction_level,modality_shift&filter=min_year:%222017%22,max_year:%222017%22,state:%2222%22"
+},
+{
+"arquivo": "dados_anos_estudo_2016_2024/nivel_instrucao_e_turno_modalidade/nivel_instrucao_e_turno_modalidade_2018.json",
+"url": "https://simcaq.c3sl.ufpr.br/api/v1/years_of_study?dims=instruction_level,modality_shift&filter=min_year:%222018%22,max_year:%222018%22,state:%2222%22"
+},
+{
+"arquivo": "dados_anos_estudo_2016_2024/regiao_metropolitana_e_sexo/regiao_metropolitana_e_sexo_2016.json",
+"url": "https://simcaq.c3sl.ufpr.br/api/v1/years_of_study?dims=metro_code,gender&filter=min_year:%222016%22,max_year:%222016%22,state:%2222%22"
+},
+{
+"arquivo": "dados_anos_estudo_2016_2024/regiao_metropolitana_e_sexo/regiao_metropolitana_e_sexo_2017.json",
+"url": "https://simcaq.c3sl.ufpr.br/api/v1/years_of_study?dims=metro_code,gender&filter=min_year:%222017%22,max_year:%222017%22,state:%2222%22"
+},
+{
+"arquivo": "dados_anos_estudo_2016_2024/regiao_metropolitana_e_sexo/regiao_metropolitana_e_sexo_2018.json",
+"url": "https://simcaq.c3sl.ufpr.br/api/v1/years_of_study?dims=metro_code,gender&filter=min_year:%222018%22,max_year:%222018%22,state:%2222%22"
+},
+{
+"arquivo": "dados_anos_estudo_2016_2024/regiao_metropolitana_e_turno_modalidade/regiao_metropolitana_e_turno_modalidade_2016.json",
+"url": "https://simcaq.c3sl.ufpr.br/api/v1/years_of_study?dims=metro_code,modality_shift&filter=min_year:%222016%22,max_year:%222016%22,state:%2222%22"
+},
+{
+"arquivo": "dados_anos_estudo_2016_2024/regiao_metropolitana_e_turno_modalidade/regiao_metropolitana_e_turno_modalidade_2017.json",
+"url": "https://simcaq.c3sl.ufpr.br/api/v1/years_of_study?dims=metro_code,modality_shift&filter=min_year:%222017%22,max_year:%222017%22,state:%2222%22"
+},
+{
+"arquivo": "dados_anos_estudo_2016_2024/regiao_metropolitana_e_turno_modalidade/regiao_metropolitana_e_turno_modalidade_2018.json",
+"url": "https://simcaq.c3sl.ufpr.br/api/v1/years_of_study?dims=metro_code,modality_shift&filter=min_year:%222018%22,max_year:%222018%22,state:%2222%22"
+},
+{
+"arquivo": "dados_anos_estudo_2016_2024/sexo_e_turno_modalidade/sexo_e_turno_modalidade_2016.json",
+"url": "https://simcaq.c3sl.ufpr.br/api/v1/years_of_study?dims=gender,modality_shift&filter=min_year:%222016%22,max_year:%222016%22,state:%2222%22"
+},
+{
+"arquivo": "dados_anos_estudo_2016_2024/sexo_e_turno_modalidade/sexo_e_turno_modalidade_2017.json",
+"url": "https://simcaq.c3sl.ufpr.br/api/v1/years_of_study?dims=gender,modality_shift&filter=min_year:%222017%22,max_year:%222017%22,state:%2222%22"
+},
+{
+"arquivo": "dados_anos_estudo_2016_2024/sexo_e_turno_modalidade/sexo_e_turno_modalidade_2018.json",
+"url": "https://simcaq.c3sl.ufpr.br/api/v1/years_of_study?dims=gender,modality_shift&filter=min_year:%222018%22,max_year:%222018%22,state:%2222%22"
+},
+{
+"arquivo": "dados_contagem_populacao/analfabetismo_e_anos_estudo/analfabetismo_e_anos_estudo_2020.json",
+"url": "https://simcaq.c3sl.ufpr.br/api/v1/new_pnad?dims=illiteracy,years_of_study&filter=min_year:%222020%22,max_year:%222020%22,state:%2222%22"
+},
+{
+"arquivo": "dados_contagem_populacao/analfabetismo_e_anos_estudo/analfabetismo_e_anos_estudo_2021.json",
+"url": "https://simcaq.c3sl.ufpr.br/api/v1/new_pnad?dims=illiteracy,years_of_study&filter=min_year:%222021%22,max_year:%222021%22,state:%2222%22"
+},
+{
+"arquivo": "dados_contagem_populacao/analfabetismo_e_bolsa_familia/analfabetismo_e_bolsa_familia_2020.json",
+"url": "https://simcaq.c3sl.ufpr.br/api/v1/new_pnad?dims=illiteracy,bolsa_familia&filter=min_year:%222020%22,max_year:%222020%22,state:%2222%22"
+},
+{
+"arquivo": "dados_contagem_populacao/analfabetismo_e_bolsa_familia/analfabetismo_e_bolsa_familia_2021.json",
+"url": "https://simcaq.c3sl.ufpr.br/api/v1/new_pnad?dims=illiteracy,bolsa_familia&filter=min_year:%222021%22,max_year:%222021%22,state:%2222%22"
+},
+{
+"arquivo": "dados_contagem_populacao/analfabetismo_e_capital/analfabetismo_e_capital_2020.json",
+"url": "https://simcaq.c3sl.ufpr.br/api/v1/new_pnad?dims=illiteracy,cap_code&filter=min_year:%222020%22,max_year:%222020%22,state:%2222%22"
+},
+{
+"arquivo": "dados_contagem_populacao/analfabetismo_e_capital/analfabetismo_e_capital_2021.json",
+"url": "https://simcaq.c3sl.ufpr.br/api/v1/new_pnad?dims=illiteracy,cap_code&filter=min_year:%222021%22,max_year:%222021%22,state:%2222%22"
+},
+{
+"arquivo": "dados_contagem_populacao/analfabetismo_e_cor_raca/analfabetismo_e_cor_raca_2020.json",
+"url": "https://simcaq.c3sl.ufpr.br/api/v1/new_pnad?dims=illiteracy,new_pnad_ethnic_group&filter=min_year:%222020%22,max_year:%222020%22,state:%2222%22"
+},
+{
+"arquivo": "dados_contagem_populacao/analfabetismo_e_cor_raca/analfabetismo_e_cor_raca_2021.json",
+"url": "https://simcaq.c3sl.ufpr.br/api/v1/new_pnad?dims=illiteracy,new_pnad_ethnic_group&filter=min_year:%222021%22,max_year:%222021%22,state:%2222%22"
+},
+{
+"arquivo": "dados_contagem_populacao/analfabetismo_e_dependencia_administrativa/analfabetismo_e_dependencia_administrativa_2020.json",
+"url": "https://simcaq.c3sl.ufpr.br/api/v1/new_pnad?dims=illiteracy,new_pnad_adm_dependency&filter=min_year:%222020%22,max_year:%222020%22,state:%2222%22"
+},
+{
+"arquivo": "dados_contagem_populacao/analfabetismo_e_dependencia_administrativa/analfabetismo_e_dependencia_administrativa_2021.json",
+"url": "https://simcaq.c3sl.ufpr.br/api/v1/new_pnad?dims=illiteracy,new_pnad_adm_dependency&filter=min_year:%222021%22,max_year:%222021%22,state:%2222%22"
+},
+{
+"arquivo": "dados_contagem_populacao/analfabetismo_e_faixa_etaria/analfabetismo_e_faixa_etaria_2020.json",
+"url": "https://simcaq.c3sl.ufpr.br/api/v1/new_pnad?dims=illiteracy,age_range_all&filter=min_year:%222020%22,max_year:%222020%22,state:%2222%22"
+},
+{
+"arquivo": "dados_contagem_populacao/analfabetismo_e_faixa_etaria/analfabetismo_e_faixa_etaria_2021.json",
+"url": "https://simcaq.c3sl.ufpr.br/api/v1/new_pnad?dims=illiteracy,age_range_all&filter=min_year:%222021%22,max_year:%222021%22,state:%2222%22"
+},
+{
+"arquivo": "dados_contagem_populacao/analfabetismo_e_faixa_renda/analfabetismo_e_faixa_renda_2020.json",
+"url": "https://simcaq.c3sl.ufpr.br/api/v1/new_pnad?dims=illiteracy,income_range&filter=min_year:%222020%22,max_year:%222020%22,state:%2222%22"
+},
+{
+"arquivo": "dados_contagem_populacao/analfabetismo_e_faixa_renda/analfabetismo_e_faixa_renda_2021.json",
+"url": "https://simcaq.c3sl.ufpr.br/api/v1/new_pnad?dims=illiteracy,income_range&filter=min_year:%222021%22,max_year:%222021%22,state:%2222%22"
+},
+{
+"arquivo": "dados_contagem_populacao/analfabetismo_e_frequenta_escola/analfabetismo_e_frequenta_escola_2020.json",
+"url": "https://simcaq.c3sl.ufpr.br/api/v1/new_pnad?dims=illiteracy,attends_school&filter=min_year:%222020%22,max_year:%222020%22,state:%2222%22"
+},
+{
+"arquivo": "dados_contagem_populacao/analfabetismo_e_frequenta_escola/analfabetismo_e_frequenta_escola_2021.json",
+"url": "https://simcaq.c3sl.ufpr.br/api/v1/new_pnad?dims=illiteracy,attends_school&filter=min_year:%222021%22,max_year:%222021%22,state:%2222%22"
+},
+{
+"arquivo": "dados_contagem_populacao/analfabetismo_e_modalidade_ensino/analfabetismo_e_modalidade_ensino_2020.json",
+"url": "https://simcaq.c3sl.ufpr.br/api/v1/new_pnad?dims=illiteracy,modality&filter=min_year:%222020%22,max_year:%222020%22,state:%2222%22"
+},
+{
+"arquivo": "dados_contagem_populacao/analfabetismo_e_modalidade_ensino/analfabetismo_e_modalidade_ensino_2021.json",
+"url": "https://simcaq.c3sl.ufpr.br/api/v1/new_pnad?dims=illiteracy,modality&filter=min_year:%222021%22,max_year:%222021%22,state:%2222%22"
+},
+{
+"arquivo": "dados_contagem_populacao/analfabetismo_e_modalidade_frequentada/analfabetismo_e_modalidade_frequentada_2020.json",
+"url": "https://simcaq.c3sl.ufpr.br/api/v1/new_pnad?dims=illiteracy,attended_modality&filter=min_year:%222020%22,max_year:%222020%22,state:%2222%22"
+},
+{
+"arquivo": "dados_contagem_populacao/analfabetismo_e_modalidade_frequentada/analfabetismo_e_modalidade_frequentada_2021.json",
+"url": "https://simcaq.c3sl.ufpr.br/api/v1/new_pnad?dims=illiteracy,attended_modality&filter=min_year:%222021%22,max_year:%222021%22,state:%2222%22"
+},
+{
+"arquivo": "dados_contagem_populacao/analfabetismo_e_nivel_instrucao/analfabetismo_e_nivel_instrucao_2020.json",
+"url": "https://simcaq.c3sl.ufpr.br/api/v1/new_pnad?dims=illiteracy,instruction_level&filter=min_year:%222020%22,max_year:%222020%22,state:%2222%22"
+},
+{
+"arquivo": "dados_contagem_populacao/analfabetismo_e_nivel_instrucao/analfabetismo_e_nivel_instrucao_2021.json",
+"url": "https://simcaq.c3sl.ufpr.br/api/v1/new_pnad?dims=illiteracy,instruction_level&filter=min_year:%222021%22,max_year:%222021%22,state:%2222%22"
+},
+{
+"arquivo": "dados_contagem_populacao/analfabetismo_e_regiao_metropolitana/analfabetismo_e_regiao_metropolitana_2020.json",
+"url": "https://simcaq.c3sl.ufpr.br/api/v1/new_pnad?dims=illiteracy,metro_code&filter=min_year:%222020%22,max_year:%222020%22,state:%2222%22"
+},
+{
+"arquivo": "dados_contagem_populacao/analfabetismo_e_regiao_metropolitana/analfabetismo_e_regiao_metropolitana_2021.json",
+"url": "https://simcaq.c3sl.ufpr.br/api/v1/new_pnad?dims=illiteracy,metro_code&filter=min_year:%222021%22,max_year:%222021%22,state:%2222%22"
+},
+{
+"arquivo": "dados_contagem_populacao/analfabetismo_e_sexo/analfabetismo_e_sexo_2020.json",
+"url": "https://simcaq.c3sl.ufpr.br/api/v1/new_pnad?dims=illiteracy,gender&filter=min_year:%222020%22,max_year:%222020%22,state:%2222%22"
+},
+{
+"arquivo": "dados_contagem_populacao/analfabetismo_e_sexo/analfabetismo_e_sexo_2021.json",
+"url": "https://simcaq.c3sl.ufpr.br/api/v1/new_pnad?dims=illiteracy,gender&filter=min_year:%222021%22,max_year:%222021%22,state:%2222%22"
+},
+{
+"arquivo": "dados_contagem_populacao/analfabetismo_e_turno_modalidade/analfabetismo_e_turno_modalidade_2020.json",
+"url": "https://simcaq.c3sl.ufpr.br/api/v1/new_pnad?dims=illiteracy,modality_shift&filter=min_year:%222020%22,max_year:%222020%22,state:%2222%22"
+},
+{
+"arquivo": "dados_contagem_populacao/analfabetismo_e_turno_modalidade/analfabetismo_e_turno_modalidade_2021.json",
+"url": "https://simcaq.c3sl.ufpr.br/api/v1/new_pnad?dims=illiteracy,modality_shift&filter=min_year:%222021%22,max_year:%222021%22,state:%2222%22"
+},
+{
+"arquivo": "dados_contagem_populacao/anos_estudo_e_bolsa_familia/anos_estudo_e_bolsa_familia_2020.json",
+"url": "https://simcaq.c3sl.ufpr.br/api/v1/new_pnad?dims=years_of_study,bolsa_familia&filter=min_year:%222020%22,max_year:%222020%22,state:%2222%22"
+},
+{
+"arquivo": "dados_contagem_populacao/anos_estudo_e_bolsa_familia/anos_estudo_e_bolsa_familia_2021.json",
+"url": "https://simcaq.c3sl.ufpr.br/api/v1/new_pnad?dims=years_of_study,bolsa_familia&filter=min_year:%222021%22,max_year:%222021%22,state:%2222%22"
+},
+{
+"arquivo": "dados_contagem_populacao/anos_estudo_e_capital/anos_estudo_e_capital_2020.json",
+"url": "https://simcaq.c3sl.ufpr.br/api/v1/new_pnad?dims=years_of_study,cap_code&filter=min_year:%222020%22,max_year:%222020%22,state:%2222%22"
+},
+{
+"arquivo": "dados_contagem_populacao/anos_estudo_e_capital/anos_estudo_e_capital_2021.json",
+"url": "https://simcaq.c3sl.ufpr.br/api/v1/new_pnad?dims=years_of_study,cap_code&filter=min_year:%222021%22,max_year:%222021%22,state:%2222%22"
+},
+{
+"arquivo": "dados_contagem_populacao/anos_estudo_e_cor_raca/anos_estudo_e_cor_raca_2020.json",
+"url": "https://simcaq.c3sl.ufpr.br/api/v1/new_pnad?dims=years_of_study,new_pnad_ethnic_group&filter=min_year:%222020%22,max_year:%222020%22,state:%2222%22"
+},
+{
+"arquivo": "dados_contagem_populacao/anos_estudo_e_cor_raca/anos_estudo_e_cor_raca_2021.json",
+"url": "https://simcaq.c3sl.ufpr.br/api/v1/new_pnad?dims=years_of_study,new_pnad_ethnic_group&filter=min_year:%222021%22,max_year:%222021%22,state:%2222%22"
+},
+{
+"arquivo": "dados_contagem_populacao/anos_estudo_e_dependencia_administrativa/anos_estudo_e_dependencia_administrativa_2020.json",
+"url": "https://simcaq.c3sl.ufpr.br/api/v1/new_pnad?dims=years_of_study,new_pnad_adm_dependency&filter=min_year:%222020%22,max_year:%222020%22,state:%2222%22"
+},
+{
+"arquivo": "dados_contagem_populacao/anos_estudo_e_dependencia_administrativa/anos_estudo_e_dependencia_administrativa_2021.json",
+"url": "https://simcaq.c3sl.ufpr.br/api/v1/new_pnad?dims=years_of_study,new_pnad_adm_dependency&filter=min_year:%222021%22,max_year:%222021%22,state:%2222%22"
+},
+{
+"arquivo": "dados_contagem_populacao/anos_estudo_e_faixa_etaria/anos_estudo_e_faixa_etaria_2020.json",
+"url": "https://simcaq.c3sl.ufpr.br/api/v1/new_pnad?dims=years_of_study,age_range_all&filter=min_year:%222020%22,max_year:%222020%22,state:%2222%22"
+},
+{
+"arquivo": "dados_contagem_populacao/anos_estudo_e_faixa_etaria/anos_estudo_e_faixa_etaria_2021.json",
+"url": "https://simcaq.c3sl.ufpr.br/api/v1/new_pnad?dims=years_of_study,age_range_all&filter=min_year:%222021%22,max_year:%222021%22,state:%2222%22"
+},
+{
+"arquivo": "dados_contagem_populacao/anos_estudo_e_faixa_renda/anos_estudo_e_faixa_renda_2020.json",
+"url": "https://simcaq.c3sl.ufpr.br/api/v1/new_pnad?dims=years_of_study,income_range&filter=min_year:%222020%22,max_year:%222020%22,state:%2222%22"
+},
+{
+"arquivo": "dados_contagem_populacao/anos_estudo_e_faixa_renda/anos_estudo_e_faixa_renda_2021.json",
+"url": "https://simcaq.c3sl.ufpr.br/api/v1/new_pnad?dims=years_of_study,income_range&filter=min_year:%222021%22,max_year:%222021%22,state:%2222%22"
+},
+{
+"arquivo": "dados_contagem_populacao/anos_estudo_e_frequenta_escola/anos_estudo_e_frequenta_escola_2020.json",
+"url": "https://simcaq.c3sl.ufpr.br/api/v1/new_pnad?dims=years_of_study,attends_school&filter=min_year:%222020%22,max_year:%222020%22,state:%2222%22"
+},
+{
+"arquivo": "dados_contagem_populacao/anos_estudo_e_frequenta_escola/anos_estudo_e_frequenta_escola_2021.json",
+"url": "https://simcaq.c3sl.ufpr.br/api/v1/new_pnad?dims=years_of_study,attends_school&filter=min_year:%222021%22,max_year:%222021%22,state:%2222%22"
+},
+{
+"arquivo": "dados_contagem_populacao/anos_estudo_e_modalidade_ensino/anos_estudo_e_modalidade_ensino_2020.json",
+"url": "https://simcaq.c3sl.ufpr.br/api/v1/new_pnad?dims=years_of_study,modality&filter=min_year:%222020%22,max_year:%222020%22,state:%2222%22"
+},
+{
+"arquivo": "dados_contagem_populacao/anos_estudo_e_modalidade_ensino/anos_estudo_e_modalidade_ensino_2021.json",
+"url": "https://simcaq.c3sl.ufpr.br/api/v1/new_pnad?dims=years_of_study,modality&filter=min_year:%222021%22,max_year:%222021%22,state:%2222%22"
+},
+{
+"arquivo": "dados_contagem_populacao/anos_estudo_e_modalidade_frequentada/anos_estudo_e_modalidade_frequentada_2020.json",
+"url": "https://simcaq.c3sl.ufpr.br/api/v1/new_pnad?dims=years_of_study,attended_modality&filter=min_year:%222020%22,max_year:%222020%22,state:%2222%22"
+},
+{
+"arquivo": "dados_contagem_populacao/anos_estudo_e_modalidade_frequentada/anos_estudo_e_modalidade_frequentada_2021.json",
+"url": "https://simcaq.c3sl.ufpr.br/api/v1/new_pnad?dims=years_of_study,attended_modality&filter=min_year:%222021%22,max_year:%222021%22,state:%2222%22"
+},
+{
+"arquivo": "dados_contagem_populacao/anos_estudo_e_nivel_instrucao/anos_estudo_e_nivel_instrucao_2020.json",
+"url": "https://simcaq.c3sl.ufpr.br/api/v1/new_pnad?dims=years_of_study,instruction_level&filter=min_year:%222020%22,max_year:%222020%22,state:%2222%22"
+},
+{
+"arquivo": "dados_contagem_populacao/anos_estudo_e_nivel_instrucao/anos_estudo_e_nivel_instrucao_2021.json",
+"url": "https://simcaq.c3sl.ufpr.br/api/v1/new_pnad?dims=years_of_study,instruction_level&filter=min_year:%222021%22,max_year:%222021%22,state:%2222%22"
+},
+{
+"arquivo": "dados_contagem_populacao/anos_estudo_e_regiao_metropolitana/anos_estudo_e_regiao_metropolitana_2020.json",
+"url": "https://simcaq.c3sl.ufpr.br/api/v1/new_pnad?dims=years_of_study,metro_code&filter=min_year:%222020%22,max_year:%222020%22,state:%2222%22"
+},
+{
+"arquivo": "dados_contagem_populacao/anos_estudo_e_regiao_metropolitana/anos_estudo_e_regiao_metropolitana_2021.json",
+"url": "https://simcaq.c3sl.ufpr.br/api/v1/new_pnad?dims=years_of_study,metro_code&filter=min_year:%222021%22,max_year:%222021%22,state:%2222%22"
+},
+{
+"arquivo": "dados_contagem_populacao/anos_estudo_e_sexo/anos_estudo_e_sexo_2020.json",
+"url": "https://simcaq.c3sl.ufpr.br/api/v1/new_pnad?dims=years_of_study,gender&filter=min_year:%222020%22,max_year:%222020%22,state:%2222%22"
+},
+{
+"arquivo": "dados_contagem_populacao/anos_estudo_e_sexo/anos_estudo_e_sexo_2021.json",
+"url": "https://simcaq.c3sl.ufpr.br/api/v1/new_pnad?dims=years_of_study,gender&filter=min_year:%222021%22,max_year:%222021%22,state:%2222%22"
+},
+{
+"arquivo": "dados_contagem_populacao/anos_estudo_e_turno_modalidade/anos_estudo_e_turno_modalidade_2020.json",
+"url": "https://simcaq.c3sl.ufpr.br/api/v1/new_pnad?dims=years_of_study,modality_shift&filter=min_year:%222020%22,max_year:%222020%22,state:%2222%22"
+},
+{
+"arquivo": "dados_contagem_populacao/anos_estudo_e_turno_modalidade/anos_estudo_e_turno_modalidade_2021.json",
+"url": "https://simcaq.c3sl.ufpr.br/api/v1/new_pnad?dims=years_of_study,modality_shift&filter=min_year:%222021%22,max_year:%222021%22,state:%2222%22"
+},
+{
+"arquivo": "dados_contagem_populacao/bolsa_familia_e_capital/bolsa_familia_e_capital_2020.json",
+"url": "https://simcaq.c3sl.ufpr.br/api/v1/new_pnad?dims=bolsa_familia,cap_code&filter=min_year:%222020%22,max_year:%222020%22,state:%2222%22"
+},
+{
+"arquivo": "dados_contagem_populacao/bolsa_familia_e_capital/bolsa_familia_e_capital_2021.json",
+"url": "https://simcaq.c3sl.ufpr.br/api/v1/new_pnad?dims=bolsa_familia,cap_code&filter=min_year:%222021%22,max_year:%222021%22,state:%2222%22"
+},
+{
+"arquivo": "dados_contagem_populacao/bolsa_familia_e_cor_raca/bolsa_familia_e_cor_raca_2020.json",
+"url": "https://simcaq.c3sl.ufpr.br/api/v1/new_pnad?dims=bolsa_familia,new_pnad_ethnic_group&filter=min_year:%222020%22,max_year:%222020%22,state:%2222%22"
+},
+{
+"arquivo": "dados_contagem_populacao/bolsa_familia_e_cor_raca/bolsa_familia_e_cor_raca_2021.json",
+"url": "https://simcaq.c3sl.ufpr.br/api/v1/new_pnad?dims=bolsa_familia,new_pnad_ethnic_group&filter=min_year:%222021%22,max_year:%222021%22,state:%2222%22"
+},
+{
+"arquivo": "dados_contagem_populacao/bolsa_familia_e_dependencia_administrativa/bolsa_familia_e_dependencia_administrativa_2020.json",
+"url": "https://simcaq.c3sl.ufpr.br/api/v1/new_pnad?dims=bolsa_familia,new_pnad_adm_dependency&filter=min_year:%222020%22,max_year:%222020%22,state:%2222%22"
+},
+{
+"arquivo": "dados_contagem_populacao/bolsa_familia_e_dependencia_administrativa/bolsa_familia_e_dependencia_administrativa_2021.json",
+"url": "https://simcaq.c3sl.ufpr.br/api/v1/new_pnad?dims=bolsa_familia,new_pnad_adm_dependency&filter=min_year:%222021%22,max_year:%222021%22,state:%2222%22"
+},
+{
+"arquivo": "dados_contagem_populacao/bolsa_familia_e_faixa_etaria/bolsa_familia_e_faixa_etaria_2020.json",
+"url": "https://simcaq.c3sl.ufpr.br/api/v1/new_pnad?dims=bolsa_familia,age_range_all&filter=min_year:%222020%22,max_year:%222020%22,state:%2222%22"
+},
+{
+"arquivo": "dados_contagem_populacao/bolsa_familia_e_faixa_etaria/bolsa_familia_e_faixa_etaria_2021.json",
+"url": "https://simcaq.c3sl.ufpr.br/api/v1/new_pnad?dims=bolsa_familia,age_range_all&filter=min_year:%222021%22,max_year:%222021%22,state:%2222%22"
+},
+{
+"arquivo": "dados_contagem_populacao/bolsa_familia_e_faixa_renda/bolsa_familia_e_faixa_renda_2020.json",
+"url": "https://simcaq.c3sl.ufpr.br/api/v1/new_pnad?dims=bolsa_familia,income_range&filter=min_year:%222020%22,max_year:%222020%22,state:%2222%22"
+},
+{
+"arquivo": "dados_contagem_populacao/bolsa_familia_e_faixa_renda/bolsa_familia_e_faixa_renda_2021.json",
+"url": "https://simcaq.c3sl.ufpr.br/api/v1/new_pnad?dims=bolsa_familia,income_range&filter=min_year:%222021%22,max_year:%222021%22,state:%2222%22"
+},
+{
+"arquivo": "dados_contagem_populacao/bolsa_familia_e_frequenta_escola/bolsa_familia_e_frequenta_escola_2020.json",
+"url": "https://simcaq.c3sl.ufpr.br/api/v1/new_pnad?dims=bolsa_familia,attends_school&filter=min_year:%222020%22,max_year:%222020%22,state:%2222%22"
+},
+{
+"arquivo": "dados_contagem_populacao/bolsa_familia_e_frequenta_escola/bolsa_familia_e_frequenta_escola_2021.json",
+"url": "https://simcaq.c3sl.ufpr.br/api/v1/new_pnad?dims=bolsa_familia,attends_school&filter=min_year:%222021%22,max_year:%222021%22,state:%2222%22"
+},
+{
+"arquivo": "dados_contagem_populacao/bolsa_familia_e_modalidade_ensino/bolsa_familia_e_modalidade_ensino_2020.json",
+"url": "https://simcaq.c3sl.ufpr.br/api/v1/new_pnad?dims=bolsa_familia,modality&filter=min_year:%222020%22,max_year:%222020%22,state:%2222%22"
+},
+{
+"arquivo": "dados_contagem_populacao/bolsa_familia_e_modalidade_ensino/bolsa_familia_e_modalidade_ensino_2021.json",
+"url": "https://simcaq.c3sl.ufpr.br/api/v1/new_pnad?dims=bolsa_familia,modality&filter=min_year:%222021%22,max_year:%222021%22,state:%2222%22"
+},
+{
+"arquivo": "dados_contagem_populacao/bolsa_familia_e_modalidade_frequentada/bolsa_familia_e_modalidade_frequentada_2020.json",
+"url": "https://simcaq.c3sl.ufpr.br/api/v1/new_pnad?dims=bolsa_familia,attended_modality&filter=min_year:%222020%22,max_year:%222020%22,state:%2222%22"
+},
+{
+"arquivo": "dados_contagem_populacao/bolsa_familia_e_modalidade_frequentada/bolsa_familia_e_modalidade_frequentada_2021.json",
+"url": "https://simcaq.c3sl.ufpr.br/api/v1/new_pnad?dims=bolsa_familia,attended_modality&filter=min_year:%222021%22,max_year:%222021%22,state:%2222%22"
+},
+{
+"arquivo": "dados_contagem_populacao/bolsa_familia_e_nivel_instrucao/bolsa_familia_e_nivel_instrucao_2020.json",
+"url": "https://simcaq.c3sl.ufpr.br/api/v1/new_pnad?dims=bolsa_familia,instruction_level&filter=min_year:%222020%22,max_year:%222020%22,state:%2222%22"
+},
+{
+"arquivo": "dados_contagem_populacao/bolsa_familia_e_nivel_instrucao/bolsa_familia_e_nivel_instrucao_2021.json",
+"url": "https://simcaq.c3sl.ufpr.br/api/v1/new_pnad?dims=bolsa_familia,instruction_level&filter=min_year:%222021%22,max_year:%222021%22,state:%2222%22"
+},
+{
+"arquivo": "dados_contagem_populacao/bolsa_familia_e_regiao_metropolitana/bolsa_familia_e_regiao_metropolitana_2020.json",
+"url": "https://simcaq.c3sl.ufpr.br/api/v1/new_pnad?dims=bolsa_familia,metro_code&filter=min_year:%222020%22,max_year:%222020%22,state:%2222%22"
+},
+{
+"arquivo": "dados_contagem_populacao/bolsa_familia_e_regiao_metropolitana/bolsa_familia_e_regiao_metropolitana_2021.json",
+"url": "https://simcaq.c3sl.ufpr.br/api/v1/new_pnad?dims=bolsa_familia,metro_code&filter=min_year:%222021%22,max_year:%222021%22,state:%2222%22"
+},
+{
+"arquivo": "dados_contagem_populacao/bolsa_familia_e_sexo/bolsa_familia_e_sexo_2020.json",
+"url": "https://simcaq.c3sl.ufpr.br/api/v1/new_pnad?dims=bolsa_familia,gender&filter=min_year:%222020%22,max_year:%222020%22,state:%2222%22"
+},
+{
+"arquivo": "dados_contagem_populacao/bolsa_familia_e_sexo/bolsa_familia_e_sexo_2021.json",
+"url": "https://simcaq.c3sl.ufpr.br/api/v1/new_pnad?dims=bolsa_familia,gender&filter=min_year:%222021%22,max_year:%222021%22,state:%2222%22"
+},
+{
+"arquivo": "dados_contagem_populacao/bolsa_familia_e_turno_modalidade/bolsa_familia_e_turno_modalidade_2020.json",
+"url": "https://simcaq.c3sl.ufpr.br/api/v1/new_pnad?dims=bolsa_familia,modality_shift&filter=min_year:%222020%22,max_year:%222020%22,state:%2222%22"
+},
+{
+"arquivo": "dados_contagem_populacao/bolsa_familia_e_turno_modalidade/bolsa_familia_e_turno_modalidade_2021.json",
+"url": "https://simcaq.c3sl.ufpr.br/api/v1/new_pnad?dims=bolsa_familia,modality_shift&filter=min_year:%222021%22,max_year:%222021%22,state:%2222%22"
+},
+{
+"arquivo": "dados_contagem_populacao/capital_e_cor_raca/capital_e_cor_raca_2020.json",
+"url": "https://simcaq.c3sl.ufpr.br/api/v1/new_pnad?dims=cap_code,new_pnad_ethnic_group&filter=min_year:%222020%22,max_year:%222020%22,state:%2222%22"
+},
+{
+"arquivo": "dados_contagem_populacao/capital_e_cor_raca/capital_e_cor_raca_2021.json",
+"url": "https://simcaq.c3sl.ufpr.br/api/v1/new_pnad?dims=cap_code,new_pnad_ethnic_group&filter=min_year:%222021%22,max_year:%222021%22,state:%2222%22"
+},
+{
+"arquivo": "dados_contagem_populacao/capital_e_dependencia_administrativa/capital_e_dependencia_administrativa_2020.json",
+"url": "https://simcaq.c3sl.ufpr.br/api/v1/new_pnad?dims=cap_code,new_pnad_adm_dependency&filter=min_year:%222020%22,max_year:%222020%22,state:%2222%22"
+},
+{
+"arquivo": "dados_contagem_populacao/capital_e_dependencia_administrativa/capital_e_dependencia_administrativa_2021.json",
+"url": "https://simcaq.c3sl.ufpr.br/api/v1/new_pnad?dims=cap_code,new_pnad_adm_dependency&filter=min_year:%222021%22,max_year:%222021%22,state:%2222%22"
+},
+{
+"arquivo": "dados_contagem_populacao/capital_e_faixa_etaria/capital_e_faixa_etaria_2020.json",
+"url": "https://simcaq.c3sl.ufpr.br/api/v1/new_pnad?dims=cap_code,age_range_all&filter=min_year:%222020%22,max_year:%222020%22,state:%2222%22"
+},
+{
+"arquivo": "dados_contagem_populacao/capital_e_faixa_etaria/capital_e_faixa_etaria_2021.json",
+"url": "https://simcaq.c3sl.ufpr.br/api/v1/new_pnad?dims=cap_code,age_range_all&filter=min_year:%222021%22,max_year:%222021%22,state:%2222%22"
+},
+{
+"arquivo": "dados_contagem_populacao/capital_e_faixa_renda/capital_e_faixa_renda_2020.json",
+"url": "https://simcaq.c3sl.ufpr.br/api/v1/new_pnad?dims=cap_code,income_range&filter=min_year:%222020%22,max_year:%222020%22,state:%2222%22"
+},
+{
+"arquivo": "dados_contagem_populacao/capital_e_faixa_renda/capital_e_faixa_renda_2021.json",
+"url": "https://simcaq.c3sl.ufpr.br/api/v1/new_pnad?dims=cap_code,income_range&filter=min_year:%222021%22,max_year:%222021%22,state:%2222%22"
+},
+{
+"arquivo": "dados_contagem_populacao/capital_e_frequenta_escola/capital_e_frequenta_escola_2020.json",
+"url": "https://simcaq.c3sl.ufpr.br/api/v1/new_pnad?dims=cap_code,attends_school&filter=min_year:%222020%22,max_year:%222020%22,state:%2222%22"
+},
+{
+"arquivo": "dados_contagem_populacao/capital_e_frequenta_escola/capital_e_frequenta_escola_2021.json",
+"url": "https://simcaq.c3sl.ufpr.br/api/v1/new_pnad?dims=cap_code,attends_school&filter=min_year:%222021%22,max_year:%222021%22,state:%2222%22"
+},
+{
+"arquivo": "dados_contagem_populacao/capital_e_modalidade_ensino/capital_e_modalidade_ensino_2020.json",
+"url": "https://simcaq.c3sl.ufpr.br/api/v1/new_pnad?dims=cap_code,modality&filter=min_year:%222020%22,max_year:%222020%22,state:%2222%22"
+},
+{
+"arquivo": "dados_contagem_populacao/capital_e_modalidade_ensino/capital_e_modalidade_ensino_2021.json",
+"url": "https://simcaq.c3sl.ufpr.br/api/v1/new_pnad?dims=cap_code,modality&filter=min_year:%222021%22,max_year:%222021%22,state:%2222%22"
+},
+{
+"arquivo": "dados_contagem_populacao/capital_e_modalidade_frequentada/capital_e_modalidade_frequentada_2020.json",
+"url": "https://simcaq.c3sl.ufpr.br/api/v1/new_pnad?dims=cap_code,attended_modality&filter=min_year:%222020%22,max_year:%222020%22,state:%2222%22"
+},
+{
+"arquivo": "dados_contagem_populacao/capital_e_modalidade_frequentada/capital_e_modalidade_frequentada_2021.json",
+"url": "https://simcaq.c3sl.ufpr.br/api/v1/new_pnad?dims=cap_code,attended_modality&filter=min_year:%222021%22,max_year:%222021%22,state:%2222%22"
+},
+{
+"arquivo": "dados_contagem_populacao/capital_e_nivel_instrucao/capital_e_nivel_instrucao_2020.json",
+"url": "https://simcaq.c3sl.ufpr.br/api/v1/new_pnad?dims=cap_code,instruction_level&filter=min_year:%222020%22,max_year:%222020%22,state:%2222%22"
+},
+{
+"arquivo": "dados_contagem_populacao/capital_e_nivel_instrucao/capital_e_nivel_instrucao_2021.json",
+"url": "https://simcaq.c3sl.ufpr.br/api/v1/new_pnad?dims=cap_code,instruction_level&filter=min_year:%222021%22,max_year:%222021%22,state:%2222%22"
+},
+{
+"arquivo": "dados_contagem_populacao/capital_e_regiao_metropolitana/capital_e_regiao_metropolitana_2020.json",
+"url": "https://simcaq.c3sl.ufpr.br/api/v1/new_pnad?dims=cap_code,metro_code&filter=min_year:%222020%22,max_year:%222020%22,state:%2222%22"
+},
+{
+"arquivo": "dados_contagem_populacao/capital_e_regiao_metropolitana/capital_e_regiao_metropolitana_2021.json",
+"url": "https://simcaq.c3sl.ufpr.br/api/v1/new_pnad?dims=cap_code,metro_code&filter=min_year:%222021%22,max_year:%222021%22,state:%2222%22"
+},
+{
+"arquivo": "dados_contagem_populacao/capital_e_sexo/capital_e_sexo_2020.json",
+"url": "https://simcaq.c3sl.ufpr.br/api/v1/new_pnad?dims=cap_code,gender&filter=min_year:%222020%22,max_year:%222020%22,state:%2222%22"
+},
+{
+"arquivo": "dados_contagem_populacao/capital_e_sexo/capital_e_sexo_2021.json",
+"url": "https://simcaq.c3sl.ufpr.br/api/v1/new_pnad?dims=cap_code,gender&filter=min_year:%222021%22,max_year:%222021%22,state:%2222%22"
+},
+{
+"arquivo": "dados_contagem_populacao/capital_e_turno_modalidade/capital_e_turno_modalidade_2020.json",
+"url": "https://simcaq.c3sl.ufpr.br/api/v1/new_pnad?dims=cap_code,modality_shift&filter=min_year:%222020%22,max_year:%222020%22,state:%2222%22"
+},
+{
+"arquivo": "dados_contagem_populacao/capital_e_turno_modalidade/capital_e_turno_modalidade_2021.json",
+"url": "https://simcaq.c3sl.ufpr.br/api/v1/new_pnad?dims=cap_code,modality_shift&filter=min_year:%222021%22,max_year:%222021%22,state:%2222%22"
+},
+{
+"arquivo": "dados_contagem_populacao/cor_raca_e_dependencia_administrativa/cor_raca_e_dependencia_administrativa_2020.json",
+"url": "https://simcaq.c3sl.ufpr.br/api/v1/new_pnad?dims=new_pnad_ethnic_group,new_pnad_adm_dependency&filter=min_year:%222020%22,max_year:%222020%22,state:%2222%22"
+},
+{
+"arquivo": "dados_contagem_populacao/cor_raca_e_dependencia_administrativa/cor_raca_e_dependencia_administrativa_2021.json",
+"url": "https://simcaq.c3sl.ufpr.br/api/v1/new_pnad?dims=new_pnad_ethnic_group,new_pnad_adm_dependency&filter=min_year:%222021%22,max_year:%222021%22,state:%2222%22"
+},
+{
+"arquivo": "dados_contagem_populacao/cor_raca_e_faixa_etaria/cor_raca_e_faixa_etaria_2020.json",
+"url": "https://simcaq.c3sl.ufpr.br/api/v1/new_pnad?dims=new_pnad_ethnic_group,age_range_all&filter=min_year:%222020%22,max_year:%222020%22,state:%2222%22"
+},
+{
+"arquivo": "dados_contagem_populacao/cor_raca_e_faixa_etaria/cor_raca_e_faixa_etaria_2021.json",
+"url": "https://simcaq.c3sl.ufpr.br/api/v1/new_pnad?dims=new_pnad_ethnic_group,age_range_all&filter=min_year:%222021%22,max_year:%222021%22,state:%2222%22"
+},
+{
+"arquivo": "dados_contagem_populacao/cor_raca_e_faixa_renda/cor_raca_e_faixa_renda_2020.json",
+"url": "https://simcaq.c3sl.ufpr.br/api/v1/new_pnad?dims=new_pnad_ethnic_group,income_range&filter=min_year:%222020%22,max_year:%222020%22,state:%2222%22"
+},
+{
+"arquivo": "dados_contagem_populacao/cor_raca_e_faixa_renda/cor_raca_e_faixa_renda_2021.json",
+"url": "https://simcaq.c3sl.ufpr.br/api/v1/new_pnad?dims=new_pnad_ethnic_group,income_range&filter=min_year:%222021%22,max_year:%222021%22,state:%2222%22"
+},
+{
+"arquivo": "dados_contagem_populacao/cor_raca_e_frequenta_escola/cor_raca_e_frequenta_escola_2020.json",
+"url": "https://simcaq.c3sl.ufpr.br/api/v1/new_pnad?dims=new_pnad_ethnic_group,attends_school&filter=min_year:%222020%22,max_year:%222020%22,state:%2222%22"
+},
+{
+"arquivo": "dados_contagem_populacao/cor_raca_e_frequenta_escola/cor_raca_e_frequenta_escola_2021.json",
+"url": "https://simcaq.c3sl.ufpr.br/api/v1/new_pnad?dims=new_pnad_ethnic_group,attends_school&filter=min_year:%222021%22,max_year:%222021%22,state:%2222%22"
+},
+{
+"arquivo": "dados_contagem_populacao/cor_raca_e_modalidade_ensino/cor_raca_e_modalidade_ensino_2020.json",
+"url": "https://simcaq.c3sl.ufpr.br/api/v1/new_pnad?dims=new_pnad_ethnic_group,modality&filter=min_year:%222020%22,max_year:%222020%22,state:%2222%22"
+},
+{
+"arquivo": "dados_contagem_populacao/cor_raca_e_modalidade_ensino/cor_raca_e_modalidade_ensino_2021.json",
+"url": "https://simcaq.c3sl.ufpr.br/api/v1/new_pnad?dims=new_pnad_ethnic_group,modality&filter=min_year:%222021%22,max_year:%222021%22,state:%2222%22"
+},
+{
+"arquivo": "dados_contagem_populacao/cor_raca_e_modalidade_frequentada/cor_raca_e_modalidade_frequentada_2020.json",
+"url": "https://simcaq.c3sl.ufpr.br/api/v1/new_pnad?dims=new_pnad_ethnic_group,attended_modality&filter=min_year:%222020%22,max_year:%222020%22,state:%2222%22"
+},
+{
+"arquivo": "dados_contagem_populacao/cor_raca_e_modalidade_frequentada/cor_raca_e_modalidade_frequentada_2021.json",
+"url": "https://simcaq.c3sl.ufpr.br/api/v1/new_pnad?dims=new_pnad_ethnic_group,attended_modality&filter=min_year:%222021%22,max_year:%222021%22,state:%2222%22"
+},
+{
+"arquivo": "dados_contagem_populacao/cor_raca_e_nivel_instrucao/cor_raca_e_nivel_instrucao_2020.json",
+"url": "https://simcaq.c3sl.ufpr.br/api/v1/new_pnad?dims=new_pnad_ethnic_group,instruction_level&filter=min_year:%222020%22,max_year:%222020%22,state:%2222%22"
+},
+{
+"arquivo": "dados_contagem_populacao/cor_raca_e_nivel_instrucao/cor_raca_e_nivel_instrucao_2021.json",
+"url": "https://simcaq.c3sl.ufpr.br/api/v1/new_pnad?dims=new_pnad_ethnic_group,instruction_level&filter=min_year:%222021%22,max_year:%222021%22,state:%2222%22"
+},
+{
+"arquivo": "dados_contagem_populacao/cor_raca_e_regiao_metropolitana/cor_raca_e_regiao_metropolitana_2020.json",
+"url": "https://simcaq.c3sl.ufpr.br/api/v1/new_pnad?dims=new_pnad_ethnic_group,metro_code&filter=min_year:%222020%22,max_year:%222020%22,state:%2222%22"
+},
+{
+"arquivo": "dados_contagem_populacao/cor_raca_e_regiao_metropolitana/cor_raca_e_regiao_metropolitana_2021.json",
+"url": "https://simcaq.c3sl.ufpr.br/api/v1/new_pnad?dims=new_pnad_ethnic_group,metro_code&filter=min_year:%222021%22,max_year:%222021%22,state:%2222%22"
+},
+{
+"arquivo": "dados_contagem_populacao/cor_raca_e_sexo/cor_raca_e_sexo_2020.json",
+"url": "https://simcaq.c3sl.ufpr.br/api/v1/new_pnad?dims=new_pnad_ethnic_group,gender&filter=min_year:%222020%22,max_year:%222020%22,state:%2222%22"
+},
+{
+"arquivo": "dados_contagem_populacao/cor_raca_e_sexo/cor_raca_e_sexo_2021.json",
+"url": "https://simcaq.c3sl.ufpr.br/api/v1/new_pnad?dims=new_pnad_ethnic_group,gender&filter=min_year:%222021%22,max_year:%222021%22,state:%2222%22"
+},
+{
+"arquivo": "dados_contagem_populacao/cor_raca_e_turno_modalidade/cor_raca_e_turno_modalidade_2020.json",
+"url": "https://simcaq.c3sl.ufpr.br/api/v1/new_pnad?dims=new_pnad_ethnic_group,modality_shift&filter=min_year:%222020%22,max_year:%222020%22,state:%2222%22"
+},
+{
+"arquivo": "dados_contagem_populacao/cor_raca_e_turno_modalidade/cor_raca_e_turno_modalidade_2021.json",
+"url": "https://simcaq.c3sl.ufpr.br/api/v1/new_pnad?dims=new_pnad_ethnic_group,modality_shift&filter=min_year:%222021%22,max_year:%222021%22,state:%2222%22"
+},
+{
+"arquivo": "dados_contagem_populacao/dependencia_administrativa_e_faixa_etaria/dependencia_administrativa_e_faixa_etaria_2020.json",
+"url": "https://simcaq.c3sl.ufpr.br/api/v1/new_pnad?dims=new_pnad_adm_dependency,age_range_all&filter=min_year:%222020%22,max_year:%222020%22,state:%2222%22"
+},
+{
+"arquivo": "dados_contagem_populacao/dependencia_administrativa_e_faixa_etaria/dependencia_administrativa_e_faixa_etaria_2021.json",
+"url": "https://simcaq.c3sl.ufpr.br/api/v1/new_pnad?dims=new_pnad_adm_dependency,age_range_all&filter=min_year:%222021%22,max_year:%222021%22,state:%2222%22"
+},
+{
+"arquivo": "dados_contagem_populacao/dependencia_administrativa_e_faixa_renda/dependencia_administrativa_e_faixa_renda_2020.json",
+"url": "https://simcaq.c3sl.ufpr.br/api/v1/new_pnad?dims=new_pnad_adm_dependency,income_range&filter=min_year:%222020%22,max_year:%222020%22,state:%2222%22"
+},
+{
+"arquivo": "dados_contagem_populacao/dependencia_administrativa_e_faixa_renda/dependencia_administrativa_e_faixa_renda_2021.json",
+"url": "https://simcaq.c3sl.ufpr.br/api/v1/new_pnad?dims=new_pnad_adm_dependency,income_range&filter=min_year:%222021%22,max_year:%222021%22,state:%2222%22"
+},
+{
+"arquivo": "dados_contagem_populacao/dependencia_administrativa_e_frequenta_escola/dependencia_administrativa_e_frequenta_escola_2020.json",
+"url": "https://simcaq.c3sl.ufpr.br/api/v1/new_pnad?dims=new_pnad_adm_dependency,attends_school&filter=min_year:%222020%22,max_year:%222020%22,state:%2222%22"
+},
+{
+"arquivo": "dados_contagem_populacao/dependencia_administrativa_e_frequenta_escola/dependencia_administrativa_e_frequenta_escola_2021.json",
+"url": "https://simcaq.c3sl.ufpr.br/api/v1/new_pnad?dims=new_pnad_adm_dependency,attends_school&filter=min_year:%222021%22,max_year:%222021%22,state:%2222%22"
+},
+{
+"arquivo": "dados_contagem_populacao/dependencia_administrativa_e_modalidade_ensino/dependencia_administrativa_e_modalidade_ensino_2020.json",
+"url": "https://simcaq.c3sl.ufpr.br/api/v1/new_pnad?dims=new_pnad_adm_dependency,modality&filter=min_year:%222020%22,max_year:%222020%22,state:%2222%22"
+},
+{
+"arquivo": "dados_contagem_populacao/dependencia_administrativa_e_modalidade_ensino/dependencia_administrativa_e_modalidade_ensino_2021.json",
+"url": "https://simcaq.c3sl.ufpr.br/api/v1/new_pnad?dims=new_pnad_adm_dependency,modality&filter=min_year:%222021%22,max_year:%222021%22,state:%2222%22"
+},
+{
+"arquivo": "dados_contagem_populacao/dependencia_administrativa_e_modalidade_frequentada/dependencia_administrativa_e_modalidade_frequentada_2020.json",
+"url": "https://simcaq.c3sl.ufpr.br/api/v1/new_pnad?dims=new_pnad_adm_dependency,attended_modality&filter=min_year:%222020%22,max_year:%222020%22,state:%2222%22"
+},
+{
+"arquivo": "dados_contagem_populacao/dependencia_administrativa_e_modalidade_frequentada/dependencia_administrativa_e_modalidade_frequentada_2021.json",
+"url": "https://simcaq.c3sl.ufpr.br/api/v1/new_pnad?dims=new_pnad_adm_dependency,attended_modality&filter=min_year:%222021%22,max_year:%222021%22,state:%2222%22"
+},
+{
+"arquivo": "dados_contagem_populacao/dependencia_administrativa_e_nivel_instrucao/dependencia_administrativa_e_nivel_instrucao_2020.json",
+"url": "https://simcaq.c3sl.ufpr.br/api/v1/new_pnad?dims=new_pnad_adm_dependency,instruction_level&filter=min_year:%222020%22,max_year:%222020%22,state:%2222%22"
+},
+{
+"arquivo": "dados_contagem_populacao/dependencia_administrativa_e_nivel_instrucao/dependencia_administrativa_e_nivel_instrucao_2021.json",
+"url": "https://simcaq.c3sl.ufpr.br/api/v1/new_pnad?dims=new_pnad_adm_dependency,instruction_level&filter=min_year:%222021%22,max_year:%222021%22,state:%2222%22"
+},
+{
+"arquivo": "dados_contagem_populacao/dependencia_administrativa_e_regiao_metropolitana/dependencia_administrativa_e_regiao_metropolitana_2020.json",
+"url": "https://simcaq.c3sl.ufpr.br/api/v1/new_pnad?dims=new_pnad_adm_dependency,metro_code&filter=min_year:%222020%22,max_year:%222020%22,state:%2222%22"
+},
+{
+"arquivo": "dados_contagem_populacao/dependencia_administrativa_e_regiao_metropolitana/dependencia_administrativa_e_regiao_metropolitana_2021.json",
+"url": "https://simcaq.c3sl.ufpr.br/api/v1/new_pnad?dims=new_pnad_adm_dependency,metro_code&filter=min_year:%222021%22,max_year:%222021%22,state:%2222%22"
+},
+{
+"arquivo": "dados_contagem_populacao/dependencia_administrativa_e_sexo/dependencia_administrativa_e_sexo_2020.json",
+"url": "https://simcaq.c3sl.ufpr.br/api/v1/new_pnad?dims=new_pnad_adm_dependency,gender&filter=min_year:%222020%22,max_year:%222020%22,state:%2222%22"
+},
+{
+"arquivo": "dados_contagem_populacao/dependencia_administrativa_e_sexo/dependencia_administrativa_e_sexo_2021.json",
+"url": "https://simcaq.c3sl.ufpr.br/api/v1/new_pnad?dims=new_pnad_adm_dependency,gender&filter=min_year:%222021%22,max_year:%222021%22,state:%2222%22"
+},
+{
+"arquivo": "dados_contagem_populacao/dependencia_administrativa_e_turno_modalidade/dependencia_administrativa_e_turno_modalidade_2020.json",
+"url": "https://simcaq.c3sl.ufpr.br/api/v1/new_pnad?dims=new_pnad_adm_dependency,modality_shift&filter=min_year:%222020%22,max_year:%222020%22,state:%2222%22"
+},
+{
+"arquivo": "dados_contagem_populacao/dependencia_administrativa_e_turno_modalidade/dependencia_administrativa_e_turno_modalidade_2021.json",
+"url": "https://simcaq.c3sl.ufpr.br/api/v1/new_pnad?dims=new_pnad_adm_dependency,modality_shift&filter=min_year:%222021%22,max_year:%222021%22,state:%2222%22"
+},
+{
+"arquivo": "dados_contagem_populacao/faixa_etaria_e_frequenta_escola/faixa_etaria_e_frequenta_escola_2020.json",
+"url": "https://simcaq.c3sl.ufpr.br/api/v1/new_pnad?dims=age_range_all,attends_school&filter=min_year:%222020%22,max_year:%222020%22,state:%2222%22"
+},
+{
+"arquivo": "dados_contagem_populacao/faixa_etaria_e_frequenta_escola/faixa_etaria_e_frequenta_escola_2021.json",
+"url": "https://simcaq.c3sl.ufpr.br/api/v1/new_pnad?dims=age_range_all,attends_school&filter=min_year:%222021%22,max_year:%222021%22,state:%2222%22"
+},
+{
+"arquivo": "dados_contagem_populacao/faixa_etaria_e_modalidade_ensino/faixa_etaria_e_modalidade_ensino_2020.json",
+"url": "https://simcaq.c3sl.ufpr.br/api/v1/new_pnad?dims=age_range_all,modality&filter=min_year:%222020%22,max_year:%222020%22,state:%2222%22"
+},
+{
+"arquivo": "dados_contagem_populacao/faixa_etaria_e_modalidade_ensino/faixa_etaria_e_modalidade_ensino_2021.json",
+"url": "https://simcaq.c3sl.ufpr.br/api/v1/new_pnad?dims=age_range_all,modality&filter=min_year:%222021%22,max_year:%222021%22,state:%2222%22"
+},
+{
+"arquivo": "dados_contagem_populacao/faixa_etaria_e_modalidade_frequentada/faixa_etaria_e_modalidade_frequentada_2020.json",
+"url": "https://simcaq.c3sl.ufpr.br/api/v1/new_pnad?dims=age_range_all,attended_modality&filter=min_year:%222020%22,max_year:%222020%22,state:%2222%22"
+},
+{
+"arquivo": "dados_contagem_populacao/faixa_etaria_e_modalidade_frequentada/faixa_etaria_e_modalidade_frequentada_2021.json",
+"url": "https://simcaq.c3sl.ufpr.br/api/v1/new_pnad?dims=age_range_all,attended_modality&filter=min_year:%222021%22,max_year:%222021%22,state:%2222%22"
+},
+{
+"arquivo": "dados_contagem_populacao/faixa_etaria_e_nivel_instrucao/faixa_etaria_e_nivel_instrucao_2020.json",
+"url": "https://simcaq.c3sl.ufpr.br/api/v1/new_pnad?dims=age_range_all,instruction_level&filter=min_year:%222020%22,max_year:%222020%22,state:%2222%22"
+},
+{
+"arquivo": "dados_contagem_populacao/faixa_etaria_e_nivel_instrucao/faixa_etaria_e_nivel_instrucao_2021.json",
+"url": "https://simcaq.c3sl.ufpr.br/api/v1/new_pnad?dims=age_range_all,instruction_level&filter=min_year:%222021%22,max_year:%222021%22,state:%2222%22"
+},
+{
+"arquivo": "dados_contagem_populacao/faixa_etaria_e_regiao_metropolitana/faixa_etaria_e_regiao_metropolitana_2020.json",
+"url": "https://simcaq.c3sl.ufpr.br/api/v1/new_pnad?dims=age_range_all,metro_code&filter=min_year:%222020%22,max_year:%222020%22,state:%2222%22"
+},
+{
+"arquivo": "dados_contagem_populacao/faixa_etaria_e_regiao_metropolitana/faixa_etaria_e_regiao_metropolitana_2021.json",
+"url": "https://simcaq.c3sl.ufpr.br/api/v1/new_pnad?dims=age_range_all,metro_code&filter=min_year:%222021%22,max_year:%222021%22,state:%2222%22"
+},
+{
+"arquivo": "dados_contagem_populacao/faixa_etaria_e_sexo/faixa_etaria_e_sexo_2020.json",
+"url": "https://simcaq.c3sl.ufpr.br/api/v1/new_pnad?dims=age_range_all,gender&filter=min_year:%222020%22,max_year:%222020%22,state:%2222%22"
+},
+{
+"arquivo": "dados_contagem_populacao/faixa_etaria_e_sexo/faixa_etaria_e_sexo_2021.json",
+"url": "https://simcaq.c3sl.ufpr.br/api/v1/new_pnad?dims=age_range_all,gender&filter=min_year:%222021%22,max_year:%222021%22,state:%2222%22"
+},
+{
+"arquivo": "dados_contagem_populacao/faixa_etaria_e_turno_modalidade/faixa_etaria_e_turno_modalidade_2020.json",
+"url": "https://simcaq.c3sl.ufpr.br/api/v1/new_pnad?dims=age_range_all,modality_shift&filter=min_year:%222020%22,max_year:%222020%22,state:%2222%22"
+},
+{
+"arquivo": "dados_contagem_populacao/faixa_etaria_e_turno_modalidade/faixa_etaria_e_turno_modalidade_2021.json",
+"url": "https://simcaq.c3sl.ufpr.br/api/v1/new_pnad?dims=age_range_all,modality_shift&filter=min_year:%222021%22,max_year:%222021%22,state:%2222%22"
+},
+{
+"arquivo": "dados_contagem_populacao/faixa_renda_e_faixa_etaria/faixa_renda_e_faixa_etaria_2020.json",
+"url": "https://simcaq.c3sl.ufpr.br/api/v1/new_pnad?dims=income_range,age_range_all&filter=min_year:%222020%22,max_year:%222020%22,state:%2222%22"
+},
+{
+"arquivo": "dados_contagem_populacao/faixa_renda_e_faixa_etaria/faixa_renda_e_faixa_etaria_2021.json",
+"url": "https://simcaq.c3sl.ufpr.br/api/v1/new_pnad?dims=income_range,age_range_all&filter=min_year:%222021%22,max_year:%222021%22,state:%2222%22"
+},
+{
+"arquivo": "dados_contagem_populacao/faixa_renda_e_frequenta_escola/faixa_renda_e_frequenta_escola_2020.json",
+"url": "https://simcaq.c3sl.ufpr.br/api/v1/new_pnad?dims=income_range,attends_school&filter=min_year:%222020%22,max_year:%222020%22,state:%2222%22"
+},
+{
+"arquivo": "dados_contagem_populacao/faixa_renda_e_frequenta_escola/faixa_renda_e_frequenta_escola_2021.json",
+"url": "https://simcaq.c3sl.ufpr.br/api/v1/new_pnad?dims=income_range,attends_school&filter=min_year:%222021%22,max_year:%222021%22,state:%2222%22"
+},
+{
+"arquivo": "dados_contagem_populacao/faixa_renda_e_modalidade_ensino/faixa_renda_e_modalidade_ensino_2020.json",
+"url": "https://simcaq.c3sl.ufpr.br/api/v1/new_pnad?dims=income_range,modality&filter=min_year:%222020%22,max_year:%222020%22,state:%2222%22"
+},
+{
+"arquivo": "dados_contagem_populacao/faixa_renda_e_modalidade_ensino/faixa_renda_e_modalidade_ensino_2021.json",
+"url": "https://simcaq.c3sl.ufpr.br/api/v1/new_pnad?dims=income_range,modality&filter=min_year:%222021%22,max_year:%222021%22,state:%2222%22"
+},
+{
+"arquivo": "dados_contagem_populacao/faixa_renda_e_modalidade_frequentada/faixa_renda_e_modalidade_frequentada_2020.json",
+"url": "https://simcaq.c3sl.ufpr.br/api/v1/new_pnad?dims=income_range,attended_modality&filter=min_year:%222020%22,max_year:%222020%22,state:%2222%22"
+},
+{
+"arquivo": "dados_contagem_populacao/faixa_renda_e_modalidade_frequentada/faixa_renda_e_modalidade_frequentada_2021.json",
+"url": "https://simcaq.c3sl.ufpr.br/api/v1/new_pnad?dims=income_range,attended_modality&filter=min_year:%222021%22,max_year:%222021%22,state:%2222%22"
+},
+{
+"arquivo": "dados_contagem_populacao/faixa_renda_e_nivel_instrucao/faixa_renda_e_nivel_instrucao_2020.json",
+"url": "https://simcaq.c3sl.ufpr.br/api/v1/new_pnad?dims=income_range,instruction_level&filter=min_year:%222020%22,max_year:%222020%22,state:%2222%22"
+},
+{
+"arquivo": "dados_contagem_populacao/faixa_renda_e_nivel_instrucao/faixa_renda_e_nivel_instrucao_2021.json",
+"url": "https://simcaq.c3sl.ufpr.br/api/v1/new_pnad?dims=income_range,instruction_level&filter=min_year:%222021%22,max_year:%222021%22,state:%2222%22"
+},
+{
+"arquivo": "dados_contagem_populacao/faixa_renda_e_regiao_metropolitana/faixa_renda_e_regiao_metropolitana_2020.json",
+"url": "https://simcaq.c3sl.ufpr.br/api/v1/new_pnad?dims=income_range,metro_code&filter=min_year:%222020%22,max_year:%222020%22,state:%2222%22"
+},
+{
+"arquivo": "dados_contagem_populacao/faixa_renda_e_regiao_metropolitana/faixa_renda_e_regiao_metropolitana_2021.json",
+"url": "https://simcaq.c3sl.ufpr.br/api/v1/new_pnad?dims=income_range,metro_code&filter=min_year:%222021%22,max_year:%222021%22,state:%2222%22"
+},
+{
+"arquivo": "dados_contagem_populacao/faixa_renda_e_sexo/faixa_renda_e_sexo_2020.json",
+"url": "https://simcaq.c3sl.ufpr.br/api/v1/new_pnad?dims=income_range,gender&filter=min_year:%222020%22,max_year:%222020%22,state:%2222%22"
+},
+{
+"arquivo": "dados_contagem_populacao/faixa_renda_e_sexo/faixa_renda_e_sexo_2021.json",
+"url": "https://simcaq.c3sl.ufpr.br/api/v1/new_pnad?dims=income_range,gender&filter=min_year:%222021%22,max_year:%222021%22,state:%2222%22"
+},
+{
+"arquivo": "dados_contagem_populacao/faixa_renda_e_turno_modalidade/faixa_renda_e_turno_modalidade_2020.json",
+"url": "https://simcaq.c3sl.ufpr.br/api/v1/new_pnad?dims=income_range,modality_shift&filter=min_year:%222020%22,max_year:%222020%22,state:%2222%22"
+},
+{
+"arquivo": "dados_contagem_populacao/faixa_renda_e_turno_modalidade/faixa_renda_e_turno_modalidade_2021.json",
+"url": "https://simcaq.c3sl.ufpr.br/api/v1/new_pnad?dims=income_range,modality_shift&filter=min_year:%222021%22,max_year:%222021%22,state:%2222%22"
+},
+{
+"arquivo": "dados_contagem_populacao/frequenta_escola_e_modalidade_ensino/frequenta_escola_e_modalidade_ensino_2020.json",
+"url": "https://simcaq.c3sl.ufpr.br/api/v1/new_pnad?dims=attends_school,modality&filter=min_year:%222020%22,max_year:%222020%22,state:%2222%22"
+},
+{
+"arquivo": "dados_contagem_populacao/frequenta_escola_e_modalidade_ensino/frequenta_escola_e_modalidade_ensino_2021.json",
+"url": "https://simcaq.c3sl.ufpr.br/api/v1/new_pnad?dims=attends_school,modality&filter=min_year:%222021%22,max_year:%222021%22,state:%2222%22"
+},
+{
+"arquivo": "dados_contagem_populacao/frequenta_escola_e_modalidade_frequentada/frequenta_escola_e_modalidade_frequentada_2020.json",
+"url": "https://simcaq.c3sl.ufpr.br/api/v1/new_pnad?dims=attends_school,attended_modality&filter=min_year:%222020%22,max_year:%222020%22,state:%2222%22"
+},
+{
+"arquivo": "dados_contagem_populacao/frequenta_escola_e_modalidade_frequentada/frequenta_escola_e_modalidade_frequentada_2021.json",
+"url": "https://simcaq.c3sl.ufpr.br/api/v1/new_pnad?dims=attends_school,attended_modality&filter=min_year:%222021%22,max_year:%222021%22,state:%2222%22"
+},
+{
+"arquivo": "dados_contagem_populacao/frequenta_escola_e_nivel_instrucao/frequenta_escola_e_nivel_instrucao_2020.json",
+"url": "https://simcaq.c3sl.ufpr.br/api/v1/new_pnad?dims=attends_school,instruction_level&filter=min_year:%222020%22,max_year:%222020%22,state:%2222%22"
+},
+{
+"arquivo": "dados_contagem_populacao/frequenta_escola_e_nivel_instrucao/frequenta_escola_e_nivel_instrucao_2021.json",
+"url": "https://simcaq.c3sl.ufpr.br/api/v1/new_pnad?dims=attends_school,instruction_level&filter=min_year:%222021%22,max_year:%222021%22,state:%2222%22"
+},
+{
+"arquivo": "dados_contagem_populacao/frequenta_escola_e_regiao_metropolitana/frequenta_escola_e_regiao_metropolitana_2020.json",
+"url": "https://simcaq.c3sl.ufpr.br/api/v1/new_pnad?dims=attends_school,metro_code&filter=min_year:%222020%22,max_year:%222020%22,state:%2222%22"
+},
+{
+"arquivo": "dados_contagem_populacao/frequenta_escola_e_regiao_metropolitana/frequenta_escola_e_regiao_metropolitana_2021.json",
+"url": "https://simcaq.c3sl.ufpr.br/api/v1/new_pnad?dims=attends_school,metro_code&filter=min_year:%222021%22,max_year:%222021%22,state:%2222%22"
+},
+{
+"arquivo": "dados_contagem_populacao/frequenta_escola_e_sexo/frequenta_escola_e_sexo_2020.json",
+"url": "https://simcaq.c3sl.ufpr.br/api/v1/new_pnad?dims=attends_school,gender&filter=min_year:%222020%22,max_year:%222020%22,state:%2222%22"
+},
+{
+"arquivo": "dados_contagem_populacao/frequenta_escola_e_sexo/frequenta_escola_e_sexo_2021.json",
+"url": "https://simcaq.c3sl.ufpr.br/api/v1/new_pnad?dims=attends_school,gender&filter=min_year:%222021%22,max_year:%222021%22,state:%2222%22"
+},
+{
+"arquivo": "dados_contagem_populacao/frequenta_escola_e_turno_modalidade/frequenta_escola_e_turno_modalidade_2020.json",
+"url": "https://simcaq.c3sl.ufpr.br/api/v1/new_pnad?dims=attends_school,modality_shift&filter=min_year:%222020%22,max_year:%222020%22,state:%2222%22"
+},
+{
+"arquivo": "dados_contagem_populacao/frequenta_escola_e_turno_modalidade/frequenta_escola_e_turno_modalidade_2021.json",
+"url": "https://simcaq.c3sl.ufpr.br/api/v1/new_pnad?dims=attends_school,modality_shift&filter=min_year:%222021%22,max_year:%222021%22,state:%2222%22"
+},
+{
+"arquivo": "dados_contagem_populacao/macro_analfabetismo/analfabetismo_2020.json",
+"url": "https://simcaq.c3sl.ufpr.br/api/v1/new_pnad?dims=illiteracy&filter=min_year:%222020%22,max_year:%222020%22,state:%2222%22"
+},
+{
+"arquivo": "dados_contagem_populacao/macro_analfabetismo/analfabetismo_2021.json",
+"url": "https://simcaq.c3sl.ufpr.br/api/v1/new_pnad?dims=illiteracy&filter=min_year:%222021%22,max_year:%222021%22,state:%2222%22"
+},
+{
+"arquivo": "dados_contagem_populacao/macro_anos_estudo/anos_estudo_2020.json",
+"url": "https://simcaq.c3sl.ufpr.br/api/v1/new_pnad?dims=years_of_study&filter=min_year:%222020%22,max_year:%222020%22,state:%2222%22"
+},
+{
+"arquivo": "dados_contagem_populacao/macro_anos_estudo/anos_estudo_2021.json",
+"url": "https://simcaq.c3sl.ufpr.br/api/v1/new_pnad?dims=years_of_study&filter=min_year:%222021%22,max_year:%222021%22,state:%2222%22"
+},
+{
+"arquivo": "dados_contagem_populacao/macro_bolsa_familia/bolsa_familia_2020.json",
+"url": "https://simcaq.c3sl.ufpr.br/api/v1/new_pnad?dims=bolsa_familia&filter=min_year:%222020%22,max_year:%222020%22,state:%2222%22"
+},
+{
+"arquivo": "dados_contagem_populacao/macro_bolsa_familia/bolsa_familia_2021.json",
+"url": "https://simcaq.c3sl.ufpr.br/api/v1/new_pnad?dims=bolsa_familia&filter=min_year:%222021%22,max_year:%222021%22,state:%2222%22"
+},
+{
+"arquivo": "dados_contagem_populacao/macro_capital/capital_2020.json",
+"url": "https://simcaq.c3sl.ufpr.br/api/v1/new_pnad?dims=cap_code&filter=min_year:%222020%22,max_year:%222020%22,state:%2222%22"
+},
+{
+"arquivo": "dados_contagem_populacao/macro_capital/capital_2021.json",
+"url": "https://simcaq.c3sl.ufpr.br/api/v1/new_pnad?dims=cap_code&filter=min_year:%222021%22,max_year:%222021%22,state:%2222%22"
+},
+{
+"arquivo": "dados_contagem_populacao/macro_cor_raca/cor_raca_2020.json",
+"url": "https://simcaq.c3sl.ufpr.br/api/v1/new_pnad?dims=new_pnad_ethnic_group&filter=min_year:%222020%22,max_year:%222020%22,state:%2222%22"
+},
+{
+"arquivo": "dados_contagem_populacao/macro_cor_raca/cor_raca_2021.json",
+"url": "https://simcaq.c3sl.ufpr.br/api/v1/new_pnad?dims=new_pnad_ethnic_group&filter=min_year:%222021%22,max_year:%222021%22,state:%2222%22"
+},
+{
+"arquivo": "dados_contagem_populacao/macro_dependencia_administrativa/dependencia_administrativa_2020.json",
+"url": "https://simcaq.c3sl.ufpr.br/api/v1/new_pnad?dims=new_pnad_adm_dependency&filter=min_year:%222020%22,max_year:%222020%22,state:%2222%22"
+},
+{
+"arquivo": "dados_contagem_populacao/macro_dependencia_administrativa/dependencia_administrativa_2021.json",
+"url": "https://simcaq.c3sl.ufpr.br/api/v1/new_pnad?dims=new_pnad_adm_dependency&filter=min_year:%222021%22,max_year:%222021%22,state:%2222%22"
+},
+{
+"arquivo": "dados_contagem_populacao/macro_faixa_etaria/faixa_etaria_2020.json",
+"url": "https://simcaq.c3sl.ufpr.br/api/v1/new_pnad?dims=age_range_all&filter=min_year:%222020%22,max_year:%222020%22,state:%2222%22"
+},
+{
+"arquivo": "dados_contagem_populacao/macro_faixa_etaria/faixa_etaria_2021.json",
+"url": "https://simcaq.c3sl.ufpr.br/api/v1/new_pnad?dims=age_range_all&filter=min_year:%222021%22,max_year:%222021%22,state:%2222%22"
+},
+{
+"arquivo": "dados_contagem_populacao/macro_faixa_renda/faixa_renda_2020.json",
+"url": "https://simcaq.c3sl.ufpr.br/api/v1/new_pnad?dims=income_range&filter=min_year:%222020%22,max_year:%222020%22,state:%2222%22"
+},
+{
+"arquivo": "dados_contagem_populacao/macro_faixa_renda/faixa_renda_2021.json",
+"url": "https://simcaq.c3sl.ufpr.br/api/v1/new_pnad?dims=income_range&filter=min_year:%222021%22,max_year:%222021%22,state:%2222%22"
+},
+{
+"arquivo": "dados_contagem_populacao/macro_frequenta_escola/frequenta_escola_2020.json",
+"url": "https://simcaq.c3sl.ufpr.br/api/v1/new_pnad?dims=attends_school&filter=min_year:%222020%22,max_year:%222020%22,state:%2222%22"
+},
+{
+"arquivo": "dados_contagem_populacao/macro_frequenta_escola/frequenta_escola_2021.json",
+"url": "https://simcaq.c3sl.ufpr.br/api/v1/new_pnad?dims=attends_school&filter=min_year:%222021%22,max_year:%222021%22,state:%2222%22"
+},
+{
+"arquivo": "dados_contagem_populacao/macro_modalidade_ensino/modalidade_ensino_2020.json",
+"url": "https://simcaq.c3sl.ufpr.br/api/v1/new_pnad?dims=modality&filter=min_year:%222020%22,max_year:%222020%22,state:%2222%22"
+},
+{
+"arquivo": "dados_contagem_populacao/macro_modalidade_ensino/modalidade_ensino_2021.json",
+"url": "https://simcaq.c3sl.ufpr.br/api/v1/new_pnad?dims=modality&filter=min_year:%222021%22,max_year:%222021%22,state:%2222%22"
+},
+{
+"arquivo": "dados_contagem_populacao/macro_modalidade_frequentada/modalidade_frequentada_2020.json",
+"url": "https://simcaq.c3sl.ufpr.br/api/v1/new_pnad?dims=attended_modality&filter=min_year:%222020%22,max_year:%222020%22,state:%2222%22"
+},
+{
+"arquivo": "dados_contagem_populacao/macro_modalidade_frequentada/modalidade_frequentada_2021.json",
+"url": "https://simcaq.c3sl.ufpr.br/api/v1/new_pnad?dims=attended_modality&filter=min_year:%222021%22,max_year:%222021%22,state:%2222%22"
+},
+{
+"arquivo": "dados_contagem_populacao/macro_nivel_instrucao/nivel_instrucao_2020.json",
+"url": "https://simcaq.c3sl.ufpr.br/api/v1/new_pnad?dims=instruction_level&filter=min_year:%222020%22,max_year:%222020%22,state:%2222%22"
+},
+{
+"arquivo": "dados_contagem_populacao/macro_nivel_instrucao/nivel_instrucao_2021.json",
+"url": "https://simcaq.c3sl.ufpr.br/api/v1/new_pnad?dims=instruction_level&filter=min_year:%222021%22,max_year:%222021%22,state:%2222%22"
+},
+{
+"arquivo": "dados_contagem_populacao/macro_regiao_metropolitana/regiao_metropolitana_2020.json",
+"url": "https://simcaq.c3sl.ufpr.br/api/v1/new_pnad?dims=metro_code&filter=min_year:%222020%22,max_year:%222020%22,state:%2222%22"
+},
+{
+"arquivo": "dados_contagem_populacao/macro_regiao_metropolitana/regiao_metropolitana_2021.json",
+"url": "https://simcaq.c3sl.ufpr.br/api/v1/new_pnad?dims=metro_code&filter=min_year:%222021%22,max_year:%222021%22,state:%2222%22"
+},
+{
+"arquivo": "dados_contagem_populacao/macro_sexo/sexo_2020.json",
+"url": "https://simcaq.c3sl.ufpr.br/api/v1/new_pnad?dims=gender&filter=min_year:%222020%22,max_year:%222020%22,state:%2222%22"
+},
+{
+"arquivo": "dados_contagem_populacao/macro_sexo/sexo_2021.json",
+"url": "https://simcaq.c3sl.ufpr.br/api/v1/new_pnad?dims=gender&filter=min_year:%222021%22,max_year:%222021%22,state:%2222%22"
+},
+{
+"arquivo": "dados_contagem_populacao/macro_turno_modalidade/turno_modalidade_2020.json",
+"url": "https://simcaq.c3sl.ufpr.br/api/v1/new_pnad?dims=modality_shift&filter=min_year:%222020%22,max_year:%222020%22,state:%2222%22"
+},
+{
+"arquivo": "dados_contagem_populacao/macro_turno_modalidade/turno_modalidade_2021.json",
+"url": "https://simcaq.c3sl.ufpr.br/api/v1/new_pnad?dims=modality_shift&filter=min_year:%222021%22,max_year:%222021%22,state:%2222%22"
+},
+{
+"arquivo": "dados_contagem_populacao/modalidade_ensino_e_modalidade_frequentada/modalidade_ensino_e_modalidade_frequentada_2020.json",
+"url": "https://simcaq.c3sl.ufpr.br/api/v1/new_pnad?dims=modality,attended_modality&filter=min_year:%222020%22,max_year:%222020%22,state:%2222%22"
+},
+{
+"arquivo": "dados_contagem_populacao/modalidade_ensino_e_modalidade_frequentada/modalidade_ensino_e_modalidade_frequentada_2021.json",
+"url": "https://simcaq.c3sl.ufpr.br/api/v1/new_pnad?dims=modality,attended_modality&filter=min_year:%222021%22,max_year:%222021%22,state:%2222%22"
+},
+{
+"arquivo": "dados_contagem_populacao/modalidade_ensino_e_nivel_instrucao/modalidade_ensino_e_nivel_instrucao_2020.json",
+"url": "https://simcaq.c3sl.ufpr.br/api/v1/new_pnad?dims=modality,instruction_level&filter=min_year:%222020%22,max_year:%222020%22,state:%2222%22"
+},
+{
+"arquivo": "dados_contagem_populacao/modalidade_ensino_e_nivel_instrucao/modalidade_ensino_e_nivel_instrucao_2021.json",
+"url": "https://simcaq.c3sl.ufpr.br/api/v1/new_pnad?dims=modality,instruction_level&filter=min_year:%222021%22,max_year:%222021%22,state:%2222%22"
+},
+{
+"arquivo": "dados_contagem_populacao/modalidade_ensino_e_regiao_metropolitana/modalidade_ensino_e_regiao_metropolitana_2020.json",
+"url": "https://simcaq.c3sl.ufpr.br/api/v1/new_pnad?dims=modality,metro_code&filter=min_year:%222020%22,max_year:%222020%22,state:%2222%22"
+},
+{
+"arquivo": "dados_contagem_populacao/modalidade_ensino_e_regiao_metropolitana/modalidade_ensino_e_regiao_metropolitana_2021.json",
+"url": "https://simcaq.c3sl.ufpr.br/api/v1/new_pnad?dims=modality,metro_code&filter=min_year:%222021%22,max_year:%222021%22,state:%2222%22"
+},
+{
+"arquivo": "dados_contagem_populacao/modalidade_ensino_e_sexo/modalidade_ensino_e_sexo_2020.json",
+"url": "https://simcaq.c3sl.ufpr.br/api/v1/new_pnad?dims=modality,gender&filter=min_year:%222020%22,max_year:%222020%22,state:%2222%22"
+},
+{
+"arquivo": "dados_contagem_populacao/modalidade_ensino_e_sexo/modalidade_ensino_e_sexo_2021.json",
+"url": "https://simcaq.c3sl.ufpr.br/api/v1/new_pnad?dims=modality,gender&filter=min_year:%222021%22,max_year:%222021%22,state:%2222%22"
+},
+{
+"arquivo": "dados_contagem_populacao/modalidade_ensino_e_turno_modalidade/modalidade_ensino_e_turno_modalidade_2020.json",
+"url": "https://simcaq.c3sl.ufpr.br/api/v1/new_pnad?dims=modality,modality_shift&filter=min_year:%222020%22,max_year:%222020%22,state:%2222%22"
+},
+{
+"arquivo": "dados_contagem_populacao/modalidade_ensino_e_turno_modalidade/modalidade_ensino_e_turno_modalidade_2021.json",
+"url": "https://simcaq.c3sl.ufpr.br/api/v1/new_pnad?dims=modality,modality_shift&filter=min_year:%222021%22,max_year:%222021%22,state:%2222%22"
+},
+{
+"arquivo": "dados_contagem_populacao/modalidade_frequentada_e_regiao_metropolitana/modalidade_frequentada_e_regiao_metropolitana_2020.json",
+"url": "https://simcaq.c3sl.ufpr.br/api/v1/new_pnad?dims=attended_modality,metro_code&filter=min_year:%222020%22,max_year:%222020%22,state:%2222%22"
+},
+{
+"arquivo": "dados_contagem_populacao/modalidade_frequentada_e_regiao_metropolitana/modalidade_frequentada_e_regiao_metropolitana_2021.json",
+"url": "https://simcaq.c3sl.ufpr.br/api/v1/new_pnad?dims=attended_modality,metro_code&filter=min_year:%222021%22,max_year:%222021%22,state:%2222%22"
+},
+{
+"arquivo": "dados_contagem_populacao/modalidade_frequentada_e_sexo/modalidade_frequentada_e_sexo_2020.json",
+"url": "https://simcaq.c3sl.ufpr.br/api/v1/new_pnad?dims=attended_modality,gender&filter=min_year:%222020%22,max_year:%222020%22,state:%2222%22"
+},
+{
+"arquivo": "dados_contagem_populacao/modalidade_frequentada_e_sexo/modalidade_frequentada_e_sexo_2021.json",
+"url": "https://simcaq.c3sl.ufpr.br/api/v1/new_pnad?dims=attended_modality,gender&filter=min_year:%222021%22,max_year:%222021%22,state:%2222%22"
+},
+{
+"arquivo": "dados_contagem_populacao/modalidade_frequentada_e_turno_modalidade/modalidade_frequentada_e_turno_modalidade_2020.json",
+"url": "https://simcaq.c3sl.ufpr.br/api/v1/new_pnad?dims=attended_modality,modality_shift&filter=min_year:%222020%22,max_year:%222020%22,state:%2222%22"
+},
+{
+"arquivo": "dados_contagem_populacao/modalidade_frequentada_e_turno_modalidade/modalidade_frequentada_e_turno_modalidade_2021.json",
+"url": "https://simcaq.c3sl.ufpr.br/api/v1/new_pnad?dims=attended_modality,modality_shift&filter=min_year:%222021%22,max_year:%222021%22,state:%2222%22"
+},
+{
+"arquivo": "dados_contagem_populacao/nivel_instrucao_e_modalidade_frequentada/nivel_instrucao_e_modalidade_frequentada_2020.json",
+"url": "https://simcaq.c3sl.ufpr.br/api/v1/new_pnad?dims=instruction_level,attended_modality&filter=min_year:%222020%22,max_year:%222020%22,state:%2222%22"
+},
+{
+"arquivo": "dados_contagem_populacao/nivel_instrucao_e_modalidade_frequentada/nivel_instrucao_e_modalidade_frequentada_2021.json",
+"url": "https://simcaq.c3sl.ufpr.br/api/v1/new_pnad?dims=instruction_level,attended_modality&filter=min_year:%222021%22,max_year:%222021%22,state:%2222%22"
+},
+{
+"arquivo": "dados_contagem_populacao/nivel_instrucao_e_regiao_metropolitana/nivel_instrucao_e_regiao_metropolitana_2020.json",
+"url": "https://simcaq.c3sl.ufpr.br/api/v1/new_pnad?dims=instruction_level,metro_code&filter=min_year:%222020%22,max_year:%222020%22,state:%2222%22"
+},
+{
+"arquivo": "dados_contagem_populacao/nivel_instrucao_e_regiao_metropolitana/nivel_instrucao_e_regiao_metropolitana_2021.json",
+"url": "https://simcaq.c3sl.ufpr.br/api/v1/new_pnad?dims=instruction_level,metro_code&filter=min_year:%222021%22,max_year:%222021%22,state:%2222%22"
+},
+{
+"arquivo": "dados_contagem_populacao/nivel_instrucao_e_sexo/nivel_instrucao_e_sexo_2020.json",
+"url": "https://simcaq.c3sl.ufpr.br/api/v1/new_pnad?dims=instruction_level,gender&filter=min_year:%222020%22,max_year:%222020%22,state:%2222%22"
+},
+{
+"arquivo": "dados_contagem_populacao/nivel_instrucao_e_sexo/nivel_instrucao_e_sexo_2021.json",
+"url": "https://simcaq.c3sl.ufpr.br/api/v1/new_pnad?dims=instruction_level,gender&filter=min_year:%222021%22,max_year:%222021%22,state:%2222%22"
+},
+{
+"arquivo": "dados_contagem_populacao/nivel_instrucao_e_turno_modalidade/nivel_instrucao_e_turno_modalidade_2020.json",
+"url": "https://simcaq.c3sl.ufpr.br/api/v1/new_pnad?dims=instruction_level,modality_shift&filter=min_year:%222020%22,max_year:%222020%22,state:%2222%22"
+},
+{
+"arquivo": "dados_contagem_populacao/nivel_instrucao_e_turno_modalidade/nivel_instrucao_e_turno_modalidade_2021.json",
+"url": "https://simcaq.c3sl.ufpr.br/api/v1/new_pnad?dims=instruction_level,modality_shift&filter=min_year:%222021%22,max_year:%222021%22,state:%2222%22"
+},
+{
+"arquivo": "dados_contagem_populacao/regiao_metropolitana_e_sexo/regiao_metropolitana_e_sexo_2020.json",
+"url": "https://simcaq.c3sl.ufpr.br/api/v1/new_pnad?dims=metro_code,gender&filter=min_year:%222020%22,max_year:%222020%22,state:%2222%22"
+},
+{
+"arquivo": "dados_contagem_populacao/regiao_metropolitana_e_sexo/regiao_metropolitana_e_sexo_2021.json",
+"url": "https://simcaq.c3sl.ufpr.br/api/v1/new_pnad?dims=metro_code,gender&filter=min_year:%222021%22,max_year:%222021%22,state:%2222%22"
+},
+{
+"arquivo": "dados_contagem_populacao/regiao_metropolitana_e_turno_modalidade/regiao_metropolitana_e_turno_modalidade_2020.json",
+"url": "https://simcaq.c3sl.ufpr.br/api/v1/new_pnad?dims=metro_code,modality_shift&filter=min_year:%222020%22,max_year:%222020%22,state:%2222%22"
+},
+{
+"arquivo": "dados_contagem_populacao/regiao_metropolitana_e_turno_modalidade/regiao_metropolitana_e_turno_modalidade_2021.json",
+"url": "https://simcaq.c3sl.ufpr.br/api/v1/new_pnad?dims=metro_code,modality_shift&filter=min_year:%222021%22,max_year:%222021%22,state:%2222%22"
+},
+{
+"arquivo": "dados_contagem_populacao/sexo_e_turno_modalidade/sexo_e_turno_modalidade_2020.json",
+"url": "https://simcaq.c3sl.ufpr.br/api/v1/new_pnad?dims=gender,modality_shift&filter=min_year:%222020%22,max_year:%222020%22,state:%2222%22"
+},
+{
+"arquivo": "dados_contagem_populacao/sexo_e_turno_modalidade/sexo_e_turno_modalidade_2021.json",
+"url": "https://simcaq.c3sl.ufpr.br/api/v1/new_pnad?dims=gender,modality_shift&filter=min_year:%222021%22,max_year:%222021%22,state:%2222%22"
+},
+{
+"arquivo": "dados_fora_escola_2007_2015/area_localidade_e_faixa_etaria/area_localidade_e_faixa_etaria_2010.json",
+"url": "https://simcaq.c3sl.ufpr.br/api/v1/out_of_school?dims=location,full_age_range&filter=min_year:%222010%22,max_year:%222010%22,state:%2222%22"
+},
+{
+"arquivo": "dados_fora_escola_2007_2015/area_localidade_e_raca_cor/area_localidade_e_raca_cor_2010.json",
+"url": "https://simcaq.c3sl.ufpr.br/api/v1/out_of_school?dims=location,ethnic_group&filter=min_year:%222010%22,max_year:%222010%22,state:%2222%22"
+},
+{
+"arquivo": "dados_fora_escola_2007_2015/area_localidade_e_rendimento_percentil/area_localidade_e_rendimento_percentil_2010.json",
+"url": "https://simcaq.c3sl.ufpr.br/api/v1/out_of_school?dims=location,extremes_household_income&filter=min_year:%222010%22,max_year:%222010%22,state:%2222%22"
+},
+{
+"arquivo": "dados_fora_escola_2007_2015/area_localidade_e_rendimento_quintil/area_localidade_e_rendimento_quintil_2010.json",
+"url": "https://simcaq.c3sl.ufpr.br/api/v1/out_of_school?dims=location,fifth_household_income&filter=min_year:%222010%22,max_year:%222010%22,state:%2222%22"
+},
+{
+"arquivo": "dados_fora_escola_2007_2015/area_localidade_e_sexo/area_localidade_e_sexo_2010.json",
+"url": "https://simcaq.c3sl.ufpr.br/api/v1/out_of_school?dims=location,gender&filter=min_year:%222010%22,max_year:%222010%22,state:%2222%22"
+},
+{
+"arquivo": "dados_fora_escola_2007_2015/faixa_etaria_e_raca_cor/faixa_etaria_e_raca_cor_2010.json",
+"url": "https://simcaq.c3sl.ufpr.br/api/v1/out_of_school?dims=full_age_range,ethnic_group&filter=min_year:%222010%22,max_year:%222010%22,state:%2222%22"
+},
+{
+"arquivo": "dados_fora_escola_2007_2015/faixa_etaria_e_rendimento_percentil/faixa_etaria_e_rendimento_percentil_2010.json",
+"url": "https://simcaq.c3sl.ufpr.br/api/v1/out_of_school?dims=full_age_range,extremes_household_income&filter=min_year:%222010%22,max_year:%222010%22,state:%2222%22"
+},
+{
+"arquivo": "dados_fora_escola_2007_2015/faixa_etaria_e_rendimento_quintil/faixa_etaria_e_rendimento_quintil_2010.json",
+"url": "https://simcaq.c3sl.ufpr.br/api/v1/out_of_school?dims=full_age_range,fifth_household_income&filter=min_year:%222010%22,max_year:%222010%22,state:%2222%22"
+},
+{
+"arquivo": "dados_fora_escola_2007_2015/faixa_etaria_e_sexo/faixa_etaria_e_sexo_2010.json",
+"url": "https://simcaq.c3sl.ufpr.br/api/v1/out_of_school?dims=full_age_range,gender&filter=min_year:%222010%22,max_year:%222010%22,state:%2222%22"
+},
+{
+"arquivo": "dados_fora_escola_2007_2015/macro_area_localidade/area_localidade_2010.json",
+"url": "https://simcaq.c3sl.ufpr.br/api/v1/out_of_school?dims=location&filter=min_year:%222010%22,max_year:%222010%22,state:%2222%22"
+},
+{
+"arquivo": "dados_fora_escola_2007_2015/macro_faixa_etaria/faixa_etaria_2010.json",
+"url": "https://simcaq.c3sl.ufpr.br/api/v1/out_of_school?dims=full_age_range&filter=min_year:%222010%22,max_year:%222010%22,state:%2222%22"
+},
+{
+"arquivo": "dados_fora_escola_2007_2015/macro_raca_cor/raca_cor_2010.json",
+"url": "https://simcaq.c3sl.ufpr.br/api/v1/out_of_school?dims=ethnic_group&filter=min_year:%222010%22,max_year:%222010%22,state:%2222%22"
+},
+{
+"arquivo": "dados_fora_escola_2007_2015/macro_rendimento_percentil/rendimento_percentil_2010.json",
+"url": "https://simcaq.c3sl.ufpr.br/api/v1/out_of_school?dims=extremes_household_income&filter=min_year:%222010%22,max_year:%222010%22,state:%2222%22"
+},
+{
+"arquivo": "dados_fora_escola_2007_2015/macro_rendimento_quintil/rendimento_quintil_2010.json",
+"url": "https://simcaq.c3sl.ufpr.br/api/v1/out_of_school?dims=fifth_household_income&filter=min_year:%222010%22,max_year:%222010%22,state:%2222%22"
+},
+{
+"arquivo": "dados_fora_escola_2007_2015/macro_sexo/sexo_2010.json",
+"url": "https://simcaq.c3sl.ufpr.br/api/v1/out_of_school?dims=gender&filter=min_year:%222010%22,max_year:%222010%22,state:%2222%22"
+},
+{
+"arquivo": "dados_fora_escola_2007_2015/raca_cor_e_sexo/raca_cor_e_sexo_2010.json",
+"url": "https://simcaq.c3sl.ufpr.br/api/v1/out_of_school?dims=ethnic_group,gender&filter=min_year:%222010%22,max_year:%222010%22,state:%2222%22"
+},
+{
+"arquivo": "dados_fora_escola_2007_2015/rendimento_percentil_e_raca_cor/rendimento_percentil_e_raca_cor_2010.json",
+"url": "https://simcaq.c3sl.ufpr.br/api/v1/out_of_school?dims=extremes_household_income,ethnic_group&filter=min_year:%222010%22,max_year:%222010%22,state:%2222%22"
+},
+{
+"arquivo": "dados_fora_escola_2007_2015/rendimento_percentil_e_rendimento_quintil/rendimento_percentil_e_rendimento_quintil_2010.json",
+"url": "https://simcaq.c3sl.ufpr.br/api/v1/out_of_school?dims=extremes_household_income,fifth_household_income&filter=min_year:%222010%22,max_year:%222010%22,state:%2222%22"
+},
+{
+"arquivo": "dados_fora_escola_2007_2015/rendimento_percentil_e_sexo/rendimento_percentil_e_sexo_2010.json",
+"url": "https://simcaq.c3sl.ufpr.br/api/v1/out_of_school?dims=extremes_household_income,gender&filter=min_year:%222010%22,max_year:%222010%22,state:%2222%22"
+},
+{
+"arquivo": "dados_fora_escola_2007_2015/rendimento_quintil_e_raca_cor/rendimento_quintil_e_raca_cor_2010.json",
+"url": "https://simcaq.c3sl.ufpr.br/api/v1/out_of_school?dims=fifth_household_income,ethnic_group&filter=min_year:%222010%22,max_year:%222010%22,state:%2222%22"
+},
+{
+"arquivo": "dados_fora_escola_2007_2015/rendimento_quintil_e_sexo/rendimento_quintil_e_sexo_2010.json",
+"url": "https://simcaq.c3sl.ufpr.br/api/v1/out_of_school?dims=fifth_household_income,gender&filter=min_year:%222010%22,max_year:%222010%22,state:%2222%22"
+},
+{
+"arquivo": "dados_matricula_bruta_etapa_fixa_2007_2025/etapa_educacao_e_area_localidade/etapa_educacao_e_area_localidade_2010.json",
+"url": "https://simcaq.c3sl.ufpr.br/api/v1/gloss_enrollment_ratio?dims=education_level_short,location&filter=min_year:%222010%22,max_year:%222010%22,state:%2222%22"
+},
+{
+"arquivo": "dados_matricula_bruta_etapa_fixa_2007_2025/etapa_educacao_e_area_localidade/etapa_educacao_e_area_localidade_2016.json",
+"url": "https://simcaq.c3sl.ufpr.br/api/v1/gloss_enrollment_ratio?dims=education_level_short,location&filter=min_year:%222016%22,max_year:%222016%22,state:%2222%22"
+},
+{
+"arquivo": "dados_matricula_bruta_etapa_fixa_2007_2025/etapa_educacao_e_area_localidade/etapa_educacao_e_area_localidade_2017.json",
+"url": "https://simcaq.c3sl.ufpr.br/api/v1/gloss_enrollment_ratio?dims=education_level_short,location&filter=min_year:%222017%22,max_year:%222017%22,state:%2222%22"
+},
+{
+"arquivo": "dados_matricula_bruta_etapa_fixa_2007_2025/etapa_educacao_e_area_localidade/etapa_educacao_e_area_localidade_2018.json",
+"url": "https://simcaq.c3sl.ufpr.br/api/v1/gloss_enrollment_ratio?dims=education_level_short,location&filter=min_year:%222018%22,max_year:%222018%22,state:%2222%22"
+},
+{
+"arquivo": "dados_matricula_bruta_etapa_fixa_2007_2025/etapa_educacao_e_area_localidade/etapa_educacao_e_area_localidade_2019.json",
+"url": "https://simcaq.c3sl.ufpr.br/api/v1/gloss_enrollment_ratio?dims=education_level_short,location&filter=min_year:%222019%22,max_year:%222019%22,state:%2222%22"
+},
+{
+"arquivo": "dados_matricula_bruta_etapa_fixa_2007_2025/etapa_educacao_e_area_localidade/etapa_educacao_e_area_localidade_2022.json",
+"url": "https://simcaq.c3sl.ufpr.br/api/v1/gloss_enrollment_ratio?dims=education_level_short,location&filter=min_year:%222022%22,max_year:%222022%22,state:%2222%22"
+},
+{
+"arquivo": "dados_matricula_bruta_etapa_fixa_2007_2025/etapa_educacao_e_area_localidade/etapa_educacao_e_area_localidade_2023.json",
+"url": "https://simcaq.c3sl.ufpr.br/api/v1/gloss_enrollment_ratio?dims=education_level_short,location&filter=min_year:%222023%22,max_year:%222023%22,state:%2222%22"
+},
+{
+"arquivo": "dados_matricula_bruta_etapa_fixa_2007_2025/etapa_educacao_e_area_localidade/etapa_educacao_e_area_localidade_2024.json",
+"url": "https://simcaq.c3sl.ufpr.br/api/v1/gloss_enrollment_ratio?dims=education_level_short,location&filter=min_year:%222024%22,max_year:%222024%22,state:%2222%22"
+},
+{
+"arquivo": "dados_matricula_bruta_etapa_fixa_2007_2025/etapa_educacao_e_area_localidade/etapa_educacao_e_area_localidade_2025.json",
+"url": "https://simcaq.c3sl.ufpr.br/api/v1/gloss_enrollment_ratio?dims=education_level_short,location&filter=min_year:%222025%22,max_year:%222025%22,state:%2222%22"
+},
+{
+"arquivo": "dados_matricula_bruta_etapa_fixa_2007_2025/etapa_educacao_e_sexo/etapa_educacao_e_sexo_2010.json",
+"url": "https://simcaq.c3sl.ufpr.br/api/v1/gloss_enrollment_ratio?dims=education_level_short,gender&filter=min_year:%222010%22,max_year:%222010%22,state:%2222%22"
+},
+{
+"arquivo": "dados_matricula_bruta_etapa_fixa_2007_2025/etapa_educacao_e_sexo/etapa_educacao_e_sexo_2016.json",
+"url": "https://simcaq.c3sl.ufpr.br/api/v1/gloss_enrollment_ratio?dims=education_level_short,gender&filter=min_year:%222016%22,max_year:%222016%22,state:%2222%22"
+},
+{
+"arquivo": "dados_matricula_bruta_etapa_fixa_2007_2025/etapa_educacao_e_sexo/etapa_educacao_e_sexo_2017.json",
+"url": "https://simcaq.c3sl.ufpr.br/api/v1/gloss_enrollment_ratio?dims=education_level_short,gender&filter=min_year:%222017%22,max_year:%222017%22,state:%2222%22"
+},
+{
+"arquivo": "dados_matricula_bruta_etapa_fixa_2007_2025/etapa_educacao_e_sexo/etapa_educacao_e_sexo_2018.json",
+"url": "https://simcaq.c3sl.ufpr.br/api/v1/gloss_enrollment_ratio?dims=education_level_short,gender&filter=min_year:%222018%22,max_year:%222018%22,state:%2222%22"
+},
+{
+"arquivo": "dados_matricula_bruta_etapa_fixa_2007_2025/etapa_educacao_e_sexo/etapa_educacao_e_sexo_2019.json",
+"url": "https://simcaq.c3sl.ufpr.br/api/v1/gloss_enrollment_ratio?dims=education_level_short,gender&filter=min_year:%222019%22,max_year:%222019%22,state:%2222%22"
+},
+{
+"arquivo": "dados_matricula_bruta_etapa_fixa_2007_2025/etapa_educacao_e_sexo/etapa_educacao_e_sexo_2022.json",
+"url": "https://simcaq.c3sl.ufpr.br/api/v1/gloss_enrollment_ratio?dims=education_level_short,gender&filter=min_year:%222022%22,max_year:%222022%22,state:%2222%22"
+},
+{
+"arquivo": "dados_matricula_bruta_etapa_fixa_2007_2025/etapa_educacao_e_sexo/etapa_educacao_e_sexo_2023.json",
+"url": "https://simcaq.c3sl.ufpr.br/api/v1/gloss_enrollment_ratio?dims=education_level_short,gender&filter=min_year:%222023%22,max_year:%222023%22,state:%2222%22"
+},
+{
+"arquivo": "dados_matricula_bruta_etapa_fixa_2007_2025/etapa_educacao_e_sexo/etapa_educacao_e_sexo_2024.json",
+"url": "https://simcaq.c3sl.ufpr.br/api/v1/gloss_enrollment_ratio?dims=education_level_short,gender&filter=min_year:%222024%22,max_year:%222024%22,state:%2222%22"
+},
+{
+"arquivo": "dados_matricula_bruta_etapa_fixa_2007_2025/etapa_educacao_e_sexo/etapa_educacao_e_sexo_2025.json",
+"url": "https://simcaq.c3sl.ufpr.br/api/v1/gloss_enrollment_ratio?dims=education_level_short,gender&filter=min_year:%222025%22,max_year:%222025%22,state:%2222%22"
+},
+{
+"arquivo": "dados_matricula_liquida_2007_2015/etapa_educacao_area_e_sexo/etapa_educacao_area_e_sexo_2010.json",
+"url": "https://simcaq.c3sl.ufpr.br/api/v1/liquid_enrollment_ratio?dims=education_level_short,location,gender&filter=min_year:%222010%22,max_year:%222010%22,state:%2222%22"
+},
+{
+"arquivo": "dados_matricula_liquida_2007_2015/etapa_educacao_e_area_localidade/etapa_educacao_e_area_localidade_2010.json",
+"url": "https://simcaq.c3sl.ufpr.br/api/v1/liquid_enrollment_ratio?dims=education_level_short,location&filter=min_year:%222010%22,max_year:%222010%22,state:%2222%22"
+},
+{
+"arquivo": "dados_matricula_liquida_2007_2015/etapa_educacao_e_sexo/etapa_educacao_e_sexo_2010.json",
+"url": "https://simcaq.c3sl.ufpr.br/api/v1/liquid_enrollment_ratio?dims=education_level_short,gender&filter=min_year:%222010%22,max_year:%222010%22,state:%2222%22"
+},
+{
+"arquivo": "dados_matricula_liquida_2007_2015/macro_etapa_educacao/etapa_educacao_2010.json",
+"url": "https://simcaq.c3sl.ufpr.br/api/v1/liquid_enrollment_ratio?dims=education_level_short&filter=min_year:%222010%22,max_year:%222010%22,state:%2222%22"
+},
+{
+"arquivo": "dados_populacao_fora_escola/faixa_etaria_fora_escola_e_area_localidade/faixa_etaria_fora_escola_e_area_localidade_2020.json",
+"url": "https://simcaq.c3sl.ufpr.br/api/v1/pop_out_school?dims=age_range_pop_school,location&filter=min_year:%222020%22,max_year:%222020%22,state:%2222%22"
+},
+{
+"arquivo": "dados_populacao_fora_escola/faixa_etaria_fora_escola_e_area_localidade/faixa_etaria_fora_escola_e_area_localidade_2021.json",
+"url": "https://simcaq.c3sl.ufpr.br/api/v1/pop_out_school?dims=age_range_pop_school,location&filter=min_year:%222021%22,max_year:%222021%22,state:%2222%22"
+},
+{
+"arquivo": "dados_populacao_fora_escola/faixa_etaria_fora_escola_e_bolsa_familia/faixa_etaria_fora_escola_e_bolsa_familia_2020.json",
+"url": "https://simcaq.c3sl.ufpr.br/api/v1/pop_out_school?dims=age_range_pop_school,bolsa_familia&filter=min_year:%222020%22,max_year:%222020%22,state:%2222%22"
+},
+{
+"arquivo": "dados_populacao_fora_escola/faixa_etaria_fora_escola_e_bolsa_familia/faixa_etaria_fora_escola_e_bolsa_familia_2021.json",
+"url": "https://simcaq.c3sl.ufpr.br/api/v1/pop_out_school?dims=age_range_pop_school,bolsa_familia&filter=min_year:%222021%22,max_year:%222021%22,state:%2222%22"
+},
+{
+"arquivo": "dados_populacao_fora_escola/faixa_etaria_fora_escola_e_capital/faixa_etaria_fora_escola_e_capital_2020.json",
+"url": "https://simcaq.c3sl.ufpr.br/api/v1/pop_out_school?dims=age_range_pop_school,cap_code&filter=min_year:%222020%22,max_year:%222020%22,state:%2222%22"
+},
+{
+"arquivo": "dados_populacao_fora_escola/faixa_etaria_fora_escola_e_capital/faixa_etaria_fora_escola_e_capital_2021.json",
+"url": "https://simcaq.c3sl.ufpr.br/api/v1/pop_out_school?dims=age_range_pop_school,cap_code&filter=min_year:%222021%22,max_year:%222021%22,state:%2222%22"
+},
+{
+"arquivo": "dados_populacao_fora_escola/faixa_etaria_fora_escola_e_cor_raca/faixa_etaria_fora_escola_e_cor_raca_2020.json",
+"url": "https://simcaq.c3sl.ufpr.br/api/v1/pop_out_school?dims=age_range_pop_school,new_pnad_ethnic_group&filter=min_year:%222020%22,max_year:%222020%22,state:%2222%22"
+},
+{
+"arquivo": "dados_populacao_fora_escola/faixa_etaria_fora_escola_e_cor_raca/faixa_etaria_fora_escola_e_cor_raca_2021.json",
+"url": "https://simcaq.c3sl.ufpr.br/api/v1/pop_out_school?dims=age_range_pop_school,new_pnad_ethnic_group&filter=min_year:%222021%22,max_year:%222021%22,state:%2222%22"
+},
+{
+"arquivo": "dados_populacao_fora_escola/faixa_etaria_fora_escola_e_faixa_renda/faixa_etaria_fora_escola_e_faixa_renda_2020.json",
+"url": "https://simcaq.c3sl.ufpr.br/api/v1/pop_out_school?dims=age_range_pop_school,income_range&filter=min_year:%222020%22,max_year:%222020%22,state:%2222%22"
+},
+{
+"arquivo": "dados_populacao_fora_escola/faixa_etaria_fora_escola_e_faixa_renda/faixa_etaria_fora_escola_e_faixa_renda_2021.json",
+"url": "https://simcaq.c3sl.ufpr.br/api/v1/pop_out_school?dims=age_range_pop_school,income_range&filter=min_year:%222021%22,max_year:%222021%22,state:%2222%22"
+},
+{
+"arquivo": "dados_populacao_fora_escola/faixa_etaria_fora_escola_e_regiao_metropolitana/faixa_etaria_fora_escola_e_regiao_metropolitana_2020.json",
+"url": "https://simcaq.c3sl.ufpr.br/api/v1/pop_out_school?dims=age_range_pop_school,metro_code&filter=min_year:%222020%22,max_year:%222020%22,state:%2222%22"
+},
+{
+"arquivo": "dados_populacao_fora_escola/faixa_etaria_fora_escola_e_regiao_metropolitana/faixa_etaria_fora_escola_e_regiao_metropolitana_2021.json",
+"url": "https://simcaq.c3sl.ufpr.br/api/v1/pop_out_school?dims=age_range_pop_school,metro_code&filter=min_year:%222021%22,max_year:%222021%22,state:%2222%22"
+},
+{
+"arquivo": "dados_populacao_fora_escola/faixa_etaria_fora_escola_e_sexo/faixa_etaria_fora_escola_e_sexo_2020.json",
+"url": "https://simcaq.c3sl.ufpr.br/api/v1/pop_out_school?dims=age_range_pop_school,gender&filter=min_year:%222020%22,max_year:%222020%22,state:%2222%22"
+},
+{
+"arquivo": "dados_populacao_fora_escola/faixa_etaria_fora_escola_e_sexo/faixa_etaria_fora_escola_e_sexo_2021.json",
+"url": "https://simcaq.c3sl.ufpr.br/api/v1/pop_out_school?dims=age_range_pop_school,gender&filter=min_year:%222021%22,max_year:%222021%22,state:%2222%22"
+},
+{
+"arquivo": "dados_taxa_atendimento_2004_2015/faixa_etaria_e_area_localidade/faixa_etaria_e_area_localidade_2010.json",
+"url": "https://simcaq.c3sl.ufpr.br/api/v1/rate_school?dims=age_range,location&filter=min_year:%222010%22,max_year:%222010%22,state:%2222%22"
+},
+{
+"arquivo": "dados_taxa_atendimento_2004_2015/faixa_etaria_e_raca_cor/faixa_etaria_e_raca_cor_2010.json",
+"url": "https://simcaq.c3sl.ufpr.br/api/v1/rate_school?dims=age_range,ethnic_group_pnad&filter=min_year:%222010%22,max_year:%222010%22,state:%2222%22"
+},
+{
+"arquivo": "dados_taxa_atendimento_2004_2015/faixa_etaria_e_sexo/faixa_etaria_e_sexo_2010.json",
+"url": "https://simcaq.c3sl.ufpr.br/api/v1/rate_school?dims=age_range,gender&filter=min_year:%222010%22,max_year:%222010%22,state:%2222%22"
+},
+{
+"arquivo": "dados_taxa_atendimento_2019_2024/faixa_etaria_e_bolsa_familia/faixa_etaria_e_bolsa_familia_2020.json",
+"url": "https://simcaq.c3sl.ufpr.br/api/v1/rate_school_new?dims=age_range,bolsa_familia&filter=min_year:%222020%22,max_year:%222020%22,state:%2222%22"
+},
+{
+"arquivo": "dados_taxa_atendimento_2019_2024/faixa_etaria_e_bolsa_familia/faixa_etaria_e_bolsa_familia_2021.json",
+"url": "https://simcaq.c3sl.ufpr.br/api/v1/rate_school_new?dims=age_range,bolsa_familia&filter=min_year:%222021%22,max_year:%222021%22,state:%2222%22"
+},
+{
+"arquivo": "dados_taxa_atendimento_2019_2024/faixa_etaria_e_capital/faixa_etaria_e_capital_2020.json",
+"url": "https://simcaq.c3sl.ufpr.br/api/v1/rate_school_new?dims=age_range,cap_code&filter=min_year:%222020%22,max_year:%222020%22,state:%2222%22"
+},
+{
+"arquivo": "dados_taxa_atendimento_2019_2024/faixa_etaria_e_capital/faixa_etaria_e_capital_2021.json",
+"url": "https://simcaq.c3sl.ufpr.br/api/v1/rate_school_new?dims=age_range,cap_code&filter=min_year:%222021%22,max_year:%222021%22,state:%2222%22"
+},
+{
+"arquivo": "dados_taxa_atendimento_2019_2024/faixa_etaria_e_cor_raca/faixa_etaria_e_cor_raca_2020.json",
+"url": "https://simcaq.c3sl.ufpr.br/api/v1/rate_school_new?dims=age_range,new_pnad_ethnic_group&filter=min_year:%222020%22,max_year:%222020%22,state:%2222%22"
+},
+{
+"arquivo": "dados_taxa_atendimento_2019_2024/faixa_etaria_e_cor_raca/faixa_etaria_e_cor_raca_2021.json",
+"url": "https://simcaq.c3sl.ufpr.br/api/v1/rate_school_new?dims=age_range,new_pnad_ethnic_group&filter=min_year:%222021%22,max_year:%222021%22,state:%2222%22"
+},
+{
+"arquivo": "dados_taxa_atendimento_2019_2024/faixa_etaria_e_faixa_renda/faixa_etaria_e_faixa_renda_2020.json",
+"url": "https://simcaq.c3sl.ufpr.br/api/v1/rate_school_new?dims=age_range,income_range&filter=min_year:%222020%22,max_year:%222020%22,state:%2222%22"
+},
+{
+"arquivo": "dados_taxa_atendimento_2019_2024/faixa_etaria_e_faixa_renda/faixa_etaria_e_faixa_renda_2021.json",
+"url": "https://simcaq.c3sl.ufpr.br/api/v1/rate_school_new?dims=age_range,income_range&filter=min_year:%222021%22,max_year:%222021%22,state:%2222%22"
+},
+{
+"arquivo": "dados_taxa_atendimento_2019_2024/faixa_etaria_e_regiao_metropolitana/faixa_etaria_e_regiao_metropolitana_2020.json",
+"url": "https://simcaq.c3sl.ufpr.br/api/v1/rate_school_new?dims=age_range,metro_code&filter=min_year:%222020%22,max_year:%222020%22,state:%2222%22"
+},
+{
+"arquivo": "dados_taxa_atendimento_2019_2024/faixa_etaria_e_regiao_metropolitana/faixa_etaria_e_regiao_metropolitana_2021.json",
+"url": "https://simcaq.c3sl.ufpr.br/api/v1/rate_school_new?dims=age_range,metro_code&filter=min_year:%222021%22,max_year:%222021%22,state:%2222%22"
+},
+{
+"arquivo": "dados_taxa_atendimento_2019_2024/faixa_etaria_e_sexo/faixa_etaria_e_sexo_2020.json",
+"url": "https://simcaq.c3sl.ufpr.br/api/v1/rate_school_new?dims=age_range,gender&filter=min_year:%222020%22,max_year:%222020%22,state:%2222%22"
+},
+{
+"arquivo": "dados_taxa_atendimento_2019_2024/faixa_etaria_e_sexo/faixa_etaria_e_sexo_2021.json",
+"url": "https://simcaq.c3sl.ufpr.br/api/v1/rate_school_new?dims=age_range,gender&filter=min_year:%222021%22,max_year:%222021%22,state:%2222%22"
+}
+]
+}

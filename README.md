@@ -250,11 +250,65 @@ Os demais 7 indicadores não têm nenhum vazio. As tabelas completas estão em
 [`resultados/indicadores/levantamento.md`](resultados/indicadores/levantamento.md), e a lista dos 672 arquivos em
 `plano/vazios_indicadores_macros_e_micros.csv`.
 
-### Reexecução
+### Como foi a extração, e por que o vazio veio da API
 
-Nenhum dos 2.594 arquivos deste conjunto tem `meta`: todos trazem só `{"result": [...]}`. Sem a URL gravada no arquivo,
-**não há chamada registrada para refazer**, e nenhuma URL é montada (mesmo critério dos conjuntos de docentes da
-segunda etapa). Os 672 vazios ficam listados.
+Os dados foram extraídos em junho de 2026, com um script por indicador (`extrator_*.py`). Para cada combinação e cada
+ano, o script faz uma chamada à API. Todos seguem esta lógica:
+
+```python
+response = requests.get(url, timeout=15)
+if response.status_code == 200:
+    dados = response.json()
+    if not dados:
+        ...  # registra AVISO e não grava
+    else:
+        ...  # grava o arquivo e registra SUCESSO
+else:
+    ...  # registra ERRO e não grava
+```
+
+| O que acontece na chamada | Grava arquivo? |
+|---|---|
+| HTTP 200 com dados | sim |
+| HTTP 200 com `{"result": []}` | **sim, é o arquivo vazio** |
+| Erro da API (HTTP 4xx ou 5xx) | não |
+| Tempo esgotado ou falha de conexão | não |
+
+Por essa lógica, um erro de extração deixaria o arquivo **faltando**, e não vazio. O arquivo vazio só existe se a API
+respondeu HTTP 200 com a lista vazia. Ele foi gravado como `SUCESSO` porque `{"result": []}` não é um objeto vazio
+para o Python: o `if not dados` não percebe a lista vazia dentro dele.
+
+O que confirma isso nos dados e nos logs:
+
+1. **Os erros reais não geraram arquivo.** Os logs trazem 3 chamadas com `HTTP 500`, todas da taxa de conclusão
+   superior (`cap_code,income_range`, em 2019, 2022 e 2023). Nenhuma das três tem arquivo: a pasta está vazia.
+2. **Os logs mostram a gravação.** 418 dos 672 vazios aparecem como `SUCESSO` no log do seu indicador. Para os outros
+   254 (`dados_contagem_populacao` e `dados_populacao_fora_escola`), o log não foi guardado.
+3. **O vazio pega o ano inteiro.** Nenhum indicador tem um ano com parte dos arquivos vazia e parte com dado.
+
+Limites: isso mostra que a API respondeu vazio **na época da extração**, supondo que os scripts guardados são os mesmos
+que rodaram. Não explica **por que** a API não tem o dado. Para saber o que ela responde hoje, existe a repescagem.
+
+### Repescagem
+
+Os arquivos não guardam a URL da chamada. As URLs da repescagem vêm dos **scripts que fizeram a extração**: a lógica
+deles foi executada sem internet, só para anotar a chamada de cada arquivo. Nos 8 indicadores com vazio, os 2.173
+arquivos corresponderam um a um às 2.173 chamadas dos scripts, sem sobra dos dois lados.
+
+As 672 chamadas estão em [`plano/plano_vazios_indicadores.json`](plano/plano_vazios_indicadores.json).
+
+| A API responde hoje | Status | O que acontece |
+|---|---|---|
+| 200 com dados | `RECUPERADO` | salvo na mesma organização do conjunto |
+| 200 com `[]` | `CONTINUA_VAZIO` | não grava; a API confirma que não há dado |
+| erro, mesmo após até 4 tentativas | `ERRO_*` | não grava; o código vai para o log |
+| 25 falhas seguidas no mesmo endpoint | `NAO_EXECUTADO` | pula o resto desse endpoint e continua os outros |
+
+**Para rodar:** Actions → **Repescagem (indicadores)** → Run workflow. São 672 chamadas a 2 por segundo, cerca de
+6 minutos se a API responder normalmente. O resultado sai no artefato `indicadores-resultado`. O job fica **vermelho**
+se algum arquivo terminar com erro ou sem executar; o artefato sai mesmo assim, com a lista em `pendentes.csv`.
+
+**Situação:** pronta para rodar, ainda não executada.
 
 ## Arquivos
 
@@ -272,3 +326,6 @@ segunda etapa). Os 672 vazios ficam listados.
 - `.github/workflows/refazer_vazios_superior.yml` — segunda etapa: o workflow da reexecução
 - `plano/vazios_indicadores_macros_e_micros.csv` — terceira etapa: os 672 vazios dos indicadores (sem `meta`)
 - `resultados/indicadores/levantamento.md` — terceira etapa: o levantamento completo, por indicador e por ano
+- `refazer_indicadores.py` — terceira etapa: a repescagem dos indicadores
+- `plano/plano_vazios_indicadores.json` — terceira etapa: as 672 chamadas, com a URL de cada arquivo
+- `.github/workflows/refazer_indicadores.yml` — terceira etapa: o workflow da repescagem

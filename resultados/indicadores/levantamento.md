@@ -40,4 +40,4 @@ Um *grupo* é o mesmo município × ano (× escola, em `docentes_por_escola`; ×
 | % vazio | 0,0% | 0,0% | 0,0% | 0,0% | 0,0% | 0,0% | 100,0% | 0,0% | 0,0% | 0,0% | 0,0% | 0,0% | 48,8% | 48,8% | 48,8% | 0,5% | 100,0% | 100,0% | 0,5% | 0,5% | 1,4% | 100,0% |
 
 - Vazios com a URL da chamada gravada no `meta`: **0**; sem URL: **672**.
-- Sem URL no `meta`, não há chamada registrada para refazer: esses vazios ficam só listados.
+- Os arquivos não têm `meta`; as URLs da repescagem vêm dos scripts da extração (ver o README).

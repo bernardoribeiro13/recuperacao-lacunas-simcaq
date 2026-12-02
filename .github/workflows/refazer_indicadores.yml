@@ -1,0 +1,48 @@
+name: Repescagem (indicadores)
+
+# Refaz a chamada dos 672 arquivos vazios dos indicadores macros e micros.
+# Plano: plano/plano_vazios_indicadores.json. Resultado: artefato "indicadores-resultado".
+# O job fica vermelho se algum arquivo terminar com erro ou sem executar (o artefato sai do mesmo jeito).
+
+on:
+  workflow_dispatch:
+    inputs:
+      max_por_seg:
+        description: "Teto de requisicoes por segundo"
+        type: number
+        default: 2
+      limite:
+        description: "Teste: so as N primeiras (0 = tudo)"
+        type: number
+        default: 0
+
+permissions:
+  contents: read
+
+concurrency:
+  group: refazer-vazios
+  cancel-in-progress: false
+
+jobs:
+  repescagem:
+    runs-on: ubuntu-latest
+    timeout-minutes: 120
+    steps:
+      - uses: actions/checkout@v4
+
+      - name: Refazer as chamadas
+        env:
+          MAX_POR_SEG: ${{ inputs.max_por_seg }}
+          LIMITE: ${{ inputs.limite }}
+        run: python3 refazer_indicadores.py saida --max-por-seg "$MAX_POR_SEG" --limite "$LIMITE"
+
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: indicadores-resultado
+          path: saida/
+          if-no-files-found: ignore
+          retention-days: 30
+
+      - name: Conferir se ficou algo pendente
+        run: python3 refazer_indicadores.py saida --conferir
